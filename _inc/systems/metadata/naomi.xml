@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The NAOMI is an arcade system released by Sega in 1998. It was designed as a successor to Sega Model 3 hardware, using a...</text>
+            <text lang="de">Die NAOMI ist ein Spielhallensystem, das 1998 von Sega veröffentlicht wurde.</text>
+            <text lang="es">El NAOMI es un sistema arcade lanzado por Sega en 1998. Fue diseñado como sucesor del hardware Sega Model 3, utilizando...</text>
+            <text lang="fr">Le NAOMI est un système d'arcade commercialisé par Sega en 1998. Il a été conçu comme le successeur du matériel Sega...</text>
+            <text lang="it">Il NAOMI è un sistema arcade rilasciato da Sega nel 1998. È stato progettato come successore dell'hardware del Sega Model...</text>
+            <text lang="ja">NAOMIは、1998年にセ
+ガから発売されたアーケー
+ドシステム。セガ3号機
+の後継機として設計され、
+セガ・ドリームキャ...</text>
+            <text lang="ko">NAOMI는 1998년 Sega에서 출시한 아케이드 시스템입니다. 세가 모델 3 하드웨어의 후속작으로 설계되었으며, 세가 드림캐스트와 유사한...</text>
+            <text lang="pl">NAOMI to system zręcznościowy wydany przez firmę Sega w 1998 roku. Został zaprojektowany jako następca sprzętu Sega Model...</text>
+            <text lang="pt,pt-br">O NAOMI é um sistema de arcade lançado pela Sega em 1998. Ele foi projetado como sucessor do hardware do Sega Model 3...</text>
+            <text lang="ru">NAOMI - аркадная система, выпущенная компанией Sega в 1998 году. Она была разработана как преемник Sega Model 3...</text>
+            <text lang="sv">NAOMI är ett arkadsystem som lanserades av Sega 1998. Det var utformat som en efterföljare till Sega Model 3-hårdvaran...</text>
+            <text lang="zh,zh-cn">NAOMI是世嘉于 1998
+年发布的一款街机系统。
+它被设计为世嘉 Model
+3 硬件的后续机型，采
+用与世嘉Dreamcas...</text>
+        </text>
+    </view>
+</theme>

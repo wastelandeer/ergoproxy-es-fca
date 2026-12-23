@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Mugen is a freeware 2D fighting game engine designed by Elecbyte. Content is created by the community, and thousands of...</text>
+            <text lang="de">Mugen ist eine Freeware 2D Kampfspiel-Engine, die von Elecbyte entwickelt wurde.</text>
+            <text lang="es">Mugen es un motor gratuito de juegos de lucha en 2D diseñado por Elecbyte.</text>
+            <text lang="fr">Mugen est un moteur de jeu de combat 2D gratuit conçu par Elecbyte. Le contenu est créé par la communauté, et des...</text>
+            <text lang="it">Mugen è un motore freeware per giochi di combattimento 2D progettato da Elecbyte.</text>
+            <text lang="ja">MugenはElecbyteによ
+ってデザインされたフリー
+ウェアの2D格闘ゲーム
+エンジンである。</text>
+            <text lang="ko">Mugen은 일렉바이트에서 개발한 프리웨어 2D 격투 게임 엔진입니다. 커뮤니티에서 콘텐츠를 제작하고 있으며, 오리지널 및 인기 소설에...</text>
+            <text lang="pl">Mugen to darmowa bijatyka 2D zaprojektowana przez firmę Elecbyte. Zawartość jest tworzona przez społeczność, a tysiące...</text>
+            <text lang="pt,pt-br">Mugen é um mecanismo de jogo de luta 2D gratuito desenvolvido pela Elecbyte.</text>
+            <text lang="ru">Mugen - это бесплатный движок для 2D-файтингов, разработанный компанией Elecbyte.</text>
+            <text lang="sv">Mugen är en freeware 2D fighting game engine designad av Elecbyte. Innehållet skapas av communityt och tusentals...</text>
+            <text lang="zh,zh-cn">Mugen是 Elecbyte 设
+计的一款免费 2D 格斗
+游戏引擎。游戏内容由社
+区创建，目前已创建了数
+以千计的格斗游戏...</text>
+        </text>
+    </view>
+</theme>

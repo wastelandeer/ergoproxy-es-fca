@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Game Master is a handheld game console manufactured by Hartung, and designed to compete with the Nintendo Game Boy.</text>
+            <text lang="de">Der Game Master ist eine von Hartung hergestellte Handheld-Spielkonsole, die als Konkurrenz zum Nintendo Game Boy gedacht...</text>
+            <text lang="es">La Game Master es una consola portátil fabricada por Hartung y diseñada para competir con la Nintendo Game Boy.</text>
+            <text lang="fr">Le Game Master est une console de jeu portable fabriquée par Hartung et conçue pour concurrencer le Nintendo Game Boy.</text>
+            <text lang="it">Il Game Master è una console portatile prodotta da Hartung e progettata per competere con il Nintendo Game Boy.</text>
+            <text lang="ja">ゲームマスターは、任天
+堂ゲームボーイに対抗す
+るために設計された、ハ
+ルトゥング社製の携帯ゲー
+ム機である。</text>
+            <text lang="ko">게임 마스터는 하퉁에서 제조한 휴대용 게임 콘솔로, 닌텐도 게임 보이와 경쟁하기 위해 설계되었습니다.</text>
+            <text lang="pl">Game Master to przenośna konsola do gier wyprodukowana przez firmę Hartung i zaprojektowana w celu konkurowania z...</text>
+            <text lang="pt,pt-br">O Game Master é um console de jogos portátil fabricado pela Hartung e projetado para competir com o Nintendo Game Boy.</text>
+            <text lang="ru">Game Master - это портативная игровая приставка, произведенная компанией Hartung и призванная конкурировать с...</text>
+            <text lang="sv">Game Master är en handhållen spelkonsol tillverkad av Hartung och utformad för att konkurrera med Nintendo Game Boy.</text>
+            <text lang="zh,zh-cn">Game Master 是哈同公
+司生产的一款掌上游戏机，
+旨在与任天堂的 Game
+Boy竞争。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Multi Emulator Super System is an emulator for various consoles and computer systems, based on the MAME core.</text>
+            <text lang="de">Multi Emulator Super System ist ein Emulator für verschiedene Konsolen und Computersysteme, der auf dem MAME-Kern...</text>
+            <text lang="es">Multi Emulator Super System es un emulador para varias consolas y sistemas informáticos, basado en el núcleo de MAME.</text>
+            <text lang="fr">Multi Emulator Super System est un émulateur pour diverses consoles et systèmes informatiques, basé sur le noyau MAME.</text>
+            <text lang="it">Multi Emulator Super System è un emulatore per varie console e sistemi informatici, basato sul nucleo del MAME.</text>
+            <text lang="ja">マルチエミュレータスー
+パーシステムはMAMEコ
+アをベースにした、様々
+なゲーム機やコンピュー
+タシステム用のエミ...</text>
+            <text lang="ko">멀티 에뮬레이터 슈퍼 시스템은 MAME 코어를 기반으로 하는 다양한 콘솔 및 컴퓨터 시스템용 에뮬레이터입니다.</text>
+            <text lang="pl">Multi Emulator Super System to emulator dla różnych konsol i systemów komputerowych, oparty na rdzeniu MAME.</text>
+            <text lang="pt,pt-br">O Multi Emulator Super System é um emulador para vários consoles e sistemas de computador, baseado no núcleo do MAME.</text>
+            <text lang="ru">Multi Emulator Super System - это эмулятор для различных консолей и компьютерных систем, основанный на ядре MAME.</text>
+            <text lang="sv">Multi Emulator Super System är en emulator för olika konsoler och datorsystem, baserad på MAME-kärnan.</text>
+            <text lang="zh,zh-cn">多模拟器超级系统是一款
+基于 MAME 核心的模拟
+器，适用于各种游戏机和
+计算机系统。它曾是一个
+独立程序，但现在已...</text>
+        </text>
+    </view>
+</theme>

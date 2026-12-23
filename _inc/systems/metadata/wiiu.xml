@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Wii U is a home video game console developed by Nintendo as the successor to the Wii.</text>
+            <text lang="de">Die Wii U ist eine Videospielkonsole für den Heimgebrauch, die von Nintendo als Nachfolgerin der Wii entwickelt wurde.</text>
+            <text lang="es">La Wii U es una videoconsola doméstica desarrollada por Nintendo como sucesora de la Wii.</text>
+            <text lang="fr">La Wii U est une console de jeu vidéo de salon développée par Nintendo pour succéder à la Wii.</text>
+            <text lang="it">La Wii U è una console per videogiochi domestica sviluppata da Nintendo come successore della Wii.</text>
+            <text lang="ja">Wii Uは、任天堂がWii
+の後継機として開発した
+家庭用ゲーム機。2012
+年末に発売され、初の第
+8世代ゲーム機とし...</text>
+            <text lang="ko">Wii U는 닌텐도에서 Wii의 후속작으로 개발한 가정용 비디오 게임 콘솔입니다. 2012년 말에 출시된 최초의 8세대 비디오 게임 콘솔로...</text>
+            <text lang="pl">Wii U to domowa konsola do gier wideo opracowana przez Nintendo jako następca Wii.</text>
+            <text lang="pt,pt-br">O Wii U é um console de videogame doméstico desenvolvido pela Nintendo como sucessor do Wii.</text>
+            <text lang="ru">Wii U - домашняя игровая приставка, разработанная компанией Nintendo в качестве преемника Wii.</text>
+            <text lang="sv">Wii U är en hemkonsol för videospel som utvecklats av Nintendo som efterföljare till Wii.</text>
+            <text lang="zh,zh-cn">Wii U是任天堂开发的家
+用视频游戏机，是 Wii
+的后继机。它于 2012
+年底发布，是第一款第八
+代视频游戏机，与微...</text>
+        </text>
+    </view>
+</theme>

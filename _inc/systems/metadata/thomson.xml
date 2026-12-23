@@ -1,0 +1,34 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>to8</artController>
+        <artFanartLeft>to8</artFanartLeft>
+        <artFanartRight>to8</artFanartRight>
+        <artLogo>to8</artLogo>
+        <artLogoColor>to8</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Thomson TO8 is a home computer introduced by French company Thomson SA in 1986, with a cost of 2,990 FF.</text>
+            <text lang="de">Der Thomson TO8 ist ein Heimcomputer, der 1986 von der französischen Firma Thomson SA zu einem Preis von 2.990 FF auf den...</text>
+            <text lang="es">El Thomson TO8 es un ordenador doméstico presentado por la empresa francesa Thomson SA en 1986, con un coste de 2.990 FF.</text>
+            <text lang="fr">Le Thomson TO8 est un ordinateur domestique lancé par la société française Thomson SA en 1986, au prix de 2 990 FF.</text>
+            <text lang="it">Il Thomson TO8 è un home computer introdotto dalla società francese Thomson SA nel 1986, con un costo di 2.990 FF.</text>
+            <text lang="ja">トムソンTO8は、フラン
+スのトムソンSAが1986
+年に発表した家庭用コン
+ピュータで、価格は2,
+990FF。</text>
+            <text lang="ko">Thomson TO8은 1986년 프랑스 회사 Thomson SA에서 출시한 가정용 컴퓨터로, 가격은 2,990FF입니다.</text>
+            <text lang="pl">Thomson TO8 to komputer domowy wprowadzony przez francuską firmę Thomson SA w 1986 roku, kosztujący 2,990 FF.</text>
+            <text lang="pt,pt-br">O Thomson TO8 é um computador doméstico lançado pela empresa francesa Thomson SA em 1986, com um custo de 2.990 FF.</text>
+            <text lang="ru">Thomson TO8 - домашний компьютер, представленный французской компанией Thomson SA в 1986 году по цене 2 990...</text>
+            <text lang="sv">Thomson TO8 är en hemdator som introducerades av det franska företaget Thomson SA 1986 och kostade 2.990 FF.</text>
+            <text lang="zh,zh-cn">汤姆逊 TO8 是法国汤姆
+逊公司于 1986 年推出
+的一款家用电脑，售价
+2,990 法郎。它取代了
+其前身汤姆逊TO7/7...</text>
+        </text>
+    </view>
+</theme>

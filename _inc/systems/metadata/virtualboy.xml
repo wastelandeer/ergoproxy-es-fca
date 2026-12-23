@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Virtual Boy is a 32-bit tabletop portable video game console developed and manufactured by Nintendo.</text>
+            <text lang="de">Der Virtual Boy ist eine von Nintendo entwickelte und hergestellte tragbare 32-Bit-Videospielkonsole.</text>
+            <text lang="es">Virtual Boy es una videoconsola portátil de sobremesa de 32 bits desarrollada y fabricada por Nintendo.</text>
+            <text lang="fr">Le Virtual Boy est une console de jeu vidéo portable 32 bits développée et fabriquée par Nintendo.</text>
+            <text lang="it">Il Virtual Boy è una console portatile per videogiochi da tavolo a 32 bit sviluppata e prodotta da Nintendo.</text>
+            <text lang="ja">バーチャルボーイは、任
+天堂が開発・製造した
+32ビットの卓上型携帯
+ゲーム機である。1995
+年に発売され、立体...</text>
+            <text lang="ko">버추얼 보이는 닌텐도에서 개발 및 제조한 32비트 테이블탑 휴대용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Virtual Boy to 32-bitowa przenośna konsola do gier wideo opracowana i wyprodukowana przez Nintendo.</text>
+            <text lang="pt,pt-br">O Virtual Boy é um console de videogame portátil de mesa de 32 bits desenvolvido e fabricado pela Nintendo.</text>
+            <text lang="ru">Virtual Boy - 32-битная настольная портативная игровая консоль, разработанная и выпущенная компанией Nintendo.</text>
+            <text lang="sv">Virtual Boy är en 32-bitars bärbar konsol för videospel som utvecklats och tillverkats av Nintendo.</text>
+            <text lang="zh,zh-cn">虚拟男孩是任天堂开发和
+制造的一款 32 位桌面
+便携式视频游戏机。它于
+1995 年发布，作为第一
+款能够显示立体 "3...</text>
+        </text>
+    </view>
+</theme>

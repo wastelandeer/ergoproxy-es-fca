@@ -1,0 +1,31 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artLogo>gba</artLogo>
+        <artLogoColor>gba</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Game Boy Advance is a 32-bit handheld video game console developed, manufactured and marketed by Nintendo as the...</text>
+            <text lang="de">Der Game Boy Advance ist eine 32-Bit-Handheld-Videospielkonsole, die von Nintendo als Nachfolger des Game Boy Color...</text>
+            <text lang="es">La Game Boy Advance es una videoconsola portátil de 32 bits desarrollada, fabricada y comercializada por Nintendo como...</text>
+            <text lang="fr">Le Game Boy Advance est une console de jeux vidéo portable 32 bits développée, fabriquée et commercialisée par Nintendo...</text>
+            <text lang="it">Il Game Boy Advance è una console portatile per videogiochi a 32 bit sviluppata, prodotta e commercializzata da Nintendo...</text>
+            <text lang="ja">ゲームボーイアドバンス
+は、任天堂がゲームボー
+イカラーの後継機として
+開発・製造・販売した
+32ビット携帯型ゲ...</text>
+            <text lang="ko">게임보이 어드밴스는 게임보이 컬러의 후속작으로 닌텐도에서 개발, 제조 및 판매한 32비트 휴대용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Game Boy Advance to 32-bitowa przenośna konsola do gier wideo opracowana, wyprodukowana i sprzedawana przez Nintendo jako...</text>
+            <text lang="pt,pt-br">O Game Boy Advance é um console de videogame portátil de 32 bits desenvolvido, fabricado e comercializado pela Nintendo...</text>
+            <text lang="ru">Game Boy Advance - 32-битная портативная игровая консоль, разработанная, производимая и продаваемая компанией...</text>
+            <text lang="sv">Game Boy Advance är en 32-bitars handhållen videospelskonsol som utvecklats, tillverkats och marknadsförts av Nintendo...</text>
+            <text lang="zh,zh-cn">Game Boy Advance是任
+天堂开发、制造和销售的
+32位掌上视频游戏机，
+是Game Boy Color 的
+后继机。</text>
+        </text>
+    </view>
+</theme>

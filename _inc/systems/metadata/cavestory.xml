@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Cave Story, originally released as Dōkutsu Monogatari, is a 2004 Metroidvania platform-adventure game for Microsoft...</text>
+            <text lang="de">Cave Story, ursprünglich als Dōkutsu Monogatari veröffentlicht, ist ein Metroidvania-Plattform-Abenteuer aus dem Jahr...</text>
+            <text lang="es">Cave Story, publicado originalmente como Dōkutsu Monogatari, es un juego de aventuras y plataformas metroidvania de 2004...</text>
+            <text lang="fr">Cave Story, initialement publié sous le nom de Dōkutsu Monogatari, est un jeu d'aventure et de plateforme Metroidvania de...</text>
+            <text lang="it">Cave Story, originariamente pubblicato come Dōkutsu Monogatari, è un gioco di piattaforma-avventura Metroidvania del 2004...</text>
+            <text lang="pl">Cave Story, pierwotnie wydana jako Dōkutsu Monogatari, to platformowo-przygodowa gra Metroidvania z 2004 roku dla systemu...</text>
+            <text lang="pt,pt-br">Cave Story, originalmente lançado como Dōkutsu Monogatari, é um jogo de plataforma e aventura Metroidvania de 2004 para...</text>
+            <text lang="ru">Cave Story, первоначально выпущенная под названием Dōkutsu Monogatari, - это приключенческая игра в жанре...</text>
+            <text lang="sv">Cave Story, som ursprungligen släpptes som Dōkutsu Monogatari, är ett Metroidvania-plattformsäventyrsspel från 2004 för...</text>
+            <text lang="ja">洞窟物語』は、2004年
+に発売された
+MicrosoftWindows用の
+メトロイドヴァニア・プ
+ラットフォーム・ア...</text>
+            <text lang="ko">원래 도쿠츠 모노가타리라는 이름으로 출시된 케이브 스토리는 2004년 출시된 Microsoft Windows용 메트로배니아 플랫폼 어드벤처 게임...</text>
+            <text lang="zh,zh-cn">洞穴物语》原名为《洞穴
+物语》，是一款于 2004
+年在微软 Windows 平
+台上推出的
+Metroidvania 平...</text>
+        </text>
+    </view>
+</theme>

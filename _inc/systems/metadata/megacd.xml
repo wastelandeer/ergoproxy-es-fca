@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Sega CD, released as the Mega-CD in most regions outside North America and Brazil, is a CD-ROM accessory for the Mega...</text>
+            <text lang="de">Die Sega CD, die in den meisten Regionen außerhalb Nordamerikas und Brasiliens als Mega-CD veröffentlicht wurde, ist ein...</text>
+            <text lang="es">El Sega CD, lanzado como Mega-CD en la mayoría de las regiones fuera de Norteamérica y Brasil, es un accesorio de CD-ROM...</text>
+            <text lang="fr">Le Sega CD, commercialisé sous le nom de Mega-CD dans la plupart des régions en dehors de l'Amérique du Nord et du...</text>
+            <text lang="it">Il Sega CD, pubblicato come Mega-CD nella maggior parte delle regioni al di fuori del Nord America e del Brasile, è un...</text>
+            <text lang="ja">セガCDは、北米とブラ
+ジル以外のほとんどの地
+域ではメガCDとして発
+売され、ビデオゲーム機
+の第4世代の一部と...</text>
+            <text lang="ko">북미와 브라질을 제외한 대부분의 지역에서 Mega-CD로 발매된 Sega CD는 4세대 비디오 게임 콘솔의 일부로 Sega에서 설계 및 제작한 Me...</text>
+            <text lang="pl">Sega CD, wydana jako Mega-CD w większości regionów poza Ameryką Północną i Brazylią, to akcesorium CD-ROM dla Mega...</text>
+            <text lang="pt,pt-br">O Sega CD, lançado como Mega-CD na maioria das regiões fora da América do Norte e do Brasil, é um acessório de CD-ROM...</text>
+            <text lang="ru">Sega CD, выпущенный как Mega-CD в большинстве регионов за пределами Северной Америки и Бразилии, - это...</text>
+            <text lang="sv">Sega CD, som släpptes som Mega-CD i de flesta regioner utanför Nordamerika och Brasilien, är ett CD-ROM-tillbehör för...</text>
+            <text lang="zh,zh-cn">世嘉 CD是世嘉设计和生
+产的 Mega
+Drive/Genesis的
+CD-ROM 附件，是第四代
+视频游戏机的一部分。</text>
+        </text>
+    </view>
+</theme>

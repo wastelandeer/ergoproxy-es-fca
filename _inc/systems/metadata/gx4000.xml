@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Amstrad GX4000, commonly known as the GX4000, is a third generation video game console developed and distributed by...</text>
+            <text lang="de">Das Amstrad GX4000, allgemein bekannt als GX4000, ist eine Videospielkonsole der dritten Generation, die von Amstrad...</text>
+            <text lang="es">La Amstrad GX4000, comúnmente conocida como GX4000, es una videoconsola de tercera generación desarrollada y distribuida...</text>
+            <text lang="fr">L'Amstrad GX4000, communément appelée GX4000, est une console de jeux vidéo de troisième génération développée et...</text>
+            <text lang="it">L'Amstrad GX4000, comunemente noto come GX4000, è una console per videogiochi di terza generazione sviluppata e...</text>
+            <text lang="ja">アムストラッドGX4000、
+通称GX4000は、アムス
+トラッドが開発・販売し
+た第3世代のビデオゲー
+ム機である。</text>
+            <text lang="ko">일반적으로 GX4000으로 알려진 Amstrad GX4000은 Amstrad에서 개발 및 배포한 3세대 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Amstrad GX4000, powszechnie znana jako GX4000, to konsola do gier wideo trzeciej generacji opracowana i dystrybuowana...</text>
+            <text lang="pt,pt-br">O Amstrad GX4000, comumente conhecido como GX4000, é um console de videogame de terceira geração desenvolvido e...</text>
+            <text lang="ru">Amstrad GX4000, широко известная как GX4000, - это игровая консоль третьего поколения, разработанная и...</text>
+            <text lang="sv">Amstrad GX4000, allmänt känd som GX4000, är en tredje generationens videospelskonsol som utvecklats och distribueras av...</text>
+            <text lang="zh,zh-cn">Amstrad GX4000，俗称
+GX4000，是 Amstrad
+开发和销售的第三代视频
+游戏机。它于 1990 年
+9 月在欧洲发布...</text>
+        </text>
+    </view>
+</theme>

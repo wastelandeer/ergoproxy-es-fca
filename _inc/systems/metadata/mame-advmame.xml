@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>AdvanceMAME, is a port of the MAME 0.106 and MESS 0.106 emulators for Arcade Monitors and TVs but also for LCDs and PC...</text>
+            <text lang="de">AdvanceMAME, ist eine Portierung der MAME 0.106 und MESS 0.106 Emulatoren für Arcade Monitore und TVs aber auch für LCDs...</text>
+            <text lang="es">AdvanceMAME, es un port de los emuladores MAME 0.106 y MESS 0.106 para Monitores Arcade y TVs pero también para LCDs y...</text>
+            <text lang="fr">AdvanceMAME est un portage des émulateurs MAME 0.106 et MESS 0.106 pour les moniteurs d'arcade et les téléviseurs, mais...</text>
+            <text lang="it">AdvanceMAME è un porting degli emulatori MAME 0.106 e MESS 0.106 per monitor e TV Arcade ma anche per LCD e monitor PC.</text>
+            <text lang="ja">AdvanceMAMEは、
+MAME0.106とMESS
+0.106のエミュレーター
+をアーケードモニターと
+テレビ、LCDとPCモ...</text>
+            <text lang="ko">AdvanceMAME는 아케이드 모니터 및 TV용 MAME 0.106 및 MESS 0.106 에뮬레이터뿐만 아니라 LCD 및 PC 모니터용 에뮬레이터의 포트입니다.</text>
+            <text lang="pl">AdvanceMAME, to port emulatorów MAME 0.106 i MESS 0.106 dla monitorów Arcade i telewizorów, ale także dla LCD i monitorów PC.</text>
+            <text lang="pt,pt-br">O AdvanceMAME é uma porta dos emuladores MAME 0.106 e MESS 0.106 para monitores e TVs de fliperama, mas também para LCDs...</text>
+            <text lang="ru">AdvanceMAME - это порт эмуляторов MAME 0.106 и MESS 0.106 для аркадных мониторов и телевизоров, а также для LCD и...</text>
+            <text lang="sv">AdvanceMAME, är en portning av emulatorerna MAME 0.106 och MESS 0.106 för arkadmonitorer och TV-apparater men även för...</text>
+            <text lang="zh,zh-cn">AdvanceMAME是
+MAME0.106和MESS
+0.106模拟器的移植版，
+适用于街机显示器和电视，
+也适用于液晶显示器...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,31 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artLogo>nes</artLogo>
+        <artLogoColor>nes</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Nintendo Entertainment System is an 8-bit video game console that was released by Nintendo in North America during...</text>
+            <text lang="de">Das Nintendo Entertainment System ist eine 8-Bit-Videospielkonsole, die von Nintendo 1985 in Nordamerika, 1986 in Europa...</text>
+            <text lang="es">La Nintendo Entertainment System es una videoconsola de 8 bits lanzada por Nintendo en Norteamérica en 1985, en Europa en...</text>
+            <text lang="fr">La Nintendo Entertainment System est une console de jeux vidéo 8 bits commercialisée par Nintendo en Amérique du Nord en...</text>
+            <text lang="it">Il Nintendo Entertainment System è una console per videogiochi a 8 bit pubblicata da Nintendo in Nord America nel 1985...</text>
+            <text lang="ja">ニンテンドー・エンター
+テインメント・システム
+は、任天堂が1985年に
+北米で、1986年に欧州
+で、1987年にオー...</text>
+            <text lang="ko">닌텐도 엔터테인먼트 시스템은 닌텐도가 1985년 북미, 1986년 유럽, 1987년 호주에서 출시한 8비트 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Nintendo Entertainment System to 8-bitowa konsola do gier wideo, która została wydana przez Nintendo w Ameryce Północnej...</text>
+            <text lang="pt,pt-br">O Nintendo Entertainment System é um console de videogame de 8 bits lançado pela Nintendo na América do Norte em 1985, na...</text>
+            <text lang="ru">Nintendo Entertainment System - это 8-битная игровая приставка, выпущенная компанией Nintendo в Северной Америке...</text>
+            <text lang="sv">Nintendo Entertainment System är en 8-bitars videospelskonsol som släpptes av Nintendo i Nordamerika under 1985, i Europa...</text>
+            <text lang="zh,zh-cn">任天堂娱乐系统是任天堂
+于1985 年在北美、
+1986 年在欧洲、1987
+年在澳大利亚推出的 8
+位视频游戏机。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>ZX Spectrum Next is an 8-bit home computer, initially released in 2017, which is compatible with software and hardware...</text>
+            <text lang="de">ZX Spectrum Next ist ein 8-Bit-Heimcomputer, der erstmals 2017 veröffentlicht wurde und mit der Software und Hardware des...</text>
+            <text lang="es">ZX Spectrum Next es un ordenador doméstico de 8 bits, lanzado inicialmente en 2017, que es compatible con el software y...</text>
+            <text lang="fr">Le ZX Spectrum Next est un ordinateur domestique 8 bits, sorti initialement en 2017, qui est compatible avec les...</text>
+            <text lang="it">ZX Spectrum Next è un home computer a 8 bit, rilasciato inizialmente nel 2017, compatibile con software e hardware dello...</text>
+            <text lang="ja">ZX Spectrum Nextは、
+1982年発売のZX
+Spectrum用のソフトウ
+ェアとハードウェアと互
+換性のある、2017...</text>
+            <text lang="ko">ZX Spectrum Next는 2017년에 처음 출시된 8비트 가정용 컴퓨터로, 1982년 출시된 ZX Spectrum의 소프트웨어 및 하드웨어와 호환됩니...</text>
+            <text lang="pl">ZX Spectrum Next to 8-bitowy komputer domowy, początkowo wydany w 2017 roku, który jest kompatybilny z oprogramowaniem i...</text>
+            <text lang="pt,pt-br">O ZX Spectrum Next é um computador doméstico de 8 bits, lançado inicialmente em 2017, que é compatível com o software e o...</text>
+            <text lang="ru">ZX Spectrum Next - это 8-битный домашний компьютер, первоначально выпущенный в 2017 году, который совместим с...</text>
+            <text lang="sv">ZX Spectrum Next är en 8-bitars hemdator, ursprungligen utgiven 2017, som är kompatibel med programvara och hårdvara för...</text>
+            <text lang="zh,zh-cn">ZX Spectrum Next 是
+一款 8 位家用电脑，最
+初于2017 年发布，兼容
+1982年 ZX Spectrum
+的软件和硬件。它还...</text>
+        </text>
+    </view>
+</theme>

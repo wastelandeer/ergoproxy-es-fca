@@ -1,0 +1,20 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Modify your Emulator settings and configurations</text>
+            <text lang="de">Ändern Sie die Einstellungen und Konfigurationen Ihres Emulators</text>
+            <text lang="es">Modificar los ajustes y configuraciones del emulador</text>
+            <text lang="fr">Modifier les paramètres et les configurations de l'émulateur</text>
+            <text lang="it">Modificare le impostazioni e le configurazioni dell'emulatore</text>
+            <text lang="ja">エミュレータの設定と構
+成を変更する</text>
+            <text lang="ko">에뮬레이터 설정 및 구성 수정하기</text>
+            <text lang="pl">Modyfikacja ustawień i konfiguracji emulatora</text>
+            <text lang="pt,pt-br">Modificar as definições e configurações do emulador</text>
+            <text lang="ru">Изменение настроек и конфигураций эмулятора</text>
+            <text lang="sv">Ändra Emulator-inställningar och -konfigurationer</text>
+            <text lang="zh,zh-cn">修改模拟器设置和配置</text>
+        </text>
+    </view>
+</theme>

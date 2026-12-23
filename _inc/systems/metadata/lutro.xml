@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Lutro is a 2D game framework that aims for simplicity and extreme portability.</text>
+            <text lang="de">Lutro ist ein 2D-Spiele-Framework, das auf Einfachheit und extreme Portabilität abzielt.</text>
+            <text lang="es">Lutro es un framework de juegos 2D que busca la simplicidad y la portabilidad extrema.</text>
+            <text lang="fr">Lutro est un framework de jeu 2D qui vise la simplicité et la portabilité extrême.</text>
+            <text lang="it">Lutro è un framework per giochi 2D che punta alla semplicità e all'estrema portabilità.</text>
+            <text lang="ja">ルトロは、シンプルで移
+植性の高い2Dゲームフ
+レームワークです。
+Lutroを使えば、ファミ
+コンやジェネシスの...</text>
+            <text lang="ko">루트로는 단순함과 뛰어난 휴대성을 목표로 하는 2D 게임 프레임워크입니다. 루트로를 사용하면 NES나 제네시스 게임과 같은 모든 종류...</text>
+            <text lang="pl">Lutro to framework dla gier 2D, którego celem jest prostota i ekstremalna przenośność.</text>
+            <text lang="pt,pt-br">O Lutro é uma estrutura de jogos 2D que visa à simplicidade e à portabilidade extrema.</text>
+            <text lang="ru">Lutro - это фреймворк для 2D-игр, который стремится к простоте и чрезвычайной портативности.</text>
+            <text lang="sv">Lutro är ett ramverk för 2D-spel som strävar efter enkelhet och extrem portabilitet.</text>
+            <text lang="zh,zh-cn">Lutro 是一个 2D 游戏
+框架，旨在实现简单性和
+极高的可移植性。使用
+Lutro，你可以开发任何
+类型的 2D复古游戏...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Nintendo 3DS, abbreviated to 3DS, is a portable game console produced by Nintendo.</text>
+            <text lang="de">Der Nintendo 3DS, abgekürzt 3DS, ist eine tragbare Spielkonsole, die von Nintendo hergestellt wird.</text>
+            <text lang="es">La Nintendo 3DS, abreviada 3DS, es una videoconsola portátil fabricada por Nintendo.</text>
+            <text lang="fr">La Nintendo 3DS, abrégée en 3DS, est une console de jeu portable produite par Nintendo.</text>
+            <text lang="it">Il Nintendo 3DS, abbreviato in 3DS, è una console di gioco portatile prodotta da Nintendo.</text>
+            <text lang="ja">ニンテンドー3DS、略称
+3DSは、任天堂が製造す
+る携帯ゲーム機である。
+3Dメガネや追加のアク
+セサリーを使用せず...</text>
+            <text lang="ko">약칭 3DS로 불리는 닌텐도 3DS는 닌텐도에서 제작한 휴대용 게임 콘솔입니다. 3D 안경이나 추가 액세서리 없이도 입체적인 3D 효과를...</text>
+            <text lang="pl">Nintendo 3DS, w skrócie 3DS, to przenośna konsola do gier wyprodukowana przez Nintendo.</text>
+            <text lang="pt,pt-br">O Nintendo 3DS, abreviado como 3DS, é um console de jogos portátil produzido pela Nintendo.</text>
+            <text lang="ru">Nintendo 3DS - портативная игровая консоль, выпущенная компанией Nintendo.</text>
+            <text lang="sv">Nintendo 3DS, förkortat 3DS, är en bärbar spelkonsol som tillverkas av Nintendo.</text>
+            <text lang="zh,zh-cn">任天堂 3DS，简称 3DS，
+是任天堂公司生产的一款
+便携式游戏机。它能够显
+示立体3D 效果，无需使
+用 3D 眼镜或其他配件。</text>
+        </text>
+    </view>
+</theme>

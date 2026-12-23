@@ -1,0 +1,34 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>crvision</artController>
+        <artFanartLeft>crvision</artFanartLeft>
+        <artFanartRight>crvision</artFanartRight>
+        <artLogo>crvision</artLogo>
+        <artLogoColor>crvision</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Video Technology CreatiVision is a hybrid computer and home video game console introduced by VTech in 1981 and...</text>
+            <text lang="de">Die Video Technology CreatiVision ist ein Hybrid aus Computer und Heimvideospielkonsole, der 1981 von VTech eingeführt...</text>
+            <text lang="es">La Video Technology CreatiVision es una consola híbrida de ordenador y videojuego doméstico presentada por VTech en 1981...</text>
+            <text lang="fr">La Video Technology CreatiVision est une console hybride d'ordinateur et de jeu vidéo domestique introduite par VTech en...</text>
+            <text lang="it">Il Video Technology CreatiVision è un computer ibrido e una console per videogiochi domestici introdotta da VTech nel...</text>
+            <text lang="ja">Video
+TechnologyCreatiVision
+は、1981年にVTech社
+によって発表され、第2
+世代のビデオゲーム...</text>
+            <text lang="ko">비디오 기술 크리에이티브 비전은 1981년 VTech가 소개한 하이브리드 컴퓨터 및 가정용 비디오 게임 콘솔로, 1982년 2세대 비디오 게임...</text>
+            <text lang="pl">Video Technology CreatiVision to hybryda komputera i domowej konsoli do gier wideo wprowadzona przez firmę VTech w 1981...</text>
+            <text lang="pt,pt-br">O Video Technology CreatiVision é um console híbrido de computador e videogame doméstico apresentado pela VTech em 1981 e...</text>
+            <text lang="ru">Video Technology CreatiVision - это гибрид компьютера и домашней видеоигровой консоли, представленный компанией...</text>
+            <text lang="sv">Video Technology CreatiVision är en hybrid av en dator och en hemkonsol för videospel som introducerades av VTech 1981...</text>
+            <text lang="zh,zh-cn">Video
+TechnologyCreatiVision
+是伟易达于1981 年推出
+的一款混合电脑和家用视
+频游戏机，于1982...</text>
+        </text>
+    </view>
+</theme>

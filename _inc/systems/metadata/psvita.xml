@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The PlayStation Vita is a handheld video game console developed and marketed by Sony Interactive Entertainment.</text>
+            <text lang="de">Die PlayStation Vita ist eine Handheld-Videospielkonsole, die von Sony Interactive Entertainment entwickelt und...</text>
+            <text lang="es">La PlayStation Vita es una videoconsola portátil desarrollada y comercializada por Sony Interactive Entertainment.</text>
+            <text lang="fr">La PlayStation Vita est une console de jeux vidéo portable développée et commercialisée par Sony Interactive...</text>
+            <text lang="it">La PlayStation Vita è una console portatile per videogiochi sviluppata e commercializzata da Sony Interactive...</text>
+            <text lang="ja">プレイステーション ヴ
+ィータは、ソニー・イン
+タラクティブエンタテイ
+ンメントが開発・販売す
+る携帯型ゲーム機である。</text>
+            <text lang="ko">플레이스테이션 비타는 소니 인터랙티브 엔터테인먼트에서 개발 및 판매하는 휴대용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">PlayStation Vita to przenośna konsola do gier wideo opracowana i sprzedawana przez Sony Interactive Entertainment.</text>
+            <text lang="pt,pt-br">O PlayStation Vita é um console de videogame portátil desenvolvido e comercializado pela Sony Interactive Entertainment.</text>
+            <text lang="ru">PlayStation Vita - портативная игровая консоль, разработанная и продаваемая компанией Sony Interactive...</text>
+            <text lang="sv">PlayStation Vita är en handhållen videospelskonsol som utvecklats och marknadsförs av Sony Interactive Entertainment.</text>
+            <text lang="zh,zh-cn">PlayStation Vita是索
+尼互动娱乐公司开发和销
+售的一款掌上视频游戏机。
+它于2011 年 12 月 17
+日首次在日本发售...</text>
+        </text>
+    </view>
+</theme>

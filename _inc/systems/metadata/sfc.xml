@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Super Famicom is a 16-bit home video game console developed by Nintendo that was released in 1990 in Japan, 1991 in...</text>
+            <text lang="de">Das Super Famicom ist eine von Nintendo entwickelte 16-Bit-Videospielkonsole, die 1990 in Japan, 1991 in Nordamerika...</text>
+            <text lang="es">La Super Famicom es una videoconsola doméstica de 16 bits desarrollada por Nintendo que salió a la venta en 1990 en...</text>
+            <text lang="fr">La Super Famicom est une console de jeux vidéo de salon 16 bits développée par Nintendo et sortie en 1990 au Japon, 1991...</text>
+            <text lang="it">Il Super Famicom è una console per videogiochi domestici a 16 bit sviluppata da Nintendo e pubblicata nel 1990 in...</text>
+            <text lang="ja">スーパーファミコンは任
+天堂が開発した16ビッ
+トの家庭用ゲーム機で、
+日本では1990年、北米
+では1991年、ヨー...</text>
+            <text lang="ko">슈퍼 패미컴은 닌텐도에서 개발한 16비트 가정용 비디오 게임 콘솔로 1990년 일본, 1991년 북미, 1992년 유럽 및 오세아니아, 1993년...</text>
+            <text lang="pl">Super Famicom to 16-bitowa domowa konsola do gier wideo opracowana przez Nintendo, która została wydana w 1990 roku w...</text>
+            <text lang="pt,pt-br">O Super Famicom é um console de videogame doméstico de 16 bits desenvolvido pela Nintendo, lançado em 1990 no Japão, 1991...</text>
+            <text lang="ru">Super Famicom - 16-битная домашняя игровая приставка, разработанная компанией Nintendo, которая была выпущена в...</text>
+            <text lang="sv">Super Famicom är en 16-bitars hemkonsol för videospel som utvecklats av Nintendo och som släpptes 1990 i Japan, 1991 i...</text>
+            <text lang="zh,zh-cn">超级 Famicom 是任天
+堂开发的一款 16 位家
+用视频游戏机，1990 年
+在日本发布，1991 年在
+北美发布，1992年...</text>
+        </text>
+    </view>
+</theme>

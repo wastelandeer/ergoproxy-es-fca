@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The ZX Spectrum is an 8-bit personal home computer released in the United Kingdom in 1982 by Sinclair Research Ltd. It...</text>
+            <text lang="de">Der ZX Spectrum ist ein 8-Bit-Heimcomputer, der 1982 im Vereinigten Königreich von Sinclair Research Ltd. auf den Markt...</text>
+            <text lang="es">El ZX Spectrum es un ordenador personal doméstico de 8 bits lanzado en el Reino Unido en 1982 por Sinclair Research Ltd....</text>
+            <text lang="fr">Le ZX Spectrum est un ordinateur personnel 8 bits commercialisé au Royaume-Uni en 1982 par Sinclair Research Ltd. Il...</text>
+            <text lang="it">Lo ZX Spectrum è un personal computer a 8 bit rilasciato nel Regno Unito nel 1982 dalla Sinclair Research Ltd. Era il...</text>
+            <text lang="ja">ZX Spectrumは、
+Sinclair Research
+Ltd.が1982年にイギリ
+スで発売した8ビットの
+パーソナル・ホーム...</text>
+            <text lang="ko">ZX Spectrum은 1982년 Sinclair Research Ltd에서 영국에서 출시한 8비트 개인용 가정용 컴퓨터입니다.</text>
+            <text lang="pl">ZX Spectrum to 8-bitowy osobisty komputer domowy wydany w Wielkiej Brytanii w 1982 roku przez Sinclair Research Ltd..</text>
+            <text lang="pt,pt-br">O ZX Spectrum é um computador doméstico pessoal de 8 bits lançado no Reino Unido em 1982 pela Sinclair Research Ltd. Ele...</text>
+            <text lang="ru">ZX Spectrum - это 8-битный персональный домашний компьютер, выпущенный в Великобритании в 1982 году компанией...</text>
+            <text lang="sv">ZX Spectrum är en 8-bitars personlig hemdator som lanserades i Storbritannien 1982 av Sinclair Research Ltd. Den var...</text>
+            <text lang="zh,zh-cn">ZX Spectrum 是辛克莱
+研究有限公司于 1982
+年在英国发布的一款 8
+位个人家用电脑。它是
+SinclairZX81 的...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Atari Lynx, usually just referred to as Lynx, is a fourth generation handheld video game console developed in...</text>
+            <text lang="de">Der Atari Lynx, meist nur als Lynx bezeichnet, ist eine Handheld-Videospielkonsole der vierten Generation, die in...</text>
+            <text lang="es">La Atari Lynx, normalmente conocida como Lynx, es una videoconsola portátil de cuarta generación desarrollada en...</text>
+            <text lang="fr">L'Atari Lynx, généralement appelée Lynx, est une console de jeux vidéo portable de quatrième génération développée en...</text>
+            <text lang="it">L'Atari Lynx, solitamente indicato come Lynx, è una console portatile per videogiochi di quarta generazione sviluppata in...</text>
+            <text lang="ja">アタリ・リンクスは通常
+リンクスと呼ばれ、第4
+世代の携帯ゲーム機で、
+エピックス社と共同で開
+発され、アタリ社に...</text>
+            <text lang="ko">일반적으로 링스라고 불리는 아타리 링스는 엑시스와 제휴하여 개발한 4세대 휴대용 비디오 게임 콘솔로, 아타리 코퍼레이션에서 유통했...</text>
+            <text lang="pl">Atari Lynx, zwykle określany po prostu jako Lynx, to przenośna konsola do gier wideo czwartej generacji opracowana we...</text>
+            <text lang="pt,pt-br">O Atari Lynx, geralmente chamado apenas de Lynx, é um console de videogame portátil de quarta geração desenvolvido em...</text>
+            <text lang="ru">Atari Lynx, обычно называемая просто Lynx, - портативная игровая консоль четвертого поколения, разработанная в...</text>
+            <text lang="sv">Atari Lynx, vanligtvis bara kallad Lynx, är en fjärde generationens handhållen videospelskonsol som utvecklades i...</text>
+            <text lang="zh,zh-cn">雅达利 Lynx是与 Epyx
+公司合作开发的第四代掌
+上视频游戏机，由雅达利
+公司发行。它于 1989
+年 9 月在北美发布...</text>
+        </text>
+    </view>
+</theme>

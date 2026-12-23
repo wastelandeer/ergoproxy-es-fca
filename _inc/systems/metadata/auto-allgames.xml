@@ -1,0 +1,22 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>View and play every game across your entire library.</text>
+            <text lang="de">Sie können jedes Spiel in Ihrer gesamten Bibliothek anzeigen und spielen.</text>
+            <text lang="es">Visualiza y juega a todos los juegos de tu biblioteca.</text>
+            <text lang="fr">Visualisez et jouez à tous les jeux de votre bibliothèque.</text>
+            <text lang="it">Visualizzate e giocate a tutti i giochi della vostra libreria.</text>
+            <text lang="ja">ライブラリ全体のすべて
+のゲームを表示し、再生
+します。</text>
+            <text lang="ko">전체 라이브러리에서 모든 게임을 보고 플레이하세요.</text>
+            <text lang="pl">Przeglądaj i graj w każdą grę w całej swojej bibliotece.</text>
+            <text lang="pt,pt-br">Visualize e jogue todos os jogos de toda a sua biblioteca.</text>
+            <text lang="ru">Просматривайте и играйте в каждую игру из всей вашей библиотеки.</text>
+            <text lang="sv">Visa och spela varje spel i hela ditt bibliotek.</text>
+            <text lang="zh,zh-cn">查看并玩遍整个游戏库中
+的每款游戏。</text>
+        </text>
+    </view>
+</theme>

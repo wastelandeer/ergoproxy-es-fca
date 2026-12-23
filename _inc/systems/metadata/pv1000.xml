@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Casio PV-1000 is a third-generation home video game console manufactured by Casio and released in Japan in 1983.</text>
+            <text lang="de">Das Casio PV-1000 ist eine Heimvideospielkonsole der dritten Generation, die von Casio hergestellt und 1983 in Japan...</text>
+            <text lang="es">La Casio PV-1000 es una videoconsola doméstica de tercera generación fabricada por Casio y lanzada en Japón en 1983.</text>
+            <text lang="fr">La Casio PV-1000 est une console de jeu vidéo de salon de troisième génération fabriquée par Casio et commercialisée au...</text>
+            <text lang="it">Il Casio PV-1000 è una console per videogiochi di terza generazione prodotta da Casio e rilasciata in Giappone nel 1983.</text>
+            <text lang="ja">カシオPV-1000は、
+1983年に日本で発売さ
+れたカシオ製の第3世代
+家庭用ゲーム機。発売か
+ら1年足らずで生産...</text>
+            <text lang="ko">카시오 PV-1000은 카시오에서 제조한 3세대 가정용 비디오 게임 콘솔로 1983년 일본에서 출시되었습니다.</text>
+            <text lang="pl">Casio PV-1000 to domowa konsola do gier wideo trzeciej generacji wyprodukowana przez Casio i wydana w Japonii w 1983...</text>
+            <text lang="pt,pt-br">O Casio PV-1000 é um console de videogame doméstico de terceira geração fabricado pela Casio e lançado no Japão em 1983.</text>
+            <text lang="ru">Casio PV-1000 - домашняя игровая приставка третьего поколения, выпущенная компанией Casio в Японии в 1983 году.</text>
+            <text lang="sv">Casio PV-1000 är en tredje generationens hemkonsol för videospel som tillverkades av Casio och släpptes i Japan 1983.</text>
+            <text lang="zh,zh-cn">卡西欧 PV-1000是卡西
+欧公司生产的第三代家用
+视频游戏机，1983 年在
+日本发布。发售不到一年
+即停产。PV-1000...</text>
+        </text>
+    </view>
+</theme>

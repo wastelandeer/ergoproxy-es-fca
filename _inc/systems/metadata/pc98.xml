@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The NEC PC-9800 was line of personal computers developed in 1982 in Japan by NEC Corporation based on IBM, aimed...</text>
+            <text lang="de">Der NEC PC-9800 war eine Reihe von Personal Computern, die 1982 in Japan von der NEC Corporation auf der Grundlage von...</text>
+            <text lang="es">El NEC PC-9800 fue una línea de ordenadores personales desarrollada en 1982 en Japón por NEC Corporation basándose en...</text>
+            <text lang="fr">Le NEC PC-9800 était une gamme d'ordinateurs personnels développée en 1982 au Japon par NEC Corporation sur la base...</text>
+            <text lang="it">Il NEC PC-9800 era una linea di personal computer sviluppata nel 1982 in Giappone da NEC Corporation sulla base di IBM...</text>
+            <text lang="ja">NEC PC-9800は、日本
+電気株式会社が1982年
+にIBMをベースに開発し
+た日本市場専用のパーソ
+ナルコンピュータである。</text>
+            <text lang="ko">NEC PC-9800은 1982년 일본에서 IBM을 기반으로 NEC Corporation이 일본 시장만을 겨냥해 개발한 개인용 컴퓨터 제품군입니다.</text>
+            <text lang="pl">NEC PC-9800 był linią komputerów osobistych opracowanych w 1982 roku w Japonii przez NEC Corporation w oparciu o IBM...</text>
+            <text lang="pt,pt-br">O NEC PC-9800 foi uma linha de computadores pessoais desenvolvida em 1982 no Japão pela NEC Corporation com base na IBM...</text>
+            <text lang="ru">NEC PC-9800 - линейка персональных компьютеров, разработанная в 1982 году в Японии компанией NEC Corporation на...</text>
+            <text lang="sv">NEC PC-9800 var en serie persondatorer som utvecklades 1982 i Japan av NEC Corporation, baserade på IBM, och som...</text>
+            <text lang="zh,zh-cn">NEC PC-9800 是日本
+NEC公司 1982 年在
+IBM 基础上开发的个人
+电脑系列，专门面向日本
+市场。</text>
+        </text>
+    </view>
+</theme>

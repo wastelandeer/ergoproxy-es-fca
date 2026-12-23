@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>EasyRPG is a free, open source engine to create RPG games, aiming to be also compatible with all RPG Maker 2000 and RPG...</text>
+            <text lang="de">EasyRPG ist eine kostenlose Open-Source-Engine zur Erstellung von RPG-Spielen, die auch mit allen RPG Maker 2000- und RPG...</text>
+            <text lang="es">EasyRPG es un motor libre y de código abierto para crear juegos RPG, que pretende ser también compatible con todos los...</text>
+            <text lang="fr">EasyRPG est un moteur gratuit et open source pour créer des jeux RPG, visant à être également compatible avec tous les...</text>
+            <text lang="it">EasyRPG è un motore gratuito e open source per la creazione di giochi RPG, con l'obiettivo di essere compatibile anche...</text>
+            <text lang="ja">EasyRPGはフリーでオー
+プンソースのRPGゲーム
+作成エンジンで、RPGツ
+クール2000とRPGツクー
+ル2003のすべての...</text>
+            <text lang="ko">EasyRPG는 RPG 게임을 제작할 수 있는 무료 오픈 소스 엔진으로, 모든 RPG Maker 2000 및 RPG Maker 2003 게임과도 호환되는 것을 목...</text>
+            <text lang="pl">EasyRPG to darmowy, otwarty silnik do tworzenia gier RPG, który ma być kompatybilny ze wszystkimi grami RPG Maker 2000 i...</text>
+            <text lang="pt,pt-br">O EasyRPG é um mecanismo gratuito e de código aberto para criar jogos de RPG, com o objetivo de ser compatível com todos...</text>
+            <text lang="ru">EasyRPG - это бесплатный движок с открытым исходным кодом для создания ролевых игр, совместимый со всеми...</text>
+            <text lang="sv">EasyRPG är en gratis motor med öppen källkod för att skapa RPG-spel, med målet att vara kompatibel med alla RPG Maker...</text>
+            <text lang="zh,zh-cn">EasyRPG 是一款用于创
+建RPG 游戏的免费开源
+引擎，其目标是兼容所有
+RPGMaker 2000 和
+RPGMaker 2003 游戏。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Nintendo DS or simply, DS, is a 32-bit dual-screen handheld game console developed and released by Nintendo.</text>
+            <text lang="de">Der Nintendo DS oder einfach DS ist eine von Nintendo entwickelte und herausgegebene 32-Bit-Handheld-Spielkonsole mit...</text>
+            <text lang="es">The Nintendo DS or simply, DS, is a 32-bit dual-screen handheld game console developed and released by Nintendo.</text>
+            <text lang="fr">La Nintendo DS, ou plus simplement DS, est une console de jeu portable 32 bits à double écran développée et...</text>
+            <text lang="it">Il Nintendo DS, o semplicemente DS, è una console portatile a doppio schermo a 32 bit sviluppata e pubblicata da...</text>
+            <text lang="ja">ニンテンドーDSは、任
+天堂が開発・発売した
+32ビット2画面携帯ゲー
+ム機である。2004年11
+月21日に北米で発...</text>
+            <text lang="ko">닌텐도 DS 또는 간단히 DS는 닌텐도에서 개발 및 출시한 32비트 듀얼 스크린 휴대용 게임 콘솔입니다.</text>
+            <text lang="pl">Nintendo DS lub po prostu DS to 32-bitowa przenośna konsola do gier z dwoma ekranami, opracowana i wydana przez Nintendo.</text>
+            <text lang="pt,pt-br">O Nintendo DS, ou simplesmente DS, é um console de jogos portátil com tela dupla de 32 bits desenvolvido e lançado pela...</text>
+            <text lang="ru">Nintendo DS или просто DS - 32-битная портативная игровая консоль с двумя экранами, разработанная и выпущенная...</text>
+            <text lang="sv">Nintendo DS, eller helt enkelt DS, är en 32-bitars handhållen spelkonsol med dubbla skärmar som utvecklats och släppts av...</text>
+            <text lang="zh,zh-cn">任天堂 DS 或简称 DS，
+是任天堂开发并发布的
+32 位双屏幕掌上游戏机。
+该设备于 2004 年 11
+月 21 日在北美上市。</text>
+        </text>
+    </view>
+</theme>

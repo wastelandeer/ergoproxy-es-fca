@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Spectravideo International Limited was an American computer manufacturer and software house.</text>
+            <text lang="de">Spectravideo International Limited war ein amerikanischer Computerhersteller und Softwarehersteller.</text>
+            <text lang="es">Spectravideo International Limited era un fabricante estadounidense de ordenadores y software.</text>
+            <text lang="fr">Spectravideo International Limited était un fabricant d'ordinateurs et un éditeur de logiciels américain.</text>
+            <text lang="it">Spectravideo International Limited era un produttore di computer e software house americano.</text>
+            <text lang="ja">スペクトラビデオ・イン
+ターナショナル・リミテ
+ッドはアメリカのコンピ
+ューターメーカーであり、
+ソフトウェアハウス...</text>
+            <text lang="ko">스펙트라비디오 인터내셔널 리미티드는 미국의 컴퓨터 제조업체이자 소프트웨어 회사입니다.</text>
+            <text lang="pl">Spectravideo International Limited był amerykańskim producentem komputerów i oprogramowania.</text>
+            <text lang="pt,pt-br">A Spectravideo International Limited era uma empresa americana fabricante de computadores e software.</text>
+            <text lang="ru">Spectravideo International Limited - американский производитель компьютеров и программного обеспечения.</text>
+            <text lang="sv">Spectravideo International Limited var en amerikansk datortillverkare och programvaruhus.</text>
+            <text lang="zh,zh-cn">Spectravideo 国际有
+限公司是一家美国计算机
+制造商和软件公司。该公
+司原名SpectraVision，
+由Harry Fox 于...</text>
+        </text>
+    </view>
+</theme>

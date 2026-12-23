@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Quake is a first-person shooter game developed by id Software and published by GT Interactive.</text>
+            <text lang="de">Quake ist ein Ego-Shooter-Spiel, das von id Software entwickelt und von GT Interactive veröffentlicht wurde.</text>
+            <text lang="es">Quake es un juego de disparos en primera persona desarrollado por id Software y publicado por GT Interactive.</text>
+            <text lang="fr">Quake est un jeu de tir à la première personne développé par id Software et publié par GT Interactive.</text>
+            <text lang="it">Quake è uno sparatutto in prima persona sviluppato da id Software e pubblicato da GT Interactive.</text>
+            <text lang="ja">Quakeはid Softwareが
+開発し、GT
+Interactiveが発売し
+たファーストパーソンシ
+ューティングゲーム...</text>
+            <text lang="ko">퀘이크는 id 소프트웨어에서 개발하고 GT 인터랙티브에서 퍼블리싱한 1인칭 슈팅 게임입니다.</text>
+            <text lang="pl">Quake to strzelanka pierwszoosobowa stworzona przez id Software i wydana przez GT Interactive.</text>
+            <text lang="pt,pt-br">Quake é um jogo de tiro em primeira pessoa desenvolvido pela id Software e publicado pela GT Interactive.</text>
+            <text lang="ru">Quake - шутер от первого лица, разработанный id Software и изданный GT Interactive.</text>
+            <text lang="sv">Quake är ett förstapersonsskjutspel som utvecklats av id Software och publicerats av GT Interactive.</text>
+            <text lang="zh,zh-cn">Quake 是一款第一人称
+射击游戏，由 id
+Software 开发，GT
+Interactive 发行。它
+是 Quake 系列的第...</text>
+        </text>
+    </view>
+</theme>

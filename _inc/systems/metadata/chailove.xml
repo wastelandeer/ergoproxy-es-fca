@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>ChaiLove is an awesome framework you can use to make 2D games in ChaiScript.</text>
+            <text lang="de">ChaiLove ist ein großartiges Framework, mit dem Sie 2D-Spiele in ChaiScript erstellen können.</text>
+            <text lang="es">ChaiLove es un impresionante framework que puedes usar para hacer juegos 2D en ChaiScript.</text>
+            <text lang="fr">ChaiLove est un framework génial que vous pouvez utiliser pour créer des jeux 2D en ChaiScript.</text>
+            <text lang="it">ChaiLove è un framework fantastico che si può usare per creare giochi 2D in ChaiScript.</text>
+            <text lang="ja">ChaiLoveは
+ChaiScriptで2Dゲーム
+を作るための素晴らしい
+フレームワークです。フ
+リー、オープンソー...</text>
+            <text lang="ko">ChaiLove는 ChaiScript로 2D 게임을 만드는 데 사용할 수 있는 멋진 프레임워크입니다.</text>
+            <text lang="pl">ChaiLove to niesamowity framework, którego można używać do tworzenia gier 2D w ChaiScript.</text>
+            <text lang="pt,pt-br">O ChaiLove é uma estrutura incrível que você pode usar para criar jogos 2D em ChaiScript.</text>
+            <text lang="ru">ChaiLove - это потрясающий фреймворк, который можно использовать для создания 2D-игр на ChaiScript.</text>
+            <text lang="sv">ChaiLove är ett fantastiskt ramverk som du kan använda för att skapa 2D-spel i ChaiScript.</text>
+            <text lang="zh,zh-cn">ChaiLove 是一个超棒
+的框架，你可以用它在
+ChaiScript 中制作 2D
+游戏。它免费、开源，通
+过...</text>
+        </text>
+    </view>
+</theme>

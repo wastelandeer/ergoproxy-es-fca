@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The FM-7 is a home computer created by Fujitsu. It was first released in 1982 and was sold in Japan and Spain.</text>
+            <text lang="de">Der FM-7 ist ein von Fujitsu entwickelter Heimcomputer. Er wurde erstmals 1982 veröffentlicht und in Japan und Spanien...</text>
+            <text lang="es">El FM-7 es un ordenador doméstico creado por Fujitsu. Salió al mercado en 1982 y se vendió en Japón y España.</text>
+            <text lang="fr">Le FM-7 est un ordinateur domestique créé par Fujitsu. Il a été commercialisé pour la première fois en 1982 au Japon et...</text>
+            <text lang="it">L'FM-7 è un home computer creato da Fujitsu. È stato rilasciato per la prima volta nel 1982 ed è stato venduto in...</text>
+            <text lang="ja">FM-7は富士通が作った
+家庭用コンピュータであ
+る。1982年に発売され、
+日本とスペインで販売さ
+れた。</text>
+            <text lang="ko">FM-7은 후지쯔에서 만든 가정용 컴퓨터입니다. 1982년에 처음 출시되어 일본과 스페인에서 판매되었습니다.</text>
+            <text lang="pl">FM-7 to komputer domowy stworzony przez firmę Fujitsu. Po raz pierwszy został wydany w 1982 roku i był sprzedawany w...</text>
+            <text lang="pt,pt-br">O FM-7 é um computador doméstico criado pela Fujitsu. Foi lançado pela primeira vez em 1982 e foi vendido no Japão e na...</text>
+            <text lang="ru">FM-7 - домашний компьютер, созданный компанией Fujitsu. Впервые он был выпущен в 1982 году и продавался в...</text>
+            <text lang="sv">FM-7 är en hemdator som skapades av Fujitsu. Den släpptes första gången 1982 och såldes i Japan och Spanien.</text>
+            <text lang="zh,zh-cn">FM-7是富士通公司推出
+的一款家用电脑。它于
+1982 年首次发布，在日
+本和西班牙销售。</text>
+        </text>
+    </view>
+</theme>

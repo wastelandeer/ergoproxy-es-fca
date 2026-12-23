@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Magnavox Odyssey 2, also known as Philips Odyssey 2, is a second generation home video game console that was released...</text>
+            <text lang="de">Die Magnavox Odyssey 2, auch bekannt als Philips Odyssey 2, ist eine Heimvideospielkonsole der zweiten Generation, die...</text>
+            <text lang="es">La Magnavox Odyssey 2, también conocida como Philips Odyssey 2, es una videoconsola doméstica de segunda generación que...</text>
+            <text lang="fr">La Magnavox Odyssey 2, également connue sous le nom de Philips Odyssey 2, est une console de jeux vidéo de salon de...</text>
+            <text lang="it">La Magnavox Odyssey 2, nota anche come Philips Odyssey 2, è una console per videogiochi domestica di seconda generazione...</text>
+            <text lang="ja">マグナボックス・オデッ
+セイ2は、フィリップス・
+オデッセイ2としても知
+られ、1978年に発売さ
+れた第2世代の家庭...</text>
+            <text lang="ko">마그네박스 오디세이 2는 필립스 오디세이 2라고도 하며 1978년에 출시된 2세대 가정용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Magnavox Odyssey 2, znana również jako Philips Odyssey 2, to domowa konsola do gier wideo drugiej generacji, która...</text>
+            <text lang="pt,pt-br">O Magnavox Odyssey 2, também conhecido como Philips Odyssey 2, é um console de videogame doméstico de segunda geração...</text>
+            <text lang="ru">Magnavox Odyssey 2, также известная как Philips Odyssey 2, - домашняя игровая приставка второго поколения...</text>
+            <text lang="sv">Magnavox Odyssey 2, även känd som Philips Odyssey 2, är en andra generationens videospelskonsol för hemmabruk som...</text>
+            <text lang="zh,zh-cn">Magnavox Odyssey 2，
+又称飞利浦 Odyssey 2，
+是1978 年发布的第二代
+家用视频游戏机。</text>
+        </text>
+    </view>
+</theme>

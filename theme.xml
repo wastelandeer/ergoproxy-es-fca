@@ -1,42 +1,45 @@
-<theme>
+<!-- Ergo Proxy (Revisited) for EmulationStation-fcamod -->
+<theme defaultView="grid">
+    <formatVersion>6</formatVersion>
 
-    <variables>
-        <rootpath>./</rootpath>
-    </variables>
+    <!-- Artwork fallbacks first, then whatever the current system overrides -->
+    <include>./_inc/systems/metadata/_default.xml</include>
+    <include>./_inc/systems/metadata/${system.theme}.xml</include>
 
-    <include>${rootpath}/navigationsounds.xml</include>
+    <!-- fcamod cannot detect the aspect ratio. The first entry that applies is the default:
+         3:2 on 480x320 screens, 4:3 on everything else. -->
+    <subset name="ratio" displayName="Screen aspect ratio">
+        <include name="3-2" displayName="3:2" tinyScreen="true">./layout/ratio-3-2-small.xml</include>
+        <include name="4-3" displayName="4:3">./layout/ratio-4-3.xml</include>
+        <include name="3-2" displayName="3:2" tinyScreen="false">./layout/ratio-3-2.xml</include>
+        <include name="16-9" displayName="16:9">./layout/ratio-16-9.xml</include>
+        <include name="1-1" displayName="1:1">./layout/ratio-1-1.xml</include>
+    </subset>
 
-    <include>${rootpath}/_inc/systems/metadata-global/_default.xml</include>
-    <include>${rootpath}/_inc/systems/metadata-global/${system.theme}.xml</include>
+    <include>./layout/system.xml</include>
+    <include>./layout/gamelist.xml</include>
+    <include>./layout/menu.xml</include>
 
-    <include>${rootpath}/colors.xml</include>
+    <subset name="gamelistview" displayName="Carousel" appliesTo="grid">
+        <include name="carousel-1" displayName="Carousel 1 (selected left)">./layout/carousel-1.xml</include>
+        <include name="carousel-2" displayName="Carousel 2 (centered)">./layout/carousel-2.xml</include>
+        <include name="carousel-3" displayName="Carousel 3 (centered, small)">./layout/carousel-3.xml</include>
+    </subset>
 
-     <view name="system">
-           <gameselector name="video-selector">
-                <selection>random</selection>
-           </gameselector>
-     </view>
+    <subset name="artwork" displayName="Game artwork" appliesTo="grid">
+        <include name="cover" displayName="Cover / 3D box (thumbnail)">./layout/artwork-cover.xml</include>
+        <include name="image" displayName="Screenshot / Miximage (image)">./layout/artwork-image.xml</include>
+        <include name="marquee" displayName="Logo (marquee)">./layout/artwork-marquee.xml</include>
+    </subset>
 
-    <variant name="carousel-1">
-        <include>${rootpath}/carousel1_19.5-9.xml</include>
-        <include>${rootpath}/carousel1_16-9.xml</include>
-        <include>${rootpath}/carousel1_16-10.xml</include>
-        <include>${rootpath}/carousel1_4-3.xml</include>
-    </variant>
+    <subset name="artworkfit" displayName="Artwork fit" appliesTo="grid">
+        <include name="crop" displayName="Crop to fill">./layout/fit-crop.xml</include>
+        <include name="contain" displayName="Keep aspect ratio">./layout/fit-contain.xml</include>
+        <include name="stretch" displayName="Stretch / squash">./layout/fit-stretch.xml</include>
+    </subset>
 
-    <variant name="carousel-2">
-        <include>${rootpath}/carousel2_19.5-9.xml</include>
-        <include>${rootpath}/carousel2_16-9.xml</include>
-        <include>${rootpath}/carousel2_16-10.xml</include>
-        <include>${rootpath}/carousel2_4-3.xml</include>
-    </variant>
-
-    <variant name="carousel-3">
-        <include>${rootpath}/carousel3_19.5-9.xml</include>
-        <include>${rootpath}/carousel3_16-9.xml</include>
-        <include>${rootpath}/carousel3_16-10.xml</include>
-        <include>${rootpath}/carousel3_4-3.xml</include>
-    </variant>
-
+    <subset name="corners" displayName="Artwork corners" appliesTo="grid">
+        <include name="square" displayName="Square">./layout/corners-square.xml</include>
+        <include name="rounded" displayName="Rounded">./layout/corners-rounded.xml</include>
+    </subset>
 </theme>
-

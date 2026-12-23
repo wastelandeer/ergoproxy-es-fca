@@ -1,0 +1,10 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>auto-allgames</artController>
+        <artFanartLeft>auto-allgames</artFanartLeft>
+        <artFanartRight>auto-allgames</artFanartRight>
+        <artLogo>auto-allgames</artLogo>
+        <artLogoColor>auto-allgames</artLogoColor>
+    </variables>
+</theme>

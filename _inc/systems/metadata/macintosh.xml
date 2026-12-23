@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Macintosh is a family of personal computers designed, manufactured, and sold by Apple Inc. since January 1984.</text>
+            <text lang="de">Der Macintosh ist eine Familie von Personal Computern, die von Apple Inc. seit Januar 1984 entwickelt, hergestellt und...</text>
+            <text lang="es">El Macintosh es una familia de ordenadores personales diseñados, fabricados y vendidos por Apple Inc. desde enero de...</text>
+            <text lang="fr">Le Macintosh est une famille d'ordinateurs personnels conçus, fabriqués et vendus par Apple Inc. depuis janvier 1984.</text>
+            <text lang="it">Il Macintosh è una famiglia di personal computer progettati, prodotti e venduti da Apple Inc. dal gennaio 1984.</text>
+            <text lang="ja">マッキントッシュは、ア
+ップル社が1984年1月か
+ら設計・製造・販売して
+いるパーソナルコンピュー
+タのファミリー。</text>
+            <text lang="ko">매킨토시는 1984년 1월부터 Apple Inc.에서 설계, 제조 및 판매한 개인용 컴퓨터 제품군입니다.</text>
+            <text lang="pl">Macintosh to rodzina komputerów osobistych zaprojektowanych, wyprodukowanych i sprzedawanych przez Apple Inc. od stycznia...</text>
+            <text lang="pt,pt-br">O Macintosh é uma família de computadores pessoais projetados, fabricados e vendidos pela Apple Inc. desde janeiro de...</text>
+            <text lang="ru">Macintosh - семейство персональных компьютеров, разработанных, производимых и продаваемых компанией Apple Inc....</text>
+            <text lang="sv">Macintosh är en familj av persondatorer som designats, tillverkats och sålts av Apple Inc sedan januari 1984.</text>
+            <text lang="zh,zh-cn">Macintosh是苹果公司
+自1984 年 1 月起设计、
+制造和销售的个人电脑系
+列。最初的 Macintosh
+是第一款成功的大众...</text>
+        </text>
+    </view>
+</theme>

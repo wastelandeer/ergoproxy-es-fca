@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Neo Geo CD is the second home video game console of SNK Corporation's Neo Geo family, released in September 9, 1994...</text>
+            <text lang="de">Die Neo Geo CD ist die zweite Heimvideospielkonsole der Neo Geo-Familie der SNK Corporation, die am 9. September 1994...</text>
+            <text lang="es">La Neo Geo CD es la segunda videoconsola doméstica de la familia Neo Geo de SNK Corporation, lanzada el 9 de septiembre...</text>
+            <text lang="fr">La Neo Geo CD est la deuxième console de jeux vidéo de salon de la famille Neo Geo de SNK Corporation, sortie le 9...</text>
+            <text lang="it">Il Neo Geo CD è la seconda console per videogiochi domestici della famiglia Neo Geo di SNK Corporation, uscita il 9...</text>
+            <text lang="ja">ネオジオCDは、株式会
+社SNKのネオジオファミ
+リーの2番目の家庭用ゲー
+ム機で、カートリッジ式
+の同等機種から4年...</text>
+            <text lang="ko">네오지오 CD는 카트리지 기반 제품보다 4년 뒤인 1994년 9월 9일에 출시된 SNK Corporation의 네오지오 제품군의 두 번째 가정용 비디...</text>
+            <text lang="pl">Neo Geo CD to druga domowa konsola do gier wideo z rodziny Neo Geo firmy SNK Corporation, wydana 9 września 1994 roku...</text>
+            <text lang="pt,pt-br">O Neo Geo CD é o segundo console de videogame doméstico da família Neo Geo da SNK Corporation, lançado em 9 de setembro...</text>
+            <text lang="ru">Neo Geo CD - вторая домашняя игровая консоль семейства Neo Geo от SNK Corporation, выпущенная 9 сентября 1994...</text>
+            <text lang="sv">Neo Geo CD är den andra videospelskonsolen för hemmabruk i SNK Corporations Neo Geo-familj och släpptes den 9 september...</text>
+            <text lang="zh,zh-cn">Neo Geo CD是 SNK 公
+司的Neo Geo 系列的第
+二款家用视频游戏机，于
+1994 年 9月 9 日发布，
+比同类卡带游戏机晚...</text>
+        </text>
+    </view>
+</theme>

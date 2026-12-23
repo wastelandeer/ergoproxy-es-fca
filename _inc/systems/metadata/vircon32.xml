@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Vircon32 is a virtual console inspired by classic 16- and 32-bit systems as well as the arcade era.</text>
+            <text lang="de">Vircon32 ist eine virtuelle Konsole, die von klassischen 16- und 32-Bit-Systemen sowie von der Arcade-Ära inspiriert ist.</text>
+            <text lang="es">Vircon32 es una consola virtual inspirada en los sistemas clásicos de 16 y 32 bits, así como en la era arcade.</text>
+            <text lang="fr">Vircon32 est une console virtuelle inspirée des systèmes 16 et 32 bits classiques et de l'ère de l'arcade.</text>
+            <text lang="it">Vircon32 è una console virtuale ispirata ai classici sistemi a 16 e 32 bit e all'era degli arcade.</text>
+            <text lang="ja">Vircon32は、古典的な
+16ビットと32ビットの
+システムとアーケード時
+代に触発された仮想コン
+ソールです。</text>
+            <text lang="ko">Vircon32는 고전적인 16비트 및 32비트 시스템과 아케이드 시대에서 영감을 받은 가상 콘솔입니다.</text>
+            <text lang="pl">Vircon32 to wirtualna konsola inspirowana klasycznymi 16- i 32-bitowymi systemami, a także erą arcade.</text>
+            <text lang="pt,pt-br">O Vircon32 é um console virtual inspirado nos sistemas clássicos de 16 e 32 bits, bem como na era dos fliperamas.</text>
+            <text lang="ru">Vircon32 - это виртуальная консоль, вдохновленная классическими 16- и 32-битными системами, а также эпохой аркад.</text>
+            <text lang="sv">Vircon32 är en virtuell konsol som är inspirerad av klassiska 16- och 32-bitars system samt av arkadtiden.</text>
+            <text lang="zh,zh-cn">Vircon32 是一款虚拟
+控制台，其灵感来自经典
+的 16位和 32 位系统以
+及街机时代。</text>
+        </text>
+    </view>
+</theme>

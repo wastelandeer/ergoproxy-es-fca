@@ -1,0 +1,25 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Taito Type X is an arcade system board released in 2004 by game developer and publisher Taito.</text>
+            <text lang="de">Das Taito Type X ist ein Arcade-System-Board, das 2004 vom Spieleentwickler und -verleger Taito herausgegeben wurde.</text>
+            <text lang="es">La Taito Type X es una placa de sistema arcade lanzada en 2004 por el desarrollador y editor de juegos Taito.</text>
+            <text lang="fr">Le Taito Type X est un système d'arcade sorti en 2004 par le développeur et éditeur de jeux Taito.</text>
+            <text lang="it">Il Taito Type X è una scheda di sistema arcade rilasciata nel 2004 dallo sviluppatore ed editore di giochi Taito.</text>
+            <text lang="ja">タイトータイプXは、ゲー
+ム開発・発売元のタイトー
+が2004年に発売したアー
+ケード用システム基板。</text>
+            <text lang="ko">타이토 타입 X는 게임 개발사이자 퍼블리셔인 타이토가 2004년에 출시한 아케이드 시스템 보드입니다.</text>
+            <text lang="pl">Taito Type X to zręcznościowa płyta systemowa wydana w 2004 roku przez producenta i wydawcę gier Taito.</text>
+            <text lang="pt,pt-br">O Taito Type X é uma placa de sistema de arcade lançada em 2004 pela desenvolvedora e editora de jogos Taito.</text>
+            <text lang="ru">Taito Type X - это настольная аркадная система, выпущенная в 2004 году разработчиком и издателем игр Taito.</text>
+            <text lang="sv">Taito Type X är ett kort för arkadsystem som släpptes 2004 av spelutvecklaren och förläggaren Taito.</text>
+            <text lang="zh,zh-cn">Taito Type X 是游戏
+开发商和发行商 Taito
+于2004 年发布的一款街
+机系统板卡。</text>
+        </text>
+    </view>
+</theme>

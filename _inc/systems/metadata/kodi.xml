@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Kodi is a free and open-source media player software application developed by the XBMC Foundation, a non-profit...</text>
+            <text lang="de">Kodi ist eine kostenlose und quelloffene Media-Player-Software, die von der XBMC Foundation, einem gemeinnützigen...</text>
+            <text lang="es">Kodi es una aplicación de software de reproducción multimedia gratuita y de código abierto desarrollada por la Fundación...</text>
+            <text lang="fr">Kodi est un logiciel de lecture multimédia libre et gratuit développé par la Fondation XBMC, un consortium technologique...</text>
+            <text lang="it">Kodi è un'applicazione software per lettori multimediali gratuita e open-source sviluppata dalla XBMC Foundation, un...</text>
+            <text lang="ja">Kodiは、非営利の技術
+コンソーシアムである
+XBMC財団によって開発
+されたフリーでオープン
+ソースのメディアプ...</text>
+            <text lang="ko">Kodi는 비영리 기술 컨소시엄인 XBMC 재단에서 개발한 무료 오픈 소스 미디어 플레이어 소프트웨어 애플리케이션입니다.</text>
+            <text lang="pl">Kodi to darmowy odtwarzacz multimedialny o otwartym kodzie źródłowym, opracowany przez XBMC Foundation, konsorcjum...</text>
+            <text lang="pt,pt-br">O Kodi é um aplicativo de software reprodutor de mídia gratuito e de código aberto desenvolvido pela XBMC Foundation, um...</text>
+            <text lang="ru">Kodi - это бесплатный медиаплеер с открытым исходным кодом, разработанный некоммерческим технологическим...</text>
+            <text lang="sv">Kodi är en mediaspelare med fri och öppen källkod som utvecklats av XBMC Foundation, ett icke vinstdrivande...</text>
+            <text lang="zh,zh-cn">Kodi 是由非营利技术联
+盟XBMC 基金会开发的一
+款免费开源媒体播放器软
+件应用程序。</text>
+        </text>
+    </view>
+</theme>

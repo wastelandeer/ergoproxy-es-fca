@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Welback Holdings Mega Duck, usually just referred to as Mega Duck, is a fourth generation handheld video game console...</text>
+            <text lang="de">Die Welback Holdings Mega Duck, meist nur als Mega Duck bezeichnet, ist eine Handheld-Videospielkonsole der vierten...</text>
+            <text lang="es">La Mega Duck de Welback Holdings, normalmente conocida como Mega Duck, es una videoconsola portátil de cuarta generación...</text>
+            <text lang="fr">La Mega Duck de Welback Holdings, généralement appelée Mega Duck, est une console de jeu vidéo portable de quatrième...</text>
+            <text lang="it">Il Welback Holdings Mega Duck, solitamente indicato solo come Mega Duck, è una console per videogiochi portatile di...</text>
+            <text lang="ja">Welback Holdings
+MegaDuckは、
+WelbackHoldingsが開
+発・販売した第4世代の
+携帯ゲーム機である...</text>
+            <text lang="ko">일반적으로 메가덕이라고 불리는 웰백 홀딩스 메가덕은 웰백 홀딩스에서 개발 및 유통한 4세대 휴대용 비디오 게임 콘솔로, 크리에트로...</text>
+            <text lang="pl">Welback Holdings Mega Duck, zwykle określana po prostu jako Mega Duck, to przenośna konsola do gier wideo czwartej...</text>
+            <text lang="pt,pt-br">O Welback Holdings Mega Duck, geralmente chamado apenas de Mega Duck, é um console de videogame portátil de quarta...</text>
+            <text lang="ru">Welback Holdings Mega Duck, обычно называемая просто Mega Duck, - это портативная игровая консоль четвертого...</text>
+            <text lang="sv">Welback Holdings Mega Duck, vanligtvis bara kallad Mega Duck, är en fjärde generationens handhållen videospelskonsol som...</text>
+            <text lang="zh,zh-cn">Welback Holdings
+MegaDuck，通常简称为
+MegaDuck，是由
+WelbackHoldings 开发
+和发行的第四代掌上...</text>
+        </text>
+    </view>
+</theme>

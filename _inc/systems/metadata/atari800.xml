@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Atari 8-bit family is a series of 8-bit home computers introduced by Atari, Inc. in 1979 as the Atari 400 and Atari...</text>
+            <text lang="de">Die Atari 8-Bit-Familie ist eine Serie von 8-Bit-Heimcomputern, die 1979 von Atari, Inc. als Atari 400 und Atari 800...</text>
+            <text lang="es">La familia Atari de 8 bits es una serie de ordenadores domésticos de 8 bits presentada por Atari, Inc. en 1979 como Atari...</text>
+            <text lang="fr">La famille Atari 8-bit est une série d'ordinateurs domestiques 8-bit introduits par Atari, Inc. en 1979 sous le nom...</text>
+            <text lang="it">La famiglia Atari 8-bit è una serie di home computer a 8 bit introdotta da Atari, Inc. nel 1979 come Atari 400 e Atari...</text>
+            <text lang="ja">アタリ8ビットファミリー
+は、アタリ社が1979年
+にアタリ400とアタリ
+800として発表し、1992
+年まで製造した8ビ...</text>
+            <text lang="ko">아타리 8비트 제품군은 1979년 아타리 400 및 아타리 800으로 출시되어 1992년까지 생산된 일련의 8비트 가정용 컴퓨터입니다.</text>
+            <text lang="pl">Rodzina Atari 8-bit to seria 8-bitowych komputerów domowych wprowadzonych przez Atari, Inc. w 1979 roku jako Atari 400 i...</text>
+            <text lang="pt,pt-br">A família Atari de 8 bits é uma série de computadores domésticos de 8 bits lançada pela Atari, Inc. em 1979 como Atari...</text>
+            <text lang="ru">Семейство Atari 8-bit - серия 8-битных домашних компьютеров, представленная компанией Atari, Inc. в 1979 году...</text>
+            <text lang="sv">Atari 8-bitarsfamiljen är en serie 8-bitars hemdatorer som introducerades av Atari, Inc. 1979 som Atari 400 och Atari 800...</text>
+            <text lang="zh,zh-cn">雅达利 8 位系列是雅达
+利公司于 1979 年推出
+的 8位家用电脑系列，
+名为雅达利 400 和雅达
+利 800，一直生产...</text>
+        </text>
+    </view>
+</theme>

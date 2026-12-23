@@ -1,0 +1,22 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>View and play all of your favorite game ports.</text>
+            <text lang="de">Sie können alle Ihre Lieblingsspielportarten anzeigen und spielen.</text>
+            <text lang="es">Vea y juegue a todos sus puertos de juegos favoritos.</text>
+            <text lang="fr">Visualisez et jouez à tous vos jeux préférés.</text>
+            <text lang="it">Visualizzate e giocate a tutte le vostre porte di gioco preferite.</text>
+            <text lang="ja">お気に入りのゲームポー
+トをすべて表示してプレ
+イできます。</text>
+            <text lang="ko">좋아하는 게임 포트를 모두 보고 플레이하세요.</text>
+            <text lang="pl">Przeglądaj i graj we wszystkie swoje ulubione porty gier.</text>
+            <text lang="pt,pt-br">Visualize e jogue todas as portas de seus jogos favoritos.</text>
+            <text lang="ru">Просматривайте и играйте во все свои любимые игровые порты.</text>
+            <text lang="sv">Visa och spela alla dina favoritspelportar.</text>
+            <text lang="zh,zh-cn">查看并玩转您喜爱的所有
+游戏端口。</text>
+        </text>
+    </view>
+</theme>

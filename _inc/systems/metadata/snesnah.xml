@@ -1,0 +1,33 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artFanartLeft>snesna</artFanartLeft>
+        <artFanartRight>snesna</artFanartRight>
+        <artLogo>snesna</artLogo>
+        <artLogoColor>snesna</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Super Nintendo Entertainment System is a 16-bit home video game console developed by Nintendo that was released in...</text>
+            <text lang="de">Das Super Nintendo Entertainment System ist eine von Nintendo entwickelte 16-Bit-Videospielkonsole für den Heimgebrauch...</text>
+            <text lang="es">La Super Nintendo Entertainment System es una videoconsola doméstica de 16 bits desarrollada por Nintendo que salió a la...</text>
+            <text lang="fr">La Super Nintendo Entertainment System est une console de jeux vidéo de salon 16 bits développée par Nintendo et...</text>
+            <text lang="it">Il Super Nintendo Entertainment System è una console per videogiochi domestici a 16 bit sviluppata da Nintendo e uscita...</text>
+            <text lang="ja">スーパーファミコンは、
+任天堂が開発した16ビ
+ットの家庭用ゲーム機で、
+日本では1990年、北米
+では1991年、ヨー...</text>
+            <text lang="ko">슈퍼 닌텐도 엔터테인먼트 시스템은 닌텐도에서 개발한 16비트 가정용 비디오 게임 콘솔로 1990년 일본, 1991년 북미, 1992년 유럽 및...</text>
+            <text lang="pl">Super Nintendo Entertainment System to 16-bitowa domowa konsola do gier wideo opracowana przez Nintendo, która została...</text>
+            <text lang="pt,pt-br">O Super Nintendo Entertainment System é um console de videogame doméstico de 16 bits desenvolvido pela Nintendo, lançado...</text>
+            <text lang="ru">Super Nintendo Entertainment System - 16-битная домашняя игровая приставка, разработанная компанией Nintendo...</text>
+            <text lang="sv">Super Nintendo Entertainment System är en 16-bitars hemkonsol för videospel som utvecklats av Nintendo och som släpptes...</text>
+            <text lang="zh,zh-cn">超级任天堂娱乐系统是任
+天堂开发的一款 16 位
+家用视频游戏机，1990
+年在日本发布，1991 年
+在北美发布，1992...</text>
+        </text>
+    </view>
+</theme>

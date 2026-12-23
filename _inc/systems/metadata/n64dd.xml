@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The 64DD, colloquially referred to as the Nintendo 64DD, is a magnetic disk drive peripheral for the Nintendo 64 game...</text>
+            <text lang="de">Das 64DD, umgangssprachlich als Nintendo 64DD bezeichnet, ist ein von Nintendo entwickeltes Magnetplattenlaufwerk für die...</text>
+            <text lang="es">El 64DD, coloquialmente conocido como Nintendo 64DD, es un periférico de unidad de disco magnético para la videoconsola...</text>
+            <text lang="fr">Le 64DD, familièrement appelé Nintendo 64DD, est un périphérique de disque magnétique pour la console de jeu Nintendo 64...</text>
+            <text lang="it">Il 64DD, colloquialmente chiamato Nintendo 64DD, è una periferica a disco magnetico per la console Nintendo 64 sviluppata...</text>
+            <text lang="ja">64DD、俗称ニンテンドー
+64DDは、任天堂が開発
+したNINTENDO64ゲーム
+機用の磁気ディスクドラ
+イブ周辺機器である。</text>
+            <text lang="ko">구어체로 닌텐도 64DD라고 불리는 64DD는 닌텐도에서 개발한 닌텐도 64 게임 콘솔용 마그네틱 디스크 드라이브 주변기기입니다.</text>
+            <text lang="pl">64DD, potocznie określany jako Nintendo 64DD, to urządzenie peryferyjne z dyskiem magnetycznym dla konsoli do gier...</text>
+            <text lang="pt,pt-br">O 64DD, coloquialmente chamado de Nintendo 64DD, é um periférico de unidade de disco magnético para o console de jogos...</text>
+            <text lang="ru">64DD, в просторечии называемый Nintendo 64DD, - периферийное устройство на магнитном диске для игровой консоли...</text>
+            <text lang="sv">64DD, i dagligt tal kallad Nintendo 64DD, är en magnetisk hårddisk för spelkonsolen Nintendo 64 som utvecklats av...</text>
+            <text lang="zh,zh-cn">64DD，俗称任天堂
+64DD，是任天堂为任天
+堂 64 游戏机开发的磁
+盘驱动器外设。它最初于
+1995 年任天堂64...</text>
+        </text>
+    </view>
+</theme>

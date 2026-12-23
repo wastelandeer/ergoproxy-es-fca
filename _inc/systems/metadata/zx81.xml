@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The ZX81 is a home computer that was produced by Sinclair Research and manufactured in Dundee, Scotland, by Timex...</text>
+            <text lang="de">Der ZX81 ist ein Heimcomputer, der von Sinclair Research produziert und in Dundee, Schottland, von der Timex Corporation...</text>
+            <text lang="es">El ZX81 es un ordenador doméstico producido por Sinclair Research y fabricado en Dundee, Escocia, por Timex Corporation.</text>
+            <text lang="fr">Le ZX81 est un ordinateur domestique produit par Sinclair Research et fabriqué à Dundee, en Écosse, par Timex...</text>
+            <text lang="it">Lo ZX81 è un home computer prodotto da Sinclair Research e fabbricato a Dundee, in Scozia, da Timex Corporation.</text>
+            <text lang="ja">ZX81は、シンクレア・
+リサーチ社が製造し、タ
+イメックス社がスコット
+ランドのダンディーで製
+造した家庭用コンピ...</text>
+            <text lang="ko">ZX81은 싱클레어 리서치에서 생산하고 스코틀랜드 던디에 있는 티멕스 코퍼레이션에서 제조한 가정용 컴퓨터입니다.</text>
+            <text lang="pl">ZX81 to komputer domowy wyprodukowany przez Sinclair Research i wyprodukowany w Dundee w Szkocji przez Timex Corporation.</text>
+            <text lang="pt,pt-br">O ZX81 é um computador doméstico produzido pela Sinclair Research e fabricado em Dundee, Escócia, pela Timex Corporation.</text>
+            <text lang="ru">ZX81 - это домашний компьютер, выпущенный компанией Sinclair Research и произведенный в Данди, Шотландия...</text>
+            <text lang="sv">ZX81 är en hemdator som producerades av Sinclair Research och tillverkades i Dundee, Skottland, av Timex Corporation.</text>
+            <text lang="zh,zh-cn">ZX81 是一款家用电脑，
+由辛克莱研究公司生产，
+Timex 公司在苏格兰邓
+迪制造。它于 1981 年
+3 月在英国推出...</text>
+        </text>
+    </view>
+</theme>

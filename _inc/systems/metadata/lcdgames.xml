@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Handheld electronic games are very small, portable devices for playing interactive electronic games, often miniaturized...</text>
+            <text lang="de">Elektronische Handheld-Spiele sind sehr kleine, tragbare Geräte zum Spielen interaktiver elektronischer Spiele, oft...</text>
+            <text lang="es">Los juegos electrónicos portátiles son dispositivos muy pequeños y portátiles para jugar a juegos electrónicos...</text>
+            <text lang="fr">Les jeux électroniques de poche sont de très petits appareils portables permettant de jouer à des jeux électroniques...</text>
+            <text lang="it">I giochi elettronici portatili sono dispositivi molto piccoli e portatili per giocare a giochi elettronici interattivi...</text>
+            <text lang="ja">携帯型電子ゲームは、イ
+ンタラクティブな電子ゲー
+ムをプレイするための非
+常に小型の携帯機器であ
+り、ビデオゲームの...</text>
+            <text lang="ko">휴대용 전자 게임은 대화형 전자 게임을 플레이하기 위한 매우 작은 휴대용 장치로, 비디오 게임의 소형 버전인 경우가 많습니다.</text>
+            <text lang="pl">Ręczne gry elektroniczne to bardzo małe, przenośne urządzenia do grania w interaktywne gry elektroniczne, często...</text>
+            <text lang="pt,pt-br">Os jogos eletrônicos portáteis são dispositivos muito pequenos e portáteis para jogar jogos eletrônicos interativos...</text>
+            <text lang="ru">Портативные электронные игры - это очень маленькие, портативные устройства для игры в интерактивные...</text>
+            <text lang="sv">Handhållna elektroniska spel är mycket små, bärbara enheter för att spela interaktiva elektroniska spel, ofta...</text>
+            <text lang="zh,zh-cn">手持电子游戏机是一种非
+常小的便携式设备，用于
+玩互动电子游戏，通常是
+视频游戏的小型化版本。
+控制装置、显示屏和...</text>
+        </text>
+    </view>
+</theme>

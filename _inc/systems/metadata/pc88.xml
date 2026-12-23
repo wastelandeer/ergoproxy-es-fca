@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The PC-8800 series, commonly shortened to PC-88, are a brand of Zilog Z80-based 8-bit home computers released by Nippon...</text>
+            <text lang="de">Die PC-8800-Serie, die üblicherweise mit PC-88 abgekürzt wird, ist eine Marke von Zilog Z80-basierten...</text>
+            <text lang="es">La serie PC-8800, comúnmente abreviada como PC-88, es una marca de ordenadores domésticos de 8 bits basados en Z80 de...</text>
+            <text lang="fr">La série PC-8800, communément abrégée en PC-88, est une marque d'ordinateurs domestiques 8 bits basés sur le Zilog Z80...</text>
+            <text lang="it">La serie PC-8800, comunemente abbreviata in PC-88, è una marca di home computer a 8 bit basati su Zilog Z80, rilasciati...</text>
+            <text lang="ja">PC-8800シリーズは、
+1981年に日本電気が発
+売し、主に日本で販売さ
+れたZilogZ80ベースの
+8ビット家庭用コン...</text>
+            <text lang="ko">PC-8800 시리즈는 일반적으로 PC-88로 줄여서 부르는데, 1981년 일본 전기 회사에서 출시하여 주로 일본에서 판매된 Zilog Z80 기반 8...</text>
+            <text lang="pl">Seria PC-8800, powszechnie skracana do PC-88, to marka 8-bitowych komputerów domowych opartych na Zilog Z80, wydanych...</text>
+            <text lang="pt,pt-br">A série PC-8800, comumente abreviada para PC-88, é uma marca de computadores domésticos de 8 bits baseados no Zilog Z80...</text>
+            <text lang="ru">Серия PC-8800, обычно сокращаемая до PC-88, - это марка 8-битных домашних компьютеров на базе Zilog Z80...</text>
+            <text lang="sv">PC-8800-serien, ofta förkortad till PC-88, är ett märke av Zilog Z80-baserade 8-bitars hemdatorer som lanserades av...</text>
+            <text lang="zh,zh-cn">PC-8800 系列，通常简
+称为PC-88，是日本电气
+公司于1981 年发布的基
+于 ZilogZ80 的 8 位
+家用电脑品牌，主要...</text>
+        </text>
+    </view>
+</theme>

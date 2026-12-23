@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Steam is a video game digital distribution service and storefront by Valve.</text>
+            <text lang="de">Steam ist ein digitaler Vertriebsdienst für Videospiele und ein Schaufenster von Valve.</text>
+            <text lang="es">Steam es un servicio de distribución digital de videojuegos y tienda de Valve.</text>
+            <text lang="fr">Steam est un service de distribution numérique de jeux vidéo et une vitrine de Valve.</text>
+            <text lang="it">Steam è un servizio di distribuzione digitale di videogiochi e un negozio di Valve.</text>
+            <text lang="ja">Steamは、Valveによる
+ビデオゲームのデジタル
+配信サービスおよびスト
+アフロントである。</text>
+            <text lang="ko">Steam은 Valve의 비디오 게임 디지털 배포 서비스이자 스토어입니다. 2003년 9월에 Valve가 게임에 자동 업데이트를 제공하기 위해 소...</text>
+            <text lang="pl">Steam to usługa cyfrowej dystrybucji gier wideo i witryna sklepowa firmy Valve.</text>
+            <text lang="pt,pt-br">O Steam é um serviço de distribuição digital de videogames e uma loja da Valve.</text>
+            <text lang="ru">Steam - это сервис цифровой дистрибуции видеоигр и магазин компании Valve.</text>
+            <text lang="sv">Steam är en digital distributionstjänst för videospel och ett skyltfönster från Valve.</text>
+            <text lang="zh,zh-cn">Steam 是 Valve 推出
+的视频游戏数字发行服务
+和店面。它于 2003 年
+9 月作为软件客户端推
+出，是 Valve为其...</text>
+        </text>
+    </view>
+</theme>

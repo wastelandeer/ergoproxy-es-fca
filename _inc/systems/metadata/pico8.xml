@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>PICO-8 is a virtual machine and game engine created by Lexaloffle Games. It is a fantasy video game console that mimics...</text>
+            <text lang="de">PICO-8 ist eine virtuelle Maschine und Spiel-Engine, die von Lexaloffle Games entwickelt wurde.</text>
+            <text lang="es">PICO-8 es una máquina virtual y un motor de juego creados por Lexaloffle Games.</text>
+            <text lang="fr">PICO-8 est une machine virtuelle et un moteur de jeu créés par Lexaloffle Games.</text>
+            <text lang="it">PICO-8 è una macchina virtuale e un motore di gioco creato da Lexaloffle Games.</text>
+            <text lang="ja">PICO-8は、
+LexaloffleGamesによ
+って作られた仮想マシン
+とゲームエンジンです。</text>
+            <text lang="ko">PICO-8은 렉살로플 게임즈에서 만든 가상 머신이자 게임 엔진입니다. 1980년대 8비트 시스템의 제한된 그래픽 및 사운드 기능을 모방한...</text>
+            <text lang="pl">PICO-8 to wirtualna maszyna i silnik gry stworzony przez Lexaloffle Games.</text>
+            <text lang="pt,pt-br">O PICO-8 é uma máquina virtual e um mecanismo de jogo criado pela Lexaloffle Games.</text>
+            <text lang="ru">PICO-8 - виртуальная машина и игровой движок, созданный компанией Lexaloffle Games.</text>
+            <text lang="sv">PICO-8 är en virtuell maskin och spelmotor som skapats av Lexaloffle Games.</text>
+            <text lang="zh,zh-cn">PICO-8 是
+LexaloffleGames 制作
+的虚拟机和游戏引擎。它
+是一个幻想视频游戏控制
+台，模仿了 20 世...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Xbox is a video gaming brand created and owned by Microsoft. It represents a series of video game consoles developed by...</text>
+            <text lang="de">Xbox ist eine Videospielmarke, die von Microsoft entwickelt wurde und sich im Besitz von Microsoft befindet.</text>
+            <text lang="es">Xbox es una marca de videojuegos creada y propiedad de Microsoft. Representa una serie de consolas de videojuegos...</text>
+            <text lang="fr">Xbox est une marque de jeux vidéo créée et détenue par Microsoft. Elle représente une série de consoles de jeux vidéo...</text>
+            <text lang="it">Xbox è un marchio di videogiochi creato e di proprietà di Microsoft. Rappresenta una serie di console per videogiochi...</text>
+            <text lang="ja">Xboxは、マイクロソフ
+トが開発・所有するビデ
+オゲームブランド。マイ
+クロソフトが開発したビ
+デオゲーム機のシリ...</text>
+            <text lang="ko">Xbox는 Microsoft가 만들고 소유한 비디오 게임 브랜드입니다. Microsoft에서 개발한 일련의 비디오 게임 콘솔을 나타내며, 각각 6세대...</text>
+            <text lang="pl">Xbox to marka gier wideo stworzona i należąca do firmy Microsoft. Reprezentuje serię konsol do gier wideo opracowanych...</text>
+            <text lang="pt,pt-br">Xbox é uma marca de videogame criada e de propriedade da Microsoft. Ela representa uma série de consoles de videogame...</text>
+            <text lang="ru">Xbox - бренд видеоигр, созданный и принадлежащий компании Microsoft.</text>
+            <text lang="sv">Xbox är ett varumärke för videospel som skapats och ägs av Microsoft. Det representerar en serie videospelskonsoler som...</text>
+            <text lang="zh,zh-cn">Xbox 是微软公司创建并
+拥有的视频游戏品牌。它
+代表微软开发的一系列视
+频游戏机，分别在第六代、
+第七代和第八代发布...</text>
+        </text>
+    </view>
+</theme>

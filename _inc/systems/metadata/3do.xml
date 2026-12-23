@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The 3DO Interactive Multiplayer is a video game console originally produced by Panasonic in 1993.</text>
+            <text lang="de">Der 3DO Interactive Multiplayer ist eine Videospielkonsole, die ursprünglich 1993 von Panasonic hergestellt wurde.</text>
+            <text lang="es">La 3DO Interactive Multiplayer es una videoconsola producida originalmente por Panasonic en 1993.</text>
+            <text lang="fr">La 3DO Interactive Multiplayer est une console de jeux vidéo produite à l'origine par Panasonic en 1993.</text>
+            <text lang="it">Il 3DO Interactive Multiplayer è una console per videogiochi prodotta originariamente da Panasonic nel 1993.</text>
+            <text lang="ja">3DO
+InteractiveMultiplayer
+は、1993年にパナソニ
+ックが製造したビデオゲー
+ム機である。</text>
+            <text lang="ko">3DO 인터랙티브 멀티플레이어는 1993년 파나소닉에서 처음 생산한 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">3DO Interactive Multiplayer to konsola do gier wideo pierwotnie wyprodukowana przez Panasonic w 1993 roku.</text>
+            <text lang="pt,pt-br">O 3DO Interactive Multiplayer é um console de videogame produzido originalmente pela Panasonic em 1993.</text>
+            <text lang="ru">3DO Interactive Multiplayer - это игровая консоль, первоначально выпущенная компанией Panasonic в 1993 году.</text>
+            <text lang="sv">3DO Interactive Multiplayer är en videospelskonsol som ursprungligen tillverkades av Panasonic 1993.</text>
+            <text lang="zh,zh-cn">3DO
+InteractiveMultiplayer
+是松下公司于1993 年推
+出的一款视频游戏机。
+1994 年，三洋和金...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,34 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>daphne</artController>
+        <artFanartLeft>daphne</artFanartLeft>
+        <artFanartRight>daphne</artFanartRight>
+        <artLogo>daphne</artLogo>
+        <artLogoColor>daphne</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Daphne is an arcade emulator application that emulates a variety of laserdisc video games with the intent of preserving...</text>
+            <text lang="de">Daphne ist eine Arcade-Emulator-Anwendung, die eine Vielzahl von Laserdisc-Videospielen mit der Absicht emuliert, diese...</text>
+            <text lang="es">Daphne es una aplicación emuladora de arcade que emula una gran variedad de videojuegos de laserdisc con la intención de...</text>
+            <text lang="fr">Daphne est une application d'émulation d'arcade qui émule une variété de jeux vidéo laserdisc avec l'intention de...</text>
+            <text lang="it">Daphne è un'applicazione di emulazione arcade che emula una serie di videogiochi laserdisc con l'intento di preservare...</text>
+            <text lang="ja">Daphneは、様々なレー
+ザーディスクビデオゲー
+ムをエミュレートするアー
+ケードエミュレータアプ
+リケーションです。</text>
+            <text lang="ko">Daphne은 다양한 레이저디스크 비디오 게임을 에뮬레이션하는 아케이드 에뮬레이터 애플리케이션으로, 이러한 게임을 보존하고 가능한...</text>
+            <text lang="pl">Daphne to emulator gier arcade, który emuluje różne gry wideo na dyskach laserowych z zamiarem zachowania tych gier i...</text>
+            <text lang="pt,pt-br">O Daphne é um aplicativo emulador de arcade que emula uma variedade de videogames de laserdisc com a intenção de...</text>
+            <text lang="ru">Daphne - это приложение-эмулятор аркады, эмулирующее различные видеоигры на лазерных дисках с целью сохранить...</text>
+            <text lang="sv">Daphne är ett arkademulatorprogram som emulerar en mängd olika laserdisc-videospel i syfte att bevara dessa spel och göra...</text>
+            <text lang="zh,zh-cn">Daphne 是一款街机模拟
+器应用程序，可以模拟各
+种激光视盘视频游戏，目
+的是保存这些游戏，并使
+游戏体验尽可能忠实...</text>
+        </text>
+    </view>
+</theme>

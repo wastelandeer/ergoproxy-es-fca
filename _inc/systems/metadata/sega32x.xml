@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The 32X is an add-on for the Sega Mega Drive/Genesis video game console. Codenamed "Project Mars", the 32X was designed...</text>
+            <text lang="de">Der 32X ist ein Zusatzgerät für die Videospielkonsole Sega Mega Drive/Genesis.</text>
+            <text lang="es">La 32X es un complemento para la videoconsola Sega Mega Drive/Genesis. Con el nombre en clave de "Proyecto Marte", la 32X...</text>
+            <text lang="fr">La 32X est une extension de la console de jeu vidéo Sega Mega Drive/Genesis.</text>
+            <text lang="it">Il 32X è un componente aggiuntivo per la console per videogiochi Sega Mega Drive/Genesis.</text>
+            <text lang="ja">32Xは、セガのゲーム機
+メガドライブ/ジェネシ
+ス用のアドオンである。
+コードネーム "
+Project Mars "と...</text>
+            <text lang="ko">32X는 세가 메가 드라이브/제네시스 비디오 게임 콘솔의 애드온입니다. 코드명 "프로젝트 화성"인 32X는 메가 드라이브/제네시스의 성능...</text>
+            <text lang="pl">32X to dodatek do konsoli do gier wideo Sega Mega Drive/Genesis. Oznaczony kryptonimem "Project Mars", 32X został...</text>
+            <text lang="pt,pt-br">O 32X é um complemento para o console de videogame Sega Mega Drive/Genesis.</text>
+            <text lang="ru">32X - это дополнение для игровой приставки Sega Mega Drive/Genesis. Кодовое название "Project Mars", 32X была...</text>
+            <text lang="sv">32X är ett tillägg till Sega Mega Drive/Genesis videospelskonsol. Med kodnamnet "Project Mars" utformades 32X för att...</text>
+            <text lang="zh,zh-cn">32X 是世嘉
+MegaDrive/Genesis
+视频游戏机的附加设备。
+32X 代号为"火星计划"，
+旨在扩展Mega...</text>
+        </text>
+    </view>
+</theme>

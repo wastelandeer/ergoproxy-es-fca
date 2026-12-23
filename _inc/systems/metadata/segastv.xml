@@ -1,0 +1,34 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>stv</artController>
+        <artFanartLeft>stv</artFanartLeft>
+        <artFanartRight>stv</artFanartRight>
+        <artLogo>stv</artLogo>
+        <artLogoColor>stv</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>ST-V is an arcade system board released by Sega, in 1994 for Japan and 1995 worldwide.</text>
+            <text lang="de">ST-V ist ein Spielhallensystem von Sega, das 1994 in Japan und 1995 weltweit auf den Markt kam.</text>
+            <text lang="es">ST-V es una placa de sistema arcade lanzada por Sega, en 1994 para Japón y 1995 en todo el mundo.</text>
+            <text lang="fr">Le ST-V est un système d'arcade commercialisé par Sega en 1994 au Japon et en 1995 dans le monde entier.</text>
+            <text lang="it">ST-V è una scheda di sistema arcade rilasciata da Sega, nel 1994 per il Giappone e nel 1995 in tutto il mondo.</text>
+            <text lang="ja">ST-Vは、セガが1994年
+に日本向けに、1995年
+に世界向けに発売したアー
+ケードシステム基板であ
+る。</text>
+            <text lang="ko">ST-V는 1994년 일본과 1995년 전 세계에 출시된 세가의 아케이드 시스템 보드입니다.</text>
+            <text lang="pl">ST-V to system zręcznościowy wydany przez firmę Sega w 1994 roku w Japonii i 1995 roku na całym świecie.</text>
+            <text lang="pt,pt-br">ST-V é uma placa de sistema de arcade lançada pela Sega em 1994 no Japão e em 1995 no mundo todo.</text>
+            <text lang="ru">ST-V - аркадная системная плата, выпущенная компанией Sega в 1994 году в Японии и в 1995 году по всему миру.</text>
+            <text lang="sv">ST-V är ett arkadsystemkort som lanserades av Sega 1994 i Japan och 1995 i övriga världen.</text>
+            <text lang="zh,zh-cn">ST-V是世嘉公司于
+1994年在日本和 1995
+年在全球发布的一款街机
+系统板卡。世嘉的 ST-V
+一改其定制街机硬件...</text>
+        </text>
+    </view>
+</theme>

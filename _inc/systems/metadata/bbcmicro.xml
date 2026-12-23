@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The British Broadcasting Corporation Microcomputer System, BBC Microcomputer System, or best known as the BBC Micro is a...</text>
+            <text lang="de">Das British Broadcasting Corporation Microcomputer System, BBC Microcomputer System oder besser bekannt als BBC Micro ist...</text>
+            <text lang="es">El British Broadcasting Corporation Microcomputer System, BBC Microcomputer System, o más conocido como BBC Micro es una...</text>
+            <text lang="fr">Le British Broadcasting Corporation Microcomputer System, BBC Microcomputer System, ou plus connu sous le nom de BBC...</text>
+            <text lang="it">Il British Broadcasting Corporation Microcomputer System, BBC Microcomputer System, o meglio conosciuto come BBC Micro, è...</text>
+            <text lang="ja">英国放送協会マイクロコ
+ンピュータ・システム、
+BBCマイクロコンピュー
+タ・システム、または
+BBCマイクロとして...</text>
+            <text lang="ko">영국 방송 공사 마이크로컴퓨터 시스템, BBC 마이크로컴퓨터 시스템 또는 BBC 마이크로로 더 잘 알려진 영국 방송 공사 마이크로컴퓨터...</text>
+            <text lang="pl">British Broadcasting Corporation Microcomputer System, BBC Microcomputer System lub najlepiej znany jako BBC Micro to...</text>
+            <text lang="pt,pt-br">O Sistema de Microcomputadores da British Broadcasting Corporation, Sistema de Microcomputadores da BBC, ou mais...</text>
+            <text lang="ru">Микрокомпьютер British Broadcasting Corporation Microcomputer System, BBC Microcomputer System или более известный...</text>
+            <text lang="sv">British Broadcasting Corporation Microcomputer System, BBC Microcomputer System, eller mest känt som BBC Micro, är en...</text>
+            <text lang="zh,zh-cn">英国广播公司微型计算机
+系统、BBC 微型计算机
+系统或最著名的 BBC
+Micro 是由Acorn 计算
+机有限公司设计并由...</text>
+        </text>
+    </view>
+</theme>

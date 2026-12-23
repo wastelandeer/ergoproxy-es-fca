@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Oric was the name used by UK-based Tangerine Computer Systems for a series of 6502-based home computers sold in the...</text>
+            <text lang="de">Oric war der Name, den das britische Unternehmen Tangerine Computer Systems für eine Reihe von 6502-basierten...</text>
+            <text lang="es">Oric fue el nombre utilizado por Tangerine Computer Systems, con sede en el Reino Unido, para una serie de ordenadores...</text>
+            <text lang="fr">Oric est le nom utilisé par la société britannique Tangerine Computer Systems pour une série d'ordinateurs familiaux à...</text>
+            <text lang="it">Oric è il nome utilizzato da Tangerine Computer Systems, società con sede nel Regno Unito, per una serie di home computer...</text>
+            <text lang="ja">Oricは、イギリスの
+Tangerine
+ComputerSystemsが
+1980年代に主にヨーロ
+ッパで販売した650...</text>
+            <text lang="ko">Oric은 1980년대에 주로 유럽에서 판매된 6502 기반 가정용 컴퓨터 시리즈에 영국에 본사를 둔 Tangerine Computer Systems가 사용한...</text>
+            <text lang="pl">Oric to nazwa używana przez brytyjską firmę Tangerine Computer Systems dla serii komputerów domowych opartych na 6502...</text>
+            <text lang="pt,pt-br">Oric foi o nome usado pela Tangerine Computer Systems, sediada no Reino Unido, para uma série de computadores domésticos...</text>
+            <text lang="ru">Oric - это название, которым британская компания Tangerine Computer Systems назвала серию домашних компьютеров...</text>
+            <text lang="sv">Oric var namnet som användes av brittiska Tangerine Computer Systems för en serie 6502-baserade hemdatorer som såldes...</text>
+            <text lang="zh,zh-cn">Oric 是英国
+TangerineComputer
+Systems 公司在 20 世
+纪 80 年代主要在欧洲
+销售的一系列基于6...</text>
+        </text>
+    </view>
+</theme>

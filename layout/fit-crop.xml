@@ -1,0 +1,8 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="grid">
+        <image name="gridtile.image">
+            <minSize>1 1</minSize>
+        </image>
+    </view>
+</theme>

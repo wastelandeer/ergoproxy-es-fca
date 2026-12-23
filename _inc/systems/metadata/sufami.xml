@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The SuFami Turbo, often compared to the Aladdin Deck Enhancer, is an accessory released by Bandai for Nintendo's Super...</text>
+            <text lang="de">Der SuFami Turbo, der oft mit dem Aladdin Deck Enhancer verglichen wird, ist ein Zubehörteil, das von Bandai für das...</text>
+            <text lang="es">El SuFami Turbo, a menudo comparado con el Aladdin Deck Enhancer, es un accesorio lanzado por Bandai para la consola...</text>
+            <text lang="fr">Le SuFami Turbo, souvent comparé à l'Aladdin Deck Enhancer, est un accessoire édité par Bandai pour la console Super...</text>
+            <text lang="it">Il SuFami Turbo, spesso paragonato all'Aladdin Deck Enhancer, è un accessorio pubblicato da Bandai per la console Super...</text>
+            <text lang="ja">バンダイから1996年に
+発売されたスーパーファ
+ミコン用アクセサリー。
+この装置はスーパーファ
+ミコンの上に置くよ...</text>
+            <text lang="ko">알라딘 덱 인핸서와 자주 비교되는 스파미 터보는 반다이에서 닌텐도의 슈퍼 패미컴 시스템용으로 출시한 액세서리로, 1996년에 출시되...</text>
+            <text lang="pl">SuFami Turbo, często porównywany do Aladdin Deck Enhancer, jest akcesorium wydanym przez Bandai dla systemu Super Famicom...</text>
+            <text lang="pt,pt-br">O SuFami Turbo, frequentemente comparado ao Aladdin Deck Enhancer, é um acessório lançado pela Bandai para o sistema...</text>
+            <text lang="ru">SuFami Turbo, которую часто сравнивают с Aladdin Deck Enhancer, - это аксессуар, выпущенный компанией Bandai для...</text>
+            <text lang="sv">SuFami Turbo, ofta jämförd med Aladdin Deck Enhancer, är ett tillbehör som Bandai släppte till Nintendos Super...</text>
+            <text lang="zh,zh-cn">SuFami Turbo经常被拿
+来与阿拉丁 Deck
+Enhancer相比较，是
+Bandai 于1996 年为任
+天堂的 SuperFami...</text>
+        </text>
+    </view>
+</theme>

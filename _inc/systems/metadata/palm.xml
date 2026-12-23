@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The PalmPilot Personal and PalmPilot Professional are the second generation of Palm PDA devices produced by Palm Inc....</text>
+            <text lang="de">Der PalmPilot Personal und der PalmPilot Professional sind die zweite Generation der Palm-PDA-Geräte, die von Palm Inc....</text>
+            <text lang="es">PalmPilot Personal y PalmPilot Professional son la segunda generación de dispositivos PDA Palm producidos por Palm Inc....</text>
+            <text lang="fr">Le PalmPilot Personal et le PalmPilot Professional sont la deuxième génération d'appareils Palm PDA produits par Palm...</text>
+            <text lang="it">Il PalmPilot Personal e il PalmPilot Professional sono la seconda generazione di dispositivi Palm PDA prodotti da Palm...</text>
+            <text lang="ja">PalmPilot Personal
+とPalmPilot
+Professionalは、Palm
+Incが製造したPalm
+PDAの第2世代デバ...</text>
+            <text lang="ko">PalmPilot Personal 및 PalmPilot Professional은 Palm Inc에서 생산한 2세대 Palm PDA 장치입니다.</text>
+            <text lang="pl">PalmPilot Personal i PalmPilot Professional to druga generacja urządzeń Palm PDA produkowanych przez Palm Inc. Urządzenia...</text>
+            <text lang="pt,pt-br">O PalmPilot Personal e o PalmPilot Professional são a segunda geração de dispositivos Palm PDA produzidos pela Palm Inc....</text>
+            <text lang="ru">PalmPilot Personal и PalmPilot Professional - это второе поколение КПК Palm, выпущенных компанией Palm Inc. Эти...</text>
+            <text lang="sv">PalmPilot Personal och PalmPilot Professional är den andra generationen Palm PDA-enheter som tillverkas av Palm Inc....</text>
+            <text lang="zh,zh-cn">PalmPilot Personal
+和PalmPilot
+Professional是 Palm
+公司生产的第二代Palm
+PDA 设备。这些设...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Amstrad Colour Personal Computer, better known as the Amstrad CPC, is a series of 8-bit home computers designed by...</text>
+            <text lang="de">Der Amstrad Colour Personal Computer, besser bekannt als Amstrad CPC, ist eine von Amstrad entwickelte Serie von...</text>
+            <text lang="es">El Amstrad Colour Personal Computer, más conocido como Amstrad CPC, es una serie de ordenadores domésticos de 8 bits...</text>
+            <text lang="fr">L'Amstrad Colour Personal Computer, mieux connu sous le nom d'Amstrad CPC, est une série d'ordinateurs domestiques 8 bits...</text>
+            <text lang="it">L'Amstrad Colour Personal Computer, meglio noto come Amstrad CPC, è una serie di home computer a 8 bit progettati da...</text>
+            <text lang="ja">アムストラッドCPCとし
+て知られるアムストラッ
+ド・カラー・パーソナル・
+コンピュータは、アムス
+トラッドが設計した...</text>
+            <text lang="ko">암스트래드 CPC로 더 잘 알려진 암스트래드 컬러 개인용 컴퓨터는 암스트래드에서 설계한 8비트 가정용 컴퓨터 시리즈입니다.</text>
+            <text lang="pl">Amstrad Colour Personal Computer, lepiej znany jako Amstrad CPC, to seria 8-bitowych komputerów domowych zaprojektowanych...</text>
+            <text lang="pt,pt-br">O Amstrad Colour Personal Computer, mais conhecido como Amstrad CPC, é uma série de computadores domésticos de 8 bits...</text>
+            <text lang="ru">Amstrad Colour Personal Computer, более известный как Amstrad CPC, - серия 8-битных домашних компьютеров...</text>
+            <text lang="sv">Amstrad Colour Personal Computer, mer känd som Amstrad CPC, är en serie 8-bitars hemdatorer som designats av Amstrad.</text>
+            <text lang="zh,zh-cn">Amstrad 彩色个人电脑
+是Amstrad 设计的一系
+列 8位家用电脑。首批
+机型于1984 年 4 月在
+欧洲发布，零售价从...</text>
+        </text>
+    </view>
+</theme>

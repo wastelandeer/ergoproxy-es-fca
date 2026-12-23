@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Adobe Flash was a multimedia software platform used for production of animations, rich web applications, desktop...</text>
+            <text lang="de">Adobe Flash war eine Multimedia-Softwareplattform, die für die Erstellung von Animationen, Rich-Web-Anwendungen...</text>
+            <text lang="es">Adobe Flash era una plataforma de software multimedia utilizada para la producción de animaciones, aplicaciones web...</text>
+            <text lang="fr">Adobe Flash était une plateforme logicielle multimédia utilisée pour la production d'animations, d'applications web...</text>
+            <text lang="it">Adobe Flash è una piattaforma software multimediale utilizzata per la produzione di animazioni, applicazioni web ricche...</text>
+            <text lang="ja">Adobe Flashは、アニ
+メーション、リッチWeb
+アプリケーション、デス
+クトップアプリケーショ
+ン、モバイルアプリ...</text>
+            <text lang="ko">Adobe Flash는 애니메이션, 리치 웹 애플리케이션, 데스크톱 애플리케이션, 모바일 앱, 모바일 게임 및 임베디드 웹 브라우저 비디오...</text>
+            <text lang="pl">Adobe Flash to platforma oprogramowania multimedialnego wykorzystywana do produkcji animacji, rozbudowanych aplikacji...</text>
+            <text lang="pt,pt-br">O Adobe Flash foi uma plataforma de software multimídia usada para a produção de animações, aplicativos avançados da Web...</text>
+            <text lang="ru">Adobe Flash - мультимедийная программная платформа, используемая для создания анимации, насыщенных...</text>
+            <text lang="sv">Adobe Flash var en programvaruplattform för multimedia som användes för att skapa animationer, rika webbapplikationer...</text>
+            <text lang="zh,zh-cn">Adobe Flash是一个多
+媒体软件平台，用于制作
+动画、丰富的网络应用程
+序、桌面应用程序、移动
+应用程序、移动游戏...</text>
+        </text>
+    </view>
+</theme>

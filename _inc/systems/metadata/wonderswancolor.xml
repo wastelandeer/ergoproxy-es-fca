@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The WonderSwan is a handheld game console released in Japan by Bandai. It was developed by Gunpei Yokoi's company Koto...</text>
+            <text lang="de">Der WonderSwan ist eine Handheld-Spielkonsole, die in Japan von Bandai veröffentlicht wurde.</text>
+            <text lang="es">WonderSwan es una videoconsola portátil lanzada en Japón por Bandai. Fue desarrollada por Koto Laboratory, la empresa de...</text>
+            <text lang="fr">Le WonderSwan est une console de jeu portable commercialisée au Japon par Bandai.</text>
+            <text lang="it">Il WonderSwan è una console portatile rilasciata in Giappone da Bandai. È stata sviluppata dall'azienda di Gunpei Yokoi...</text>
+            <text lang="ja">ワンダースワンは、バン
+ダイが日本で発売した携
+帯ゲーム機。横井軍平の
+会社「江東研究所」とバ
+ンダイが共同開発し...</text>
+            <text lang="ko">원더스완은 반다이가 일본에서 출시한 휴대용 게임 콘솔입니다. 요코이 군페이의 회사 코토 연구소와 반다이가 함께 개발했으며, 1997년...</text>
+            <text lang="pl">WonderSwan to przenośna konsola do gier wydana w Japonii przez Bandai. Została opracowana przez firmę Gunpei Yokoi Koto...</text>
+            <text lang="pt,pt-br">O WonderSwan é um console de jogos portátil lançado no Japão pela Bandai. Ele foi desenvolvido pela empresa de Gunpei...</text>
+            <text lang="ru">WonderSwan - это портативная игровая консоль, выпущенная в Японии компанией Bandai.</text>
+            <text lang="sv">WonderSwan är en handhållen spelkonsol som släpptes i Japan av Bandai. Den utvecklades av Gunpei Yokois företag Koto...</text>
+            <text lang="zh,zh-cn">WonderSwan 是日本
+Bandai 推出的一款掌上
+游戏机。它由横井群平的
+公司Koto Laboratory
+和Bandai 共同开发...</text>
+        </text>
+    </view>
+</theme>

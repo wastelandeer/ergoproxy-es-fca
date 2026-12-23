@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Doom is a 1993 first-person shooter game developed by id Software for MS-DOS.</text>
+            <text lang="de">Doom ist ein 1993 von id Software entwickeltes Ego-Shooter-Spiel für MS-DOS.</text>
+            <text lang="es">Doom es un juego de disparos en primera persona de 1993 desarrollado por id Software para MS-DOS.</text>
+            <text lang="fr">Doom est un jeu de tir à la première personne de 1993 développé par id Software pour MS-DOS.</text>
+            <text lang="it">Doom è un gioco sparatutto in prima persona del 1993 sviluppato da id Software per MS-DOS.</text>
+            <text lang="ja">Doomは1993年に
+idSoftwareによって
+MS-DOS向けに開発され
+た一人称視点のシューテ
+ィングゲームである。</text>
+            <text lang="ko">둠은 1993년 id Software에서 MS-DOS용으로 개발한 1인칭 슈팅 게임입니다.</text>
+            <text lang="pl">Doom to pierwszoosobowa strzelanka z 1993 roku opracowana przez id Software dla systemu MS-DOS.</text>
+            <text lang="pt,pt-br">Doom é um jogo de tiro em primeira pessoa de 1993 desenvolvido pela id Software para MS-DOS.</text>
+            <text lang="ru">Doom - это шутер от первого лица 1993 года, разработанный id Software для MS-DOS.</text>
+            <text lang="sv">Doom är ett förstapersonsskjutspel från 1993 som utvecklades av id Software för MS-DOS.</text>
+            <text lang="zh,zh-cn">毁灭战士》是
+idSoftware 公司于
+1993 年在 MS-DOS 平
+台上开发的一款第一人称
+射击游戏。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Lutris is a free and open source game manager for Linux-based operating systems developed and maintained by Mathieu...</text>
+            <text lang="de">Lutris ist ein freier und quelloffener Spielemanager für Linux-basierte Betriebssysteme, der von Mathieu Comandon und der...</text>
+            <text lang="es">Lutris es un gestor de juegos libre y de código abierto para sistemas operativos basados en Linux desarrollado y...</text>
+            <text lang="fr">Lutris est un gestionnaire de jeux libre et gratuit pour les systèmes d'exploitation basés sur Linux, développé et...</text>
+            <text lang="it">Lutris è un gestore di giochi libero e open source per sistemi operativi basati su Linux, sviluppato e mantenuto da...</text>
+            <text lang="ja">Lutrisは、
+MathieuComandonとコ
+ミュニティによって開発・
+保守されているLinuxベー
+スのオペレーティン...</text>
+            <text lang="ko">루트리스는 마티유 코만동과 커뮤니티가 개발 및 유지 관리하는 Linux 기반 운영 체제용 무료 오픈 소스 게임 매니저로, GNU 일반 공중...</text>
+            <text lang="pl">Lutris to darmowy i otwarty menedżer gier dla systemów operacyjnych opartych na Linuksie, opracowany i utrzymywany przez...</text>
+            <text lang="pt,pt-br">O Lutris é um gerenciador de jogos gratuito e de código aberto para sistemas operacionais baseados em Linux, desenvolvido...</text>
+            <text lang="ru">Lutris - это свободный игровой менеджер с открытым исходным кодом для операционных систем на базе Linux...</text>
+            <text lang="sv">Lutris är en spelhanterare med fri och öppen källkod för Linux-baserade operativsystem som utvecklas och underhålls av...</text>
+            <text lang="zh,zh-cn">Lutris 是基于 Linux
+操作系统的免费开源游戏
+管理器，由
+MathieuComandon 和社
+区开发和维护，采用...</text>
+        </text>
+    </view>
+</theme>

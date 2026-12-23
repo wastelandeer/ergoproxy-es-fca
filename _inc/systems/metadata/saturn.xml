@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Sega Saturn is a home video game console developed by Sega and released on November 22, 1994 in Japan, May 11, 1995...</text>
+            <text lang="de">Der Sega Saturn ist eine von Sega entwickelte Videospielkonsole für den Heimgebrauch, die am 22.</text>
+            <text lang="es">La Sega Saturn es una videoconsola doméstica desarrollada por Sega y lanzada el 22 de noviembre de 1994 en Japón, el 11...</text>
+            <text lang="fr">La Sega Saturn est une console de jeux vidéo de salon développée par Sega et commercialisée le 22 novembre 1994 au Japon...</text>
+            <text lang="it">Il Sega Saturn è una console per videogiochi domestica sviluppata da Sega e rilasciata il 22 novembre 1994 in Giappone...</text>
+            <text lang="ja">セガサターンはセガが開
+発した家庭用ゲーム機で、
+日本では1994年11月22
+日、北米では1995年5月
+11日、ヨーロッパ...</text>
+            <text lang="ko">세가 새턴은 세가에서 개발한 가정용 비디오 게임 콘솔로 일본에서는 1994년 11월 22일, 북미에서는 1995년 5월 11일, 유럽에서는 1995...</text>
+            <text lang="pl">Sega Saturn to domowa konsola do gier wideo opracowana przez firmę Sega i wydana 22 listopada 1994 roku w Japonii, 11...</text>
+            <text lang="pt,pt-br">O Sega Saturn é um console de videogame doméstico desenvolvido pela Sega e lançado em 22 de novembro de 1994 no Japão, em...</text>
+            <text lang="ru">Sega Saturn - домашняя игровая приставка, разработанная компанией Sega и выпущенная 22 ноября 1994 года в...</text>
+            <text lang="sv">Sega Saturn är en hemkonsol för videospel som utvecklats av Sega och släpptes den 22 november 1994 i Japan, den 11 maj...</text>
+            <text lang="zh,zh-cn">世嘉土星是世嘉开发的家
+用视频游戏机，于 1994
+年11 月 22 日在日本、
+1995年 5 月 11 日在
+北美、1995 年 7...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Neo Geo Pocket Color is a 16-bit color handheld video game console manufactured by SNK.</text>
+            <text lang="de">Das Neo Geo Pocket Color ist eine 16-Bit-Farb-Handheld-Videospielkonsole, die von SNK hergestellt wird.</text>
+            <text lang="es">La Neo Geo Pocket Color es una videoconsola portátil en color de 16 bits fabricada por SNK.</text>
+            <text lang="fr">La Neo Geo Pocket Color est une console de jeu vidéo portable couleur 16 bits fabriquée par SNK.</text>
+            <text lang="it">Il Neo Geo Pocket Color è una console per videogiochi portatile a colori a 16 bit prodotta da SNK.</text>
+            <text lang="ja">ネオジオポケットカラー
+は、SNK製の16ビットカ
+ラー携帯ゲーム機である。
+1998年に日本でデビュー
+したSNKのモノクロ...</text>
+            <text lang="ko">네오 지오 포켓 컬러는 SNK에서 제조한 16비트 컬러 핸드헬드 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Neo Geo Pocket Color to 16-bitowa kolorowa przenośna konsola do gier wideo wyprodukowana przez SNK.</text>
+            <text lang="pt,pt-br">O Neo Geo Pocket Color é um console de videogame portátil colorido de 16 bits fabricado pela SNK.</text>
+            <text lang="ru">Neo Geo Pocket Color - это 16-битная цветная портативная игровая консоль производства компании SNK.</text>
+            <text lang="sv">Neo Geo Pocket Color är en 16-bitars handhållen videospelskonsol i färg tillverkad av SNK.</text>
+            <text lang="zh,zh-cn">Neo Geo Pocket
+Color是 SNK 生产的一
+款 16 位彩色掌上视频
+游戏机。它是SNK 于
+1998 年在日本推出...</text>
+        </text>
+    </view>
+</theme>

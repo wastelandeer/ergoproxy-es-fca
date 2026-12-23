@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The TI-99/4 is a home computer released in late 1979 by Texas Instruments.</text>
+            <text lang="de">Der TI-99/4 ist ein Heimcomputer, der Ende 1979 von Texas Instruments auf den Markt gebracht wurde.</text>
+            <text lang="es">El TI-99/4 es un ordenador doméstico lanzado a finales de 1979 por Texas Instruments.</text>
+            <text lang="fr">Le TI-99/4 est un ordinateur domestique commercialisé à la fin de l'année 1979 par Texas Instruments.</text>
+            <text lang="it">Il TI-99/4 è un home computer rilasciato alla fine del 1979 da Texas Instruments.</text>
+            <text lang="ja">TI-99/4は、テキサス・
+インスツルメンツ社が
+1979年末に発売した家
+庭用コンピュータである。</text>
+            <text lang="ko">TI-99/4는 텍사스 인스트루먼트에서 1979년 말에 출시한 가정용 컴퓨터입니다. 원래 미니컴퓨터에 사용되던 텍사스 인스트루먼트 TMS99...</text>
+            <text lang="pl">TI-99/4 to komputer domowy wydany pod koniec 1979 roku przez Texas Instruments.</text>
+            <text lang="pt,pt-br">O TI-99/4 é um computador doméstico lançado no final de 1979 pela Texas Instruments.</text>
+            <text lang="ru">TI-99/4 - это домашний компьютер, выпущенный в конце 1979 года компанией Texas Instruments.</text>
+            <text lang="sv">TI-99/4 är en hemdator som lanserades i slutet av 1979 av Texas Instruments.</text>
+            <text lang="zh,zh-cn">TI-99/4 是德州仪器公
+司于1979 年底发布的一
+款家用电脑。它以最初用
+于微型计算机的德州仪器
+TMS9900微处理器为...</text>
+        </text>
+    </view>
+</theme>

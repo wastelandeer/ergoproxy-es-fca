@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Advanced Entertainment System, originally known just as the Neo Geo, is the first video game console in the family.</text>
+            <text lang="de">Das Advanced Entertainment System, ursprünglich nur als Neo Geo bekannt, ist die erste Videospielkonsole der Familie.</text>
+            <text lang="es">La Advanced Entertainment System, originalmente conocida sólo como Neo Geo, es la primera videoconsola de la familia.</text>
+            <text lang="fr">L'Advanced Entertainment System, connu à l'origine sous le nom de Neo Geo, est la première console de jeux vidéo de la...</text>
+            <text lang="it">L'Advanced Entertainment System, originariamente noto solo come Neo Geo, è la prima console per videogiochi della...</text>
+            <text lang="ja">アドバンスド・エンター
+テインメント・システム
+は、当初ネオジオの名で
+知られていた最初のビデ
+オゲーム機である。</text>
+            <text lang="ko">원래 네오 지오로만 알려진 고급 엔터테인먼트 시스템은 이 제품군 최초의 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Advanced Entertainment System, pierwotnie znany jako Neo Geo, to pierwsza konsola do gier wideo w rodzinie.</text>
+            <text lang="pt,pt-br">O Advanced Entertainment System, originalmente conhecido apenas como Neo Geo, é o primeiro console de videogame da...</text>
+            <text lang="ru">Advanced Entertainment System, изначально известная как Neo Geo, - первая игровая консоль в семействе.</text>
+            <text lang="sv">Advanced Entertainment System, ursprungligen bara känd som Neo Geo, är den första videospelskonsolen i familjen.</text>
+            <text lang="zh,zh-cn">高级娱乐系统最初仅称为
+Neo Geo，是该家族的第
+一款视频游戏机。该硬件
+采用色彩相对丰富的 2D
+图形。硬件部分由...</text>
+        </text>
+    </view>
+</theme>

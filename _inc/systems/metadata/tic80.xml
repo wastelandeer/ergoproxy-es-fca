@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>TIC-80 is a free and open source fantasy computer for making, playing and sharing tiny games.</text>
+            <text lang="de">TIC-80 ist ein freier und quelloffener Fantasy-Computer zum Erstellen, Spielen und Austauschen kleiner Spiele.</text>
+            <text lang="es">TIC-80 es un ordenador de fantasía gratuito y de código abierto para crear, jugar y compartir minijuegos.</text>
+            <text lang="fr">TIC-80 est un ordinateur fantaisiste, libre et open source, qui permet de créer, de jouer et de partager de petits jeux.</text>
+            <text lang="it">TIC-80 è un computer fantasy gratuito e open source per creare, giocare e condividere piccoli giochi.</text>
+            <text lang="ja">TIC-80は、小さなゲー
+ムを作り、遊び、共有す
+るためのフリーでオープ
+ンソースのファンタジー
+コンピュータです。</text>
+            <text lang="ko">TIC-80은 작은 게임을 만들고, 플레이하고, 공유할 수 있는 무료 오픈 소스 판타지 컴퓨터입니다.</text>
+            <text lang="pl">TIC-80 to darmowy i otwarty komputer fantasy do tworzenia, grania i udostępniania małych gier.</text>
+            <text lang="pt,pt-br">O TIC-80 é um computador de fantasia gratuito e de código aberto para criar, jogar e compartilhar pequenos jogos.</text>
+            <text lang="ru">TIC-80 - это свободный фантастический компьютер с открытым исходным кодом для создания, воспроизведения и...</text>
+            <text lang="sv">TIC-80 är en fantasidator med fri och öppen källkod för att skapa, spela och dela små spel.</text>
+            <text lang="zh,zh-cn">TIC-80 是一款免费开源
+的幻想电脑，用于制作、
+玩耍和分享小游戏。
+TIC-80 内置开发工具：
+代码、精灵、地图...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Stratagus is a free and open-source cross-platform game engine used to build real-time strategy video games.</text>
+            <text lang="de">Stratagus ist eine freie und quelloffene plattformübergreifende Spiel-Engine, die zur Entwicklung von...</text>
+            <text lang="es">Stratagus es un motor de juegos multiplataforma, libre y de código abierto, utilizado para crear videojuegos de...</text>
+            <text lang="fr">Stratagus est un moteur de jeu multiplateforme libre et gratuit utilisé pour créer des jeux vidéo de stratégie en temps...</text>
+            <text lang="it">Stratagus è un motore di gioco multipiattaforma gratuito e open-source utilizzato per costruire videogiochi di strategia...</text>
+            <text lang="ja">Stratagusはフリーで
+オープンソースのクロス
+プラットフォームゲーム
+エンジンであり、リアル
+タイムストラテジー...</text>
+            <text lang="ko">스트라타거스는 실시간 전략 비디오 게임을 제작하는 데 사용되는 무료 오픈소스 크로스 플랫폼 게임 엔진입니다.</text>
+            <text lang="pl">Stratagus to darmowy i wieloplatformowy silnik gier o otwartym kodzie źródłowym, służący do tworzenia strategicznych gier...</text>
+            <text lang="pt,pt-br">O Stratagus é um mecanismo de jogo de plataforma cruzada gratuito e de código aberto usado para criar videogames de...</text>
+            <text lang="ru">Stratagus - свободный кроссплатформенный игровой движок с открытым исходным кодом, используемый для создания...</text>
+            <text lang="sv">Stratagus är en spelmotor med fri och öppen källkod för flera plattformar som används för att bygga strategispel i...</text>
+            <text lang="zh,zh-cn">Stratagus 是一个免费
+开源的跨平台游戏引擎，
+用于制作即时战略视频游
+戏。它主要用 C++ 编写，
+配置语言为 Lua。</text>
+        </text>
+    </view>
+</theme>

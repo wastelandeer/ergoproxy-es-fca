@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>LowRes NX was inspired by real 8-bit and 16-bit systems and simulates chips for graphics, sound and I/O, which actually...</text>
+            <text lang="de">LowRes NX wurde von echten 8-Bit- und 16-Bit-Systemen inspiriert und simuliert Chips für Grafik, Sound und I/O, die...</text>
+            <text lang="es">LowRes NX se inspira en los sistemas reales de 8 y 16 bits y simula chips para gráficos, sonido y E/S, que funcionan...</text>
+            <text lang="fr">LowRes NX s'inspire des systèmes 8 et 16 bits réels et simule des puces pour les graphiques, le son et les E/S, qui...</text>
+            <text lang="it">LowRes NX si ispira ai sistemi reali a 8 e 16 bit e simula i chip per la grafica, il suono e l'I/O, che funzionano...</text>
+            <text lang="ja">LowRes NXは、本物の8
+ビットおよび16ビット
+システムにインスパイア
+され、グラフィック、サ
+ウンド、I/O用のチ...</text>
+            <text lang="ko">저해상도 NX는 실제 8비트 및 16비트 시스템에서 영감을 받아 그래픽, 사운드 및 I/O용 칩을 시뮬레이션하여 실제로 클래식 하드웨어처...</text>
+            <text lang="pl">LowRes NX został zainspirowany prawdziwymi 8-bitowymi i 16-bitowymi systemami i symuluje układy graficzne, dźwiękowe i...</text>
+            <text lang="pt,pt-br">O LowRes NX foi inspirado em sistemas reais de 8 e 16 bits e simula chips para gráficos, som e E/S, que realmente...</text>
+            <text lang="ru">LowRes NX был вдохновлен реальными 8- и 16-битными системами и имитирует чипы для графики, звука и...</text>
+            <text lang="sv">LowRes NX har inspirerats av riktiga 8- och 16-bitars system och simulerar chip för grafik, ljud och I/O, som faktiskt...</text>
+            <text lang="zh,zh-cn">LowRes NX 的灵感来源
+于真实的 8 位和 16 位
+系统，它模拟了图形、声
+音和输入/输出芯片，这
+些芯片的工作原理与...</text>
+        </text>
+    </view>
+</theme>

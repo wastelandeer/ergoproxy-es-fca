@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Uzebox is a retro-minimalist 8-bit open source game console. It is based on an AVR 8-bit general purpose...</text>
+            <text lang="de">Die Uzebox ist eine retro-minimalistische 8-Bit-Open-Source-Spielekonsole.</text>
+            <text lang="es">La Uzebox es una videoconsola retro-minimalista de 8 bits y código abierto.</text>
+            <text lang="fr">L'Uzebox est une console de jeu open source 8 bits rétro-minimaliste. Elle est basée sur un microcontrôleur AVR 8 bits à...</text>
+            <text lang="it">Uzebox è una console di gioco open source retro-minimalista a 8 bit. È basata su un microcontrollore generale a 8 bit AVR...</text>
+            <text lang="ja">Uzeboxはレトロミニマ
+リストの8ビットオープ
+ンソースゲーム機です。
+Atmel製のAVR 8ビット
+汎用マイクロコント...</text>
+            <text lang="ko">Uzebox는 레트로 미니멀리즘 8비트 오픈 소스 게임 콘솔입니다. Atmel에서 만든 AVR 8비트 범용 마이크로컨트롤러를 기반으로 합니다.</text>
+            <text lang="pl">Uzebox to retro-minimalistyczna 8-bitowa konsola do gier typu open source.</text>
+            <text lang="pt,pt-br">O Uzebox é um console de jogos de código aberto retro-minimalista de 8 bits.</text>
+            <text lang="ru">Uzebox - это ретро-минималистская 8-битная игровая консоль с открытым исходным кодом.</text>
+            <text lang="sv">Uzebox är en retro-minimalistisk 8-bitars spelkonsol med öppen källkod. Den är baserad på en AVR 8-bitars mikrokontroller...</text>
+            <text lang="zh,zh-cn">Uzebox 是一款复古简约
+的8 位开源游戏机。它
+基于Atmel 公司生产的
+AVR 8位通用微控制器。</text>
+        </text>
+    </view>
+</theme>

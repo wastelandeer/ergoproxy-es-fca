@@ -1,0 +1,34 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>cdimono1</artController>
+        <artFanartLeft>cdimono1</artFanartLeft>
+        <artFanartRight>cdimono1</artFanartRight>
+        <artLogo>cdimono1</artLogo>
+        <artLogoColor>cdimono1</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Philips CD-i is an interactive multimedia CD player developed and marketed by Royal Philips Electronics N.V. This...</text>
+            <text lang="de">Der Philips CD-i ist ein interaktiver Multimedia-CD-Spieler, der von der Royal Philips Electronics N.V. entwickelt und...</text>
+            <text lang="es">El Philips CD-i es un reproductor de CD multimedia interactivo desarrollado y comercializado por Royal Philips...</text>
+            <text lang="fr">Le Philips CD-i est un lecteur de CD multimédia interactif développé et commercialisé par Royal Philips Electronics N.V....</text>
+            <text lang="it">Il Philips CD-i è un lettore CD multimediale interattivo sviluppato e commercializzato da Royal Philips Electronics N.V....</text>
+            <text lang="ja">Philips CD-iは、
+RoyalPhilips
+ElectronicsN.V.が開
+発・販売したインタラク
+ティブ・マルチメデ...</text>
+            <text lang="ko">필립스 CD-i는 로열 필립스 일렉트로닉스에서 개발 및 판매한 대화형 멀티미디어 CD 플레이어로, 오디오 CD 플레이어나 게임 콘솔보다...</text>
+            <text lang="pl">Philips CD-i to interaktywny multimedialny odtwarzacz CD opracowany i sprzedawany przez Royal Philips Electronics N.V. Ta...</text>
+            <text lang="pt,pt-br">O Philips CD-i é um CD player multimídia interativo desenvolvido e comercializado pela Royal Philips Electronics N.V....</text>
+            <text lang="ru">Philips CD-i - интерактивный мультимедийный CD-плеер, разработанный и продаваемый компанией Royal Philips...</text>
+            <text lang="sv">Philips CD-i är en interaktiv multimedia-CD-spelare som utvecklats och marknadsförs av Royal Philips Electronics N.V....</text>
+            <text lang="zh,zh-cn">飞利浦 CD-i是一种交互
+式多媒体 CD 播放器，
+由皇家飞利浦电子公司开
+发和销售。这类设备的诞
+生是为了提供比音频...</text>
+        </text>
+    </view>
+</theme>

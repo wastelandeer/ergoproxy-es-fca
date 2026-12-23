@@ -1,0 +1,34 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>megadrive</artController>
+        <artFanartLeft>megadrive</artFanartLeft>
+        <artFanartRight>megadrive</artFanartRight>
+        <artLogo>megadrive</artLogo>
+        <artLogoColor>megadrive</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Mega Drive is a 16-bit fourth-generation home video game console developed and sold by Sega.</text>
+            <text lang="de">Das Mega Drive ist eine 16-Bit-Videospielkonsole der vierten Generation, die von Sega entwickelt und verkauft wurde.</text>
+            <text lang="es">La Mega Drive es una videoconsola doméstica de 16 bits de cuarta generación desarrollada y comercializada por Sega.</text>
+            <text lang="fr">La Mega Drive est une console de jeux vidéo de salon 16 bits de quatrième génération développée et vendue par Sega.</text>
+            <text lang="it">Il Mega Drive è una console per videogiochi domestici di quarta generazione a 16 bit sviluppata e venduta da Sega.</text>
+            <text lang="ja">メガドライブは、セガが
+開発・販売した16ビッ
+トの第4世代家庭用ゲー
+ム機。セガにとって3番
+目のゲーム機であり...</text>
+            <text lang="ko">메가 드라이브는 세가에서 개발 및 판매한 16비트 4세대 가정용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Mega Drive to 16-bitowa domowa konsola do gier wideo czwartej generacji opracowana i sprzedawana przez firmę Sega.</text>
+            <text lang="pt,pt-br">O Mega Drive é um console de videogame doméstico de quarta geração de 16 bits desenvolvido e vendido pela Sega.</text>
+            <text lang="ru">Mega Drive - 16-битная игровая приставка четвертого поколения, разработанная и продаваемая компанией Sega.</text>
+            <text lang="sv">Mega Drive är en 16-bitars fjärde generationens hemkonsol för videospel som utvecklats och säljs av Sega.</text>
+            <text lang="zh,zh-cn">Mega Drive 是世嘉开
+发和销售的 16 位第四
+代家用视频游戏机。它是
+世嘉的第三台游戏机，也
+是 MasterSystem...</text>
+        </text>
+    </view>
+</theme>

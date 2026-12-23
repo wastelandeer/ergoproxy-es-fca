@@ -1,0 +1,22 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Programs, scripts and utilities to manage your set up.</text>
+            <text lang="de">Programme, Skripte und Dienstprogramme zur Verwaltung Ihrer Einrichtung.</text>
+            <text lang="es">Programas, scripts y utilidades para gestionar su instalación.</text>
+            <text lang="fr">Programmes, scripts et utilitaires pour gérer votre installation.</text>
+            <text lang="it">Programmi, script e utility per gestire la vostra configurazione.</text>
+            <text lang="ja">セットアップを管理する
+ためのプログラム、スク
+リプト、ユーティリティ。</text>
+            <text lang="ko">설정을 관리하기 위한 프로그램, 스크립트 및 유틸리티.</text>
+            <text lang="pl">Programy, skrypty i narzędzia do zarządzania konfiguracją.</text>
+            <text lang="pt,pt-br">Programas, scripts e utilitários para gerenciar sua configuração.</text>
+            <text lang="ru">Программы, скрипты и утилиты для управления вашей системой.</text>
+            <text lang="sv">Program, skript och verktyg för att hantera din installation.</text>
+            <text lang="zh,zh-cn">用于管理设置的程序、脚
+本和实用工具。</text>
+        </text>
+    </view>
+</theme>

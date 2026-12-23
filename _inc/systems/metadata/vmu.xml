@@ -1,0 +1,10 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>dreamcast</artController>
+        <artFanartLeft>dreamcast</artFanartLeft>
+        <artFanartRight>dreamcast</artFanartRight>
+        <artLogo>dreamcast</artLogo>
+        <artLogoColor>dreamcast</artLogoColor>
+    </variables>
+</theme>

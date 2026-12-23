@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The V.Smile is a sixth-generation educational home video game console manufactured and released by VTech.</text>
+            <text lang="de">Das V.Smile ist eine pädagogische Videospielkonsole der sechsten Generation, die von VTech hergestellt und herausgegeben...</text>
+            <text lang="es">La V.Smile es una videoconsola doméstica educativa de sexta generación fabricada y comercializada por VTech.</text>
+            <text lang="fr">Le V.Smile est une console de jeux vidéo éducative de sixième génération fabriquée et commercialisée par VTech.</text>
+            <text lang="it">Il V.Smile è una console per videogiochi educativi di sesta generazione prodotta e distribuita da VTech.</text>
+            <text lang="ja">V.スマイルは、VTech社
+が製造・発売した第6世
+代の教育用家庭用ビデオ
+ゲーム機である。</text>
+            <text lang="ko">V.스마일은 브이테크에서 제조 및 출시한 6세대 교육용 가정용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">V.Smile to edukacyjna domowa konsola do gier wideo szóstej generacji wyprodukowana i wydana przez firmę VTech.</text>
+            <text lang="pt,pt-br">O V.Smile é um console de videogame doméstico educacional de sexta geração fabricado e lançado pela VTech.</text>
+            <text lang="ru">V.Smile - это образовательная домашняя игровая приставка шестого поколения, выпускаемая компанией VTech.</text>
+            <text lang="sv">V.Smile är en sjätte generationens pedagogisk hemkonsol för videospel som tillverkas och släpps av VTech.</text>
+            <text lang="zh,zh-cn">V.Smile是伟易达生产和
+发布的第六代教育家用视
+频游戏机。为了突出该系
+统的教育性，该系统通过
+名为 "Smartridge...</text>
+        </text>
+    </view>
+</theme>

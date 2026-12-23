@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Z-machine is a virtual machine that was developed by Joel Berez and Marc Blank in 1979 and used by Infocom for its...</text>
+            <text lang="de">Die Z-Maschine ist eine virtuelle Maschine, die 1979 von Joel Berez und Marc Blank entwickelt und von Infocom für seine...</text>
+            <text lang="es">Z-machine es una máquina virtual desarrollada por Joel Berez y Marc Blank en 1979 y utilizada por Infocom para sus...</text>
+            <text lang="fr">La Z-machine est une machine virtuelle développée par Joel Berez et Marc Blank en 1979 et utilisée par Infocom pour ses...</text>
+            <text lang="it">La Z-machine è una macchina virtuale sviluppata da Joel Berez e Marc Blank nel 1979 e utilizzata da Infocom per i suoi...</text>
+            <text lang="ja">Zマシンは、1979年にジ
+ョエル・ベレズとマーク・
+ブランクによって開発さ
+れた仮想マシンで、イン
+フォコムがテキスト...</text>
+            <text lang="ko">Z-머신은 1979년 조엘 베레즈와 마크 블랭크가 개발한 가상 머신으로, Infocom에서 텍스트 어드벤처 게임에 사용했습니다.</text>
+            <text lang="pl">Z-machine to maszyna wirtualna, która została opracowana przez Joela Bereza i Marca Blanka w 1979 roku i była używana...</text>
+            <text lang="pt,pt-br">A Z-machine é uma máquina virtual desenvolvida por Joel Berez e Marc Blank em 1979 e usada pela Infocom para seus jogos...</text>
+            <text lang="ru">Z-машина - это виртуальная машина, разработанная Джоэлом Березом и Марком Бланком в 1979 году и...</text>
+            <text lang="sv">Z-machine är en virtuell maskin som utvecklades av Joel Berez och Marc Blank 1979 och som användes av Infocom för deras...</text>
+            <text lang="zh,zh-cn">Z-machine 是一种虚拟
+机，由 Joel Berez 和
+MarcBlank 于 1979 年
+开发，被 Infocom 用
+于制作文字冒险游戏。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>An arcade game or coin-op is a coin-operated entertainment machine typically installed in public businesses such as...</text>
+            <text lang="de">Eine Spielhalle oder ein Münzautomat ist ein münzbetriebenes Unterhaltungsgerät, das in der Regel in öffentlichen...</text>
+            <text lang="es">Un juego arcade o coin-op es una máquina de entretenimiento que funciona con monedas y que suele instalarse en negocios...</text>
+            <text lang="fr">Un jeu d'arcade ou coin-op est une machine de divertissement fonctionnant avec des pièces de monnaie, généralement...</text>
+            <text lang="it">Una sala giochi o coin-op è una macchina per l'intrattenimento a gettoni tipicamente installata in esercizi pubblici come...</text>
+            <text lang="ja">アーケード・ゲームまた
+はコイン・ショップとは、
+レストラン、バー、アミ
+ューズメント・アーケー
+ドなどの公共施設に...</text>
+            <text lang="ko">아케이드 게임 또는 코인 게임은 일반적으로 레스토랑, 바, 오락실과 같은 공공 사업장에 설치된 동전으로 작동하는 엔터테인먼트 기계...</text>
+            <text lang="pl">Gra zręcznościowa lub automat na monety to urządzenie rozrywkowe na monety, zwykle instalowane w miejscach publicznych...</text>
+            <text lang="pt,pt-br">Um jogo de fliperama ou coin-op é uma máquina de entretenimento operada por moedas, normalmente instalada em...</text>
+            <text lang="ru">Аркадная игра или монетоприемник - это развлекательный автомат, работающий на монетах, обычно устанавливаемый...</text>
+            <text lang="sv">Ett arkadspel eller coin-op är en myntdriven underhållningsmaskin som vanligtvis installeras i offentliga verksamheter...</text>
+            <text lang="zh,zh-cn">街机游戏或投币机是一种
+投币式娱乐机器，通常安
+装在餐馆、酒吧和游乐场
+等公共场所。</text>
+        </text>
+    </view>
+</theme>

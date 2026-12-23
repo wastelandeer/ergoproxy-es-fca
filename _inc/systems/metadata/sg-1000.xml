@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The SG-1000 is a home video game console manufactured by Sega and released in Japan, Australia, New Zealand, and other...</text>
+            <text lang="de">Die SG-1000 ist eine Videospielkonsole für den Heimgebrauch, die von Sega hergestellt und in Japan, Australien...</text>
+            <text lang="es">La SG-1000 es una videoconsola doméstica fabricada por Sega y comercializada en Japón, Australia, Nueva Zelanda y otras...</text>
+            <text lang="fr">La SG-1000 est une console de jeu vidéo de salon fabriquée par Sega et commercialisée au Japon, en Australie, en...</text>
+            <text lang="it">L'SG-1000 è una console per videogiochi domestica prodotta da Sega e distribuita in Giappone, Australia, Nuova Zelanda e...</text>
+            <text lang="ja">SG-1000は、セガが製造
+し、日本、オーストラリ
+ア、ニュージーランドな
+どで発売された家庭用ゲー
+ム機である。</text>
+            <text lang="ko">SG-1000은 세가에서 제조한 가정용 비디오 게임 콘솔로 일본, 호주, 뉴질랜드 및 기타 지역에서 출시되었습니다.</text>
+            <text lang="pl">SG-1000 to domowa konsola do gier wideo wyprodukowana przez firmę Sega i wydana w Japonii, Australii, Nowej Zelandii i...</text>
+            <text lang="pt,pt-br">O SG-1000 é um console de videogame doméstico fabricado pela Sega e lançado no Japão, Austrália, Nova Zelândia e outras...</text>
+            <text lang="ru">SG-1000 - это домашняя игровая приставка, выпущенная компанией Sega в Японии, Австралии, Новой Зеландии и...</text>
+            <text lang="sv">SG-1000 är en hemkonsol för videospel som tillverkades av Sega och släpptes i Japan, Australien, Nya Zeeland och andra...</text>
+            <text lang="zh,zh-cn">SG-1000 是世嘉公司生
+产的家用视频游戏机，在
+日本、澳大利亚、新西兰
+和其他地区发行。它是世
+嘉首次进入家用视频...</text>
+        </text>
+    </view>
+</theme>

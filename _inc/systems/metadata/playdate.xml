@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Playdate is a handheld video game console developed by Panic. As well as buttons and a directional pad, the device has a...</text>
+            <text lang="de">Playdate ist eine von Panic entwickelte Handheld-Videospielkonsole. Neben Tasten und einem Steuerkreuz verfügt das Gerät...</text>
+            <text lang="es">Playdate es una videoconsola portátil desarrollada por Panic. Además de botones y un pad direccional, el dispositivo...</text>
+            <text lang="fr">Playdate est une console de jeu vidéo portable développée par Panic. En plus de boutons et d'un pavé directionnel...</text>
+            <text lang="it">Playdate è una console portatile per videogiochi sviluppata da Panic. Oltre ai pulsanti e al pad direzionale, il...</text>
+            <text lang="ja">プレイデートはパニック
+社が開発した携帯ゲーム
+機。ボタンや方向パッド
+のほか、側面に機械式ク
+ランクを備えている。</text>
+            <text lang="ko">플레이데이트는 패닉에서 개발한 휴대용 비디오 게임 콘솔입니다. 버튼과 방향 패드뿐만 아니라 측면에 기계식 크랭크가 있습니다.</text>
+            <text lang="pl">Playdate to przenośna konsola do gier wideo opracowana przez firmę Panic. Oprócz przycisków i pada kierunkowego...</text>
+            <text lang="pt,pt-br">O Playdate é um console de videogame portátil desenvolvido pela Panic. Além de botões e um teclado direcional, o...</text>
+            <text lang="ru">Playdate - это портативная игровая консоль, разработанная компанией Panic.</text>
+            <text lang="sv">Playdate är en handhållen videospelskonsol som utvecklats av Panic. Förutom knappar och en styrplatta har enheten en...</text>
+            <text lang="zh,zh-cn">Playdate 是 Panic 开
+发的一款掌上视频游戏机。
+除了按钮和方向键外，该
+设备的侧面还有一个机械
+曲柄。</text>
+        </text>
+    </view>
+</theme>

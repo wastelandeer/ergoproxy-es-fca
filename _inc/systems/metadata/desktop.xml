@@ -1,0 +1,20 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>View and run your Desktop shortcuts</text>
+            <text lang="de">Desktop-Verknüpfungen anzeigen und ausführen</text>
+            <text lang="es">Ver y ejecutar los accesos directos del Escritorio</text>
+            <text lang="fr">Afficher et exécuter les raccourcis de votre bureau</text>
+            <text lang="it">Visualizzare ed eseguire i collegamenti al desktop</text>
+            <text lang="ja">デスクトップショートカ
+ットの表示と実行</text>
+            <text lang="ko">데스크톱 바로 가기 보기 및 실행</text>
+            <text lang="pl">Wyświetlanie i uruchamianie skrótów na pulpicie</text>
+            <text lang="pt,pt-br">Exibir e executar os atalhos da área de trabalho</text>
+            <text lang="ru">Просмотр и запуск ярлыков на рабочем столе</text>
+            <text lang="sv">Visa och kör dina genvägar på skrivbordet</text>
+            <text lang="zh,zh-cn">查看和运行桌面快捷方式</text>
+        </text>
+    </view>
+</theme>

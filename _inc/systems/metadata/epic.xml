@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Epic Games Store is a digital video game storefront for Microsoft Windows and macOS, operated by Epic Games.</text>
+            <text lang="de">Der Epic Games Store ist ein digitales Schaufenster für Videospiele für Microsoft Windows und macOS, das von Epic Games...</text>
+            <text lang="es">Epic Games Store es una tienda digital de videojuegos para Microsoft Windows y macOS, operada por Epic Games.</text>
+            <text lang="fr">L'Epic Games Store est une vitrine numérique de jeux vidéo pour Microsoft Windows et macOS, exploitée par Epic Games.</text>
+            <text lang="it">L'Epic Games Store è un negozio digitale di videogiochi per Microsoft Windows e macOS, gestito da Epic Games.</text>
+            <text lang="ja">Epic Games Storeは、
+Epic Gamesが運営する
+Microsoft Windowsお
+よびmacOS向けのデジタ
+ルビデオゲームスト...</text>
+            <text lang="ko">에픽게임즈 스토어는 에픽게임즈에서 운영하는 Microsoft Windows 및 macOS용 디지털 비디오 게임 스토어입니다.</text>
+            <text lang="pl">Epic Games Store to cyfrowy sklep z grami wideo dla systemów Microsoft Windows i macOS, obsługiwany przez Epic Games.</text>
+            <text lang="pt,pt-br">A Epic Games Store é uma loja digital de videogames para Microsoft Windows e macOS, operada pela Epic Games.</text>
+            <text lang="ru">Epic Games Store - цифровая витрина видеоигр для Microsoft Windows и macOS, управляемая компанией Epic Games.</text>
+            <text lang="sv">Epic Games Store är en digital butik för videospel för Microsoft Windows och macOS, som drivs av Epic Games.</text>
+            <text lang="zh,zh-cn">Epic Games Store 是
+由Epic Games 运营的
+Microsoft Windows
+和macOS 数字视频游戏
+店面。</text>
+        </text>
+    </view>
+</theme>

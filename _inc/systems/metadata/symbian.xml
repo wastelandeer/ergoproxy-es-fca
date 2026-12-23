@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Symbian is a discontinued mobile operating system and computing platform designed for smartphones.</text>
+            <text lang="de">Symbian ist ein auslaufendes mobiles Betriebssystem und eine Computerplattform für Smartphones.</text>
+            <text lang="es">Symbian es un sistema operativo móvil y una plataforma informática descatalogados diseñados para teléfonos inteligentes.</text>
+            <text lang="fr">Symbian est un système d'exploitation mobile et une plateforme informatique abandonnés, conçus pour les smartphones.</text>
+            <text lang="it">Symbian è un sistema operativo e una piattaforma informatica per smartphone che non è più in commercio.</text>
+            <text lang="ja">Symbianは、スマートフ
+ォン用に設計された、生
+産終了したモバイルオペ
+レーティングシステムお
+よびコンピューティ...</text>
+            <text lang="ko">심비안은 단종된 모바일 운영 체제이자 스마트폰용으로 설계된 컴퓨팅 플랫폼입니다. 원래는 1998년 Symbian Ltd. 컨소시엄에서 개인...</text>
+            <text lang="pl">Symbian to wycofany z produkcji mobilny system operacyjny i platforma obliczeniowa przeznaczona dla smartfonów.</text>
+            <text lang="pt,pt-br">O Symbian é um sistema operacional móvel descontinuado e uma plataforma de computação projetada para smartphones.</text>
+            <text lang="ru">Symbian - это снятая с производства мобильная операционная система и вычислительная платформа, предназначенная...</text>
+            <text lang="sv">Symbian är ett mobilt operativsystem och en datorplattform för smartphones.</text>
+            <text lang="zh,zh-cn">Symbian 是一款已停产
+的移动操作系统和计算平
+台，专为智能手机设计。
+它最初是由 Symbian
+有限公司联盟于 19...</text>
+        </text>
+    </view>
+</theme>

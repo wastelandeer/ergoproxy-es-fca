@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>This source-available project is based on FinalBurn, created by Dave in 2000.</text>
+            <text lang="de">Dieses im Quellcode verfügbare Projekt basiert auf FinalBurn, das von Dave im Jahr 2000 entwickelt wurde.</text>
+            <text lang="es">Este proyecto de código fuente disponible se basa en FinalBurn, creado por Dave en 2000.</text>
+            <text lang="fr">Ce projet dont les sources sont disponibles est basé sur FinalBurn, créé par Dave en 2000.</text>
+            <text lang="it">Questo progetto disponibile in formato sorgente è basato su FinalBurn, creato da Dave nel 2000.</text>
+            <text lang="ja">このソース公開プロジェ
+クトは、2000年にDave
+によって作られた
+FinalBurnをベースに
+しています。</text>
+            <text lang="ko">소스를 사용할 수 있는 이 프로젝트는 2000년에 Dave가 만든 FinalBurn을 기반으로 합니다. Barry Harris, Jan_Klaassen, KEV...</text>
+            <text lang="pl">Ten dostępny w źródłach projekt bazuje na FinalBurn, stworzonym przez Dave'a w 2000 roku.</text>
+            <text lang="pt,pt-br">Esse projeto com código-fonte disponível é baseado no FinalBurn, criado por Dave em 2000.</text>
+            <text lang="ru">Этот проект с доступными исходниками основан на FinalBurn, созданном Дейвом в 2000 году.</text>
+            <text lang="sv">Detta källkodstillgängliga projekt är baserat på FinalBurn, skapat av Dave år 2000.</text>
+            <text lang="zh,zh-cn">这个可获得源代码的项目
+基于 Dave 于 2000 年
+创建的 FinalBurn。由
+BarryHarris、Jan_
+Klaassen、KEV...</text>
+        </text>
+    </view>
+</theme>

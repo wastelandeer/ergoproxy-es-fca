@@ -1,0 +1,25 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>custom-collections</artController>
+        <artFanartLeft>custom-collections</artFanartLeft>
+        <artFanartRight>custom-collections</artFanartRight>
+        <artLogo>custom-collections</artLogo>
+        <artLogoColor>custom-collections</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Play ${system.fullName}</text>
+            <text lang="de">Anzeigen und Abspielen des ${system.fullName}</text>
+            <text lang="es">Ver y reproducir el ${system.fullName}</text>
+            <text lang="fr">Voir et jouer le ${system.fullName}</text>
+            <text lang="it">Visualizzare e riprodurre il file ${system.fullName}</text>
+            <text lang="pl">Wyświetlanie i odtwarzanie ${system.fullName}</text>
+            <text lang="pt,pt-br">Visualizar e reproduzir o ${system.fullName}</text>
+            <text lang="ru">Просмотр и воспроизведение ${system.fullName}</text>
+            <text lang="sv">Visa och spela ${system.fullName}</text>
+            <text lang="zh,zh-cn">查看并播放 ${
+system.fullName}</text>
+        </text>
+    </view>
+</theme>

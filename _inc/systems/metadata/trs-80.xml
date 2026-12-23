@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The TRS-80 Micro Computer System is a desktop microcomputer launched in 1977 and sold by Tandy Corporation through their...</text>
+            <text lang="de">Das TRS-80 Micro Computer System ist ein Desktop-Mikrocomputer, der 1977 auf den Markt kam und von der Tandy Corporation...</text>
+            <text lang="es">El TRS-80 Micro Computer System es un microordenador de sobremesa lanzado en 1977 y vendido por Tandy Corporation a...</text>
+            <text lang="fr">Le TRS-80 Micro Computer System est un micro-ordinateur de bureau lancé en 1977 et vendu par Tandy Corporation dans ses...</text>
+            <text lang="it">Il TRS-80 Micro Computer System è un microcomputer da tavolo lanciato nel 1977 e venduto da Tandy Corporation attraverso...</text>
+            <text lang="ja">TRS-80マイクロコンピ
+ューター・システムは、
+1977年に発売されたデ
+スクトップ型マイクロコ
+ンピューターで、タ...</text>
+            <text lang="ko">TRS-80 마이크로 컴퓨터 시스템은 1977년에 출시된 데스크톱 마이크로 컴퓨터로, 탠디 코퍼레이션에서 라디오 쉑 매장을 통해 판매했습...</text>
+            <text lang="pl">TRS-80 Micro Computer System to mikrokomputer stacjonarny wprowadzony na rynek w 1977 roku i sprzedawany przez Tandy...</text>
+            <text lang="pt,pt-br">O TRS-80 Micro Computer System é um microcomputador de mesa lançado em 1977 e vendido pela Tandy Corporation em suas...</text>
+            <text lang="ru">Микрокомпьютер TRS-80 - настольный микрокомпьютер, выпущенный в 1977 году и продававшийся корпорацией Tandy...</text>
+            <text lang="sv">TRS-80 Micro Computer System är en stationär mikrodator som lanserades 1977 och såldes av Tandy Corporation genom deras...</text>
+            <text lang="zh,zh-cn">TRS-80 微型计算机系统
+是一款台式微型计算机，
+于1977 年推出，由
+Tandy公司通过其
+Radio Shack商店销售。</text>
+        </text>
+    </view>
+</theme>

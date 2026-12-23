@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The PC Engine is a 16-bit fourth-generation home video game console designed by Hudson Soft and sold by NEC Home...</text>
+            <text lang="de">Die PC Engine ist eine 16-Bit-Videospielkonsole der vierten Generation, die von Hudson Soft entwickelt und von NEC Home...</text>
+            <text lang="es">La PC Engine es una videoconsola doméstica de 16 bits de cuarta generación diseñada por Hudson Soft y comercializada por...</text>
+            <text lang="fr">La PC Engine est une console de jeu vidéo 16 bits de quatrième génération conçue par Hudson Soft et vendue par NEC Home...</text>
+            <text lang="it">Il PC Engine è una console per videogiochi domestici di quarta generazione a 16 bit progettata da Hudson Soft e venduta...</text>
+            <text lang="ja">PCエンジンは、ハドソ
+ンソフトが設計し、NEC
+ホームエレクトロニクス
+が販売した16ビットの
+第4世代家庭用ゲー...</text>
+            <text lang="ko">PC 엔진은 허드슨 소프트가 설계하고 NEC 홈 일렉트로닉스에서 판매한 16비트 4세대 가정용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">PC Engine to 16-bitowa domowa konsola do gier wideo czwartej generacji zaprojektowana przez Hudson Soft i sprzedawana...</text>
+            <text lang="pt,pt-br">O PC Engine é um console de videogame doméstico de quarta geração de 16 bits projetado pela Hudson Soft e vendido pela...</text>
+            <text lang="ru">PC Engine - это 16-битная домашняя игровая консоль четвертого поколения, разработанная компанией Hudson Soft и...</text>
+            <text lang="sv">PC Engine är en 16-bitars fjärde generationens hemkonsol för videospel som designades av Hudson Soft och såldes av NEC...</text>
+            <text lang="zh,zh-cn">PC Engine 是由
+HudsonSoft 设计、NEC
+HomeElectronics 销售
+的 16位第四代家用视频
+游戏机。</text>
+        </text>
+    </view>
+</theme>

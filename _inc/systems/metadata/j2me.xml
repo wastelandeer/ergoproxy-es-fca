@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Java Platform, Micro Edition or Java ME is a computing platform for development and deployment of portable code for...</text>
+            <text lang="de">Java Platform, Micro Edition oder Java ME ist eine Computerplattform für die Entwicklung und den Einsatz von tragbarem...</text>
+            <text lang="es">Java Platform, Micro Edition o Java ME es una plataforma informática para el desarrollo y despliegue de código portátil...</text>
+            <text lang="fr">Java Platform, Micro Edition ou Java ME est une plateforme informatique pour le développement et le déploiement de codes...</text>
+            <text lang="it">Java Platform, Micro Edition o Java ME è una piattaforma informatica per lo sviluppo e la distribuzione di codice...</text>
+            <text lang="ja">Java Platform,
+MicroEditionまたは
+Java MEは、組み込み機
+器やモバイル機器向けの
+ポータブルコードを...</text>
+            <text lang="ko">자바 플랫폼, 마이크로 에디션 또는 자바 ME는 임베디드 및 모바일 기기를 위한 휴대용 코드의 개발 및 배포를 위한 컴퓨팅 플랫폼입니...</text>
+            <text lang="pl">Java Platform, Micro Edition lub Java ME to platforma obliczeniowa do opracowywania i wdrażania przenośnego kodu dla...</text>
+            <text lang="pt,pt-br">Java Platform, Micro Edition ou Java ME é uma plataforma de computação para desenvolvimento e implantação de código...</text>
+            <text lang="ru">Java Platform, Micro Edition или Java ME - это вычислительная платформа для разработки и развертывания...</text>
+            <text lang="sv">Java Platform, Micro Edition eller Java ME är en datorplattform för utveckling och driftsättning av portabel kod för...</text>
+            <text lang="zh,zh-cn">Java Platform,
+MicroEdition 或
+Java ME 是一个计算平
+台，用于为嵌入式和移动
+设备开发和部署可移...</text>
+        </text>
+    </view>
+</theme>

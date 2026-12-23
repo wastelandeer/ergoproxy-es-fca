@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Amiga CD32, styled "CD32" and code-named "Spellbound", is the first 32-bit home video game console released in...</text>
+            <text lang="de">Der Amiga CD32, genannt "CD32" und mit dem Codenamen "Spellbound", ist die erste 32-Bit-Heimvideospielkonsole, die in...</text>
+            <text lang="es">La Amiga CD32, conocida como "CD32" y con el nombre en clave "Spellbound", es la primera videoconsola doméstica de 32...</text>
+            <text lang="fr">L'Amiga CD32, appelé "CD32" et sous le nom de code "Spellbound", est la première console de jeu vidéo domestique 32 bits...</text>
+            <text lang="it">L'Amiga CD32, con lo stile "CD32" e il nome in codice "Spellbound", è la prima console per videogiochi domestica a 32 bit...</text>
+            <text lang="ja">AmigaのCD32は「CD32」
+というスタイルで、コー
+ドネームは「
+Spellbound」、西ヨー
+ロッパ、オーストラ...</text>
+            <text lang="ko">"CD32"라는 스타일과 코드명 "스펠바운드"로 불리는 Amiga CD32는 서유럽, 호주, 캐나다, 브라질에서 출시된 최초의 32비트 가정용 비...</text>
+            <text lang="pl">Amiga CD32, stylizowana na "CD32" i o nazwie kodowej "Spellbound", to pierwsza 32-bitowa domowa konsola do gier wideo...</text>
+            <text lang="pt,pt-br">O Amiga CD32, denominado "CD32" e com o codinome "Spellbound", é o primeiro console de videogame doméstico de 32 bits...</text>
+            <text lang="ru">Amiga CD32, стилизованная под CD32 и имеющая кодовое название "Spellbound", - первая 32-битная домашняя...</text>
+            <text lang="sv">Amiga CD32, kallad "CD32" och med kodnamnet "Spellbound", är den första 32-bitars hemkonsolen för videospel som släpptes...</text>
+            <text lang="zh,zh-cn">Amiga CD32，型号为 "
+CD32"，代号为 "
+Spellbound"，是第一
+款在西欧、澳大利亚、加
+拿大和巴西发布的...</text>
+        </text>
+    </view>
+</theme>

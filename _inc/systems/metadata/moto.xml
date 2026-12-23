@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Thomson MOTO line of computers were a series of 8-bit computers sold in the 1980s by French electronics company...</text>
+            <text lang="de">Die Thomson MOTO-Reihe war eine Serie von 8-Bit-Computern, die in den 1980er Jahren vom französischen...</text>
+            <text lang="es">La línea de ordenadores Thomson MOTO fue una serie de ordenadores de 8 bits vendidos en los años 80 por la empresa...</text>
+            <text lang="fr">La gamme d'ordinateurs Thomson MOTO était une série d'ordinateurs 8 bits vendus dans les années 1980 par la société...</text>
+            <text lang="it">La linea di computer Thomson MOTO era una serie di computer a 8 bit venduti negli anni '80 dall'azienda elettronica...</text>
+            <text lang="ja">トムソンMOTOシリーズ
+は、1982年に国有化さ
+れたフランスのエレクト
+ロニクス企業トムソンが
+1980年代に販売し...</text>
+            <text lang="ko">톰슨 모토 컴퓨터는 프랑스 전자 회사 톰슨이 1980년대에 판매한 8비트 컴퓨터 시리즈로, 1982년 국유화되었습니다.</text>
+            <text lang="pl">Linia komputerów Thomson MOTO była serią 8-bitowych komputerów sprzedawanych w latach 80.</text>
+            <text lang="pt,pt-br">A linha de computadores Thomson MOTO era uma série de computadores de 8 bits vendidos na década de 1980 pela empresa...</text>
+            <text lang="ru">Линейка компьютеров Thomson MOTO - это серия 8-битных компьютеров, продававшихся в 1980-х годах французской...</text>
+            <text lang="sv">Thomson MOTO-serien var en serie 8-bitarsdatorer som såldes under 1980-talet av det franska elektronikföretaget Thomson...</text>
+            <text lang="zh,zh-cn">汤姆逊 MOTO 系列计算
+机是法国电子公司汤姆逊
+在 20世纪 80 年代销售
+的一系列8 位计算机，
+该公司已于1982 年...</text>
+        </text>
+    </view>
+</theme>

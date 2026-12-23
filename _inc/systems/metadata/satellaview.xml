@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Satellaview is a satellite modem peripheral for Nintendo's Super Famicom system that was released in Japan in 1995.</text>
+            <text lang="de">Das Satellaview ist ein Satellitenmodem-Peripheriegerät für Nintendos Super Famicom-System, das 1995 in Japan...</text>
+            <text lang="es">El Satellaview es un periférico de módem por satélite para la consola Super Famicom de Nintendo que salió a la venta en...</text>
+            <text lang="fr">Le Satellaview est un modem satellite périphérique pour la console Super Famicom de Nintendo, sorti au Japon en 1995.</text>
+            <text lang="it">Il Satellaview è una periferica per modem satellitare per la console Super Famicom di Nintendo, rilasciata in Giappone...</text>
+            <text lang="ja">Satellaviewは、1995
+年に日本で発売された任
+天堂のスーパーファミコ
+ン用の衛星モデム周辺機
+器である。</text>
+            <text lang="ko">Satellaview는 1995년 일본에서 출시된 닌텐도의 슈퍼 패미컴 시스템용 위성 모뎀 주변기기입니다.</text>
+            <text lang="pl">Satellaview to modem satelitarny do systemu Super Famicom firmy Nintendo, który został wydany w Japonii w 1995 roku.</text>
+            <text lang="pt,pt-br">O Satellaview é um periférico de modem via satélite para o sistema Super Famicom da Nintendo, lançado no Japão em 1995.</text>
+            <text lang="ru">Satellaview - периферийное устройство со спутниковым модемом для системы Super Famicom от Nintendo, выпущенное в...</text>
+            <text lang="sv">Satellaview är en satellitmodemutrustning för Nintendos Super Famicom-system som släpptes i Japan 1995.</text>
+            <text lang="zh,zh-cn">Satellaview 是任天堂
+超级 Famicom 系统的
+卫星调制解调器外设，于
+1995 年在日本发售。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Windows is a group of several proprietary graphical operating system families developed and marketed by Microsoft.</text>
+            <text lang="de">Windows ist eine Gruppe von mehreren proprietären grafischen Betriebssystemfamilien, die von Microsoft entwickelt und...</text>
+            <text lang="es">Windows es un grupo de varias familias de sistemas operativos gráficos patentados desarrollados y comercializados por...</text>
+            <text lang="fr">Windows est un groupe de plusieurs familles de systèmes d'exploitation graphiques propriétaires développés et...</text>
+            <text lang="it">Windows è un gruppo di diverse famiglie di sistemi operativi grafici proprietari sviluppati e commercializzati da...</text>
+            <text lang="ja">ウィンドウズは、マイク
+ロソフト社が開発・販売
+する、いくつかの独自の
+グラフィカル・オペレー
+ティング・システム...</text>
+            <text lang="ko">Windows는 Microsoft에서 개발 및 판매하는 여러 독점 그래픽 운영 체제 제품군입니다.</text>
+            <text lang="pl">Windows to grupa kilku zastrzeżonych rodzin graficznych systemów operacyjnych opracowanych i sprzedawanych przez firmę...</text>
+            <text lang="pt,pt-br">O Windows é um grupo de várias famílias de sistemas operacionais gráficos proprietários desenvolvidos e comercializados...</text>
+            <text lang="ru">Windows - это несколько семейств графических операционных систем, разработанных и продаваемых компанией...</text>
+            <text lang="sv">Windows är en grupp av flera proprietära grafiska operativsystemfamiljer som utvecklas och marknadsförs av Microsoft.</text>
+            <text lang="zh,zh-cn">视窗是微软公司开发和销
+售的几个专有图形操作系
+统系列的组合。每个系列
+面向计算机行业的某个领
+域。</text>
+        </text>
+    </view>
+</theme>

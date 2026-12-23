@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The MSX Turbo R is the last generation of MSX computers that was put to market by a household electronic brand.</text>
+            <text lang="de">Der MSX Turbo R ist die letzte Generation von MSX-Computern, die von einer bekannten Elektronikmarke auf den Markt...</text>
+            <text lang="es">El MSX Turbo R es la última generación de ordenadores MSX que sacó al mercado una marca de electrónica doméstica.</text>
+            <text lang="fr">Le MSX Turbo R est la dernière génération d'ordinateurs MSX à avoir été mise sur le marché par une marque d'électronique...</text>
+            <text lang="it">L'MSX Turbo R è l'ultima generazione di computer MSX immessa sul mercato da un marchio di elettronica familiare.</text>
+            <text lang="ja">MSXターボRは、家庭用
+電子機器ブランドによっ
+て市場に投入されたMSX
+コンピュータの最後の世
+代である。</text>
+            <text lang="ko">MSX Turbo R은 가정용 전자 브랜드가 시장에 내놓은 마지막 세대의 MSX 컴퓨터입니다.</text>
+            <text lang="pl">MSX Turbo R to ostatnia generacja komputerów MSX, która została wprowadzona na rynek przez domową markę elektroniczną.</text>
+            <text lang="pt,pt-br">O MSX Turbo R é a última geração de computadores MSX que foi colocada no mercado por uma marca de eletrônicos doméstica.</text>
+            <text lang="ru">MSX Turbo R - это последнее поколение компьютеров MSX, которое было выпущено на рынок бытовым электронным...</text>
+            <text lang="sv">MSX Turbo R är den sista generationen MSX-datorer som släpptes på marknaden av ett välkänt elektronikmärke.</text>
+            <text lang="zh,zh-cn">MSX Turbo R 是最后一
+代由家用电子品牌投放市
+场的MSX 电脑。只有松
+下公司敢于再次对这一标
+准寄予厚望，推出了...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>In the beginning of the 2000s arcade system manufacturers started to move away from custom board designs, and as part of...</text>
+            <text lang="de">Anfang der 2000er Jahre begannen die Hersteller von Spielhallensystemen, sich von kundenspezifischen Board-Designs zu...</text>
+            <text lang="es">A principios de la década de 2000, los fabricantes de sistemas arcade empezaron a alejarse de los diseños de placas...</text>
+            <text lang="fr">Au début des années 2000, les fabricants de systèmes d'arcade ont commencé à s'éloigner de la conception de cartes...</text>
+            <text lang="it">All'inizio degli anni 2000 i produttori di sistemi arcade hanno iniziato ad abbandonare la progettazione di schede...</text>
+            <text lang="ja">2000年代初頭、アーケー
+ド・システム・メーカー
+はカスタム基板設計から
+脱却し始め、その一環と
+して多くのメーカー...</text>
+            <text lang="ko">2000년대 초 아케이드 시스템 제조업체들은 맞춤형 보드 설계에서 벗어나기 시작했고, 이러한 변화의 일환으로 많은 업체들이 표준 PC...</text>
+            <text lang="pl">Na początku XXI wieku producenci systemów arcade zaczęli odchodzić od niestandardowych projektów płyt, a w ramach tej...</text>
+            <text lang="pt,pt-br">No início dos anos 2000, os fabricantes de sistemas de fliperama começaram a se afastar dos projetos de placas...</text>
+            <text lang="ru">В начале 2000-х годов производители аркадных систем начали отказываться от индивидуальных разработок плат, и...</text>
+            <text lang="sv">I början av 2000-talet började tillverkarna av arkadsystem att gå ifrån specialdesignade kort och som en del av denna...</text>
+            <text lang="zh,zh-cn">2000 年代初，街机系统
+制造商开始放弃定制板卡
+设计，许多公司转而采用
+标准 PC架构。运行
+Linux 或Windows...</text>
+        </text>
+    </view>
+</theme>

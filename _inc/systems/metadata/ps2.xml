@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The PlayStation 2 is a home video game console developed and marketed by Sony Computer Entertainment.</text>
+            <text lang="de">Die PlayStation 2 ist eine Videospielkonsole für den Heimgebrauch, die von Sony Computer Entertainment entwickelt und...</text>
+            <text lang="es">La PlayStation 2 es una videoconsola doméstica desarrollada y comercializada por Sony Computer Entertainment.</text>
+            <text lang="fr">La PlayStation 2 est une console de jeux vidéo de salon développée et commercialisée par Sony Computer Entertainment.</text>
+            <text lang="it">La PlayStation 2 è una console per videogiochi domestica sviluppata e commercializzata da Sony Computer Entertainment.</text>
+            <text lang="ja">プレイステーション2は、
+ソニー・コンピュータエ
+ンタテインメントが開発・
+販売する家庭用ゲーム機
+である。</text>
+            <text lang="ko">플레이스테이션 2는 소니 컴퓨터 엔터테인먼트에서 개발 및 판매하는 가정용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">PlayStation 2 to domowa konsola do gier wideo opracowana i sprzedawana przez Sony Computer Entertainment.</text>
+            <text lang="pt,pt-br">O PlayStation 2 é um console de videogame doméstico desenvolvido e comercializado pela Sony Computer Entertainment.</text>
+            <text lang="ru">PlayStation 2 - это домашняя игровая консоль, разработанная и продаваемая компанией Sony Computer Entertainment.</text>
+            <text lang="sv">PlayStation 2 är en hemkonsol för videospel som utvecklats och marknadsförs av Sony Computer Entertainment.</text>
+            <text lang="zh,zh-cn">PlayStation 2是索尼
+电脑娱乐公司开发和销售
+的家用视频游戏机。它于
+2000 年3 月 4 日首次
+在日本发售，2000...</text>
+        </text>
+    </view>
+</theme>

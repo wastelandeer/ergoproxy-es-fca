@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The X68000 is a home computer created by Sharp Corporation, first released in 1987, sold only in Japan.</text>
+            <text lang="de">Der X68000 ist ein von der Sharp Corporation entwickelter Heimcomputer, der erstmals 1987 veröffentlicht und nur in Japan...</text>
+            <text lang="es">El X68000 es un ordenador doméstico creado por Sharp Corporation, lanzado por primera vez en 1987, vendido sólo en Japón.</text>
+            <text lang="fr">Le X68000 est un ordinateur domestique créé par Sharp Corporation, sorti pour la première fois en 1987 et vendu...</text>
+            <text lang="it">L'X68000 è un home computer creato da Sharp Corporation, uscito per la prima volta nel 1987 e venduto solo in Giappone.</text>
+            <text lang="ja">X68000は、1987年に発
+売されたシャープ製の家
+庭用コンピュータで、日
+本でのみ販売された。</text>
+            <text lang="ko">X68000은 샤프에서 만든 가정용 컴퓨터로 1987년에 처음 출시되어 일본에서만 판매되었습니다.</text>
+            <text lang="pl">X68000 to komputer domowy stworzony przez Sharp Corporation, wydany po raz pierwszy w 1987 roku, sprzedawany tylko w...</text>
+            <text lang="pt,pt-br">O X68000 é um computador doméstico criado pela Sharp Corporation, lançado pela primeira vez em 1987 e vendido apenas no...</text>
+            <text lang="ru">X68000 - домашний компьютер, созданный компанией Sharp Corporation, впервые выпущенный в 1987 году и...</text>
+            <text lang="sv">X68000 är en hemdator skapad av Sharp Corporation, som först släpptes 1987 och endast såldes i Japan.</text>
+            <text lang="zh,zh-cn">X68000是夏普公司制造
+的家用电脑，于 1987
+年首次发布，仅在日本销
+售。 第一个型号配备
+10 MHz 的摩托罗拉...</text>
+        </text>
+    </view>
+</theme>

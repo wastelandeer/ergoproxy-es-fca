@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>WASM-4 is a low-level fantasy game console for building small games with WebAssembly.</text>
+            <text lang="de">WASM-4 ist eine Low-Level-Fantasy-Spielkonsole zur Erstellung kleiner Spiele mit WebAssembly.</text>
+            <text lang="es">WASM-4 es una consola de juegos de fantasía de bajo nivel para construir pequeños juegos con WebAssembly.</text>
+            <text lang="fr">WASM-4 est une console de jeu fantastique de bas niveau permettant de créer de petits jeux avec WebAssembly.</text>
+            <text lang="it">WASM-4 è una console di gioco fantasy di basso livello per la creazione di piccoli giochi con WebAssembly.</text>
+            <text lang="ja">WASM-4は、
+WebAssemblyで小さな
+ゲームを作るための低レ
+ベルのファンタジーゲー
+ム機です。</text>
+            <text lang="ko">WASM-4는 웹어셈블리로 소규모 게임을 빌드하기 위한 로우레벨 판타지 게임 콘솔입니다.</text>
+            <text lang="pl">WASM-4 to niskopoziomowa konsola do gier fantasy do tworzenia małych gier za pomocą WebAssembly.</text>
+            <text lang="pt,pt-br">O WASM-4 é um console de jogos de fantasia de baixo nível para a criação de pequenos jogos com o WebAssembly.</text>
+            <text lang="ru">WASM-4 - это низкоуровневая игровая консоль для создания небольших игр на WebAssembly.</text>
+            <text lang="sv">WASM-4 är en lågnivåkonsol för fantasyspel där man kan bygga små spel med WebAssembly.</text>
+            <text lang="zh,zh-cn">WASM-4 是一个低级幻想
+游戏控制台，用于使用
+WebAssembly 构建小型
+游戏。游戏盒式磁带是小
+型、独立的 .wasm...</text>
+        </text>
+    </view>
+</theme>

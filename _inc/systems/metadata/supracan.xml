@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Super A'can is a home video game console released exclusively in Taiwan in 1995 by Funtech/Dunhuang Technology.</text>
+            <text lang="de">Die Super A'can ist eine Videospielkonsole für den Heimgebrauch, die 1995 von Funtech/Dunhuang Technology exklusiv in...</text>
+            <text lang="es">La Super A'can es una videoconsola doméstica lanzada exclusivamente en Taiwán en 1995 por Funtech/Dunhuang Technology.</text>
+            <text lang="fr">La Super A'can est une console de jeu vidéo de salon commercialisée exclusivement à Taiwan en 1995 par Funtech/Dunhuang...</text>
+            <text lang="it">Il Super A'can è una console per videogiochi domestica rilasciata esclusivamente a Taiwan nel 1995 da Funtech/Dunhuang...</text>
+            <text lang="ja">Super A'canは、
+Funtech/敦煌科技が
+1995年に台湾限定で発
+売した家庭用ゲーム機で
+ある。</text>
+            <text lang="ko">슈퍼 아캔은 1995년 펀테크/둔황 테크놀로지가 대만에서 독점적으로 출시한 가정용 비디오 게임기입니다.</text>
+            <text lang="pl">Super A'can to domowa konsola do gier wideo wydana wyłącznie na Tajwanie w 1995 roku przez Funtech/Dunhuang Technology.</text>
+            <text lang="pt,pt-br">O Super A'can é um console de videogame doméstico lançado exclusivamente em Taiwan em 1995 pela Funtech/Dunhuang...</text>
+            <text lang="ru">Super A'can - домашняя игровая консоль, выпущенная компанией Funtech/Dunhuang Technology эксклюзивно на Тайване в...</text>
+            <text lang="sv">Super A'can är en hemkonsol för videospel som släpptes exklusivt i Taiwan 1995 av Funtech/Dunhuang Technology.</text>
+            <text lang="zh,zh-cn">Super A'can 是
+Funtech/DunhuangTechnology
+于 1995 年在台湾独家
+发布的一款家用视频游戏
+机。</text>
+        </text>
+    </view>
+</theme>

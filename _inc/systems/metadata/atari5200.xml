@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Atari 5200 SuperSystem, commonly known as the Atari 5200, is a second generation video game console developed and...</text>
+            <text lang="de">Das Atari 5200 SuperSystem, allgemein bekannt als Atari 5200, ist eine Videospielkonsole der zweiten Generation, die von...</text>
+            <text lang="es">La Atari 5200 SuperSystem, comúnmente conocida como Atari 5200, es una videoconsola de segunda generación desarrollada y...</text>
+            <text lang="fr">L'Atari 5200 SuperSystem, communément appelé Atari 5200, est une console de jeux vidéo de deuxième génération développée...</text>
+            <text lang="it">L'Atari 5200 SuperSystem, comunemente noto come Atari 5200, è una console per videogiochi di seconda generazione...</text>
+            <text lang="ja">アタリ5200スーパーシ
+ステム、通称アタリ
+5200は、アタリ社が開
+発・販売した第2世代の
+ビデオゲーム機である。</text>
+            <text lang="ko">일반적으로 아타리 5200으로 알려진 아타리 5200 슈퍼시스템은 아타리에서 개발하고 배포한 2세대 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Atari 5200 SuperSystem, powszechnie znany jako Atari 5200, to konsola do gier wideo drugiej generacji opracowana i...</text>
+            <text lang="pt,pt-br">O Atari 5200 SuperSystem, comumente conhecido como Atari 5200, é um console de videogame de segunda geração desenvolvido...</text>
+            <text lang="ru">Atari 5200 SuperSystem, широко известная как Atari 5200, - игровая приставка второго поколения, разработанная и...</text>
+            <text lang="sv">Atari 5200 SuperSystem, allmänt känd som Atari 5200, är en andra generationens videospelskonsol som utvecklades och...</text>
+            <text lang="zh,zh-cn">雅达利 5200 超级系统
+是雅达利公司开发和销售
+的第二代视频游戏机。它
+于 1982年 11 月在北
+美发布，零售价为...</text>
+        </text>
+    </view>
+</theme>

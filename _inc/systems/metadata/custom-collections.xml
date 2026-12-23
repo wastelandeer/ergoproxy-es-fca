@@ -1,0 +1,20 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Organize your games into custom collections.</text>
+            <text lang="de">Organisieren Sie Ihre Spiele in benutzerdefinierten Sammlungen.</text>
+            <text lang="es">Organiza tus juegos en colecciones personalizadas.</text>
+            <text lang="fr">Organisez vos jeux dans des collections personnalisées.</text>
+            <text lang="it">Organizzate i vostri giochi in collezioni personalizzate.</text>
+            <text lang="ja">ゲームをカスタムコレク
+ションに整理。</text>
+            <text lang="ko">게임을 사용자 지정 컬렉션으로 정리하세요.</text>
+            <text lang="pl">Organizuj swoje gry w niestandardowe kolekcje.</text>
+            <text lang="pt,pt-br">Organize seus jogos em coleções personalizadas.</text>
+            <text lang="ru">Организуйте игры в пользовательские коллекции.</text>
+            <text lang="sv">Organisera dina spel i anpassade samlingar.</text>
+            <text lang="zh,zh-cn">将游戏整理成自定义收藏。</text>
+        </text>
+    </view>
+</theme>

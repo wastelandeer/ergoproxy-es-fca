@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Sega Master System is a third-generation 8-bit home video game console manufactured by Sega.</text>
+            <text lang="de">Das Sega Master System ist eine 8-Bit-Heimvideospielkonsole der dritten Generation, die von Sega hergestellt wurde.</text>
+            <text lang="es">La Sega Master System es una videoconsola doméstica de 8 bits de tercera generación fabricada por Sega.</text>
+            <text lang="fr">Le Sega Master System est une console de jeux vidéo de salon 8 bits de troisième génération fabriquée par Sega.</text>
+            <text lang="it">Il Sega Master System è una console per videogiochi domestici a 8 bit di terza generazione prodotta da Sega.</text>
+            <text lang="ja">セガ・マスターシステム
+は、セガが製造した第3
+世代の8ビット家庭用ゲー
+ム機である。元々は、
+1985年に日本で発...</text>
+            <text lang="ko">세가 마스터 시스템은 세가에서 제조한 3세대 8비트 가정용 비디오 게임 콘솔입니다. 원래는 1985년 일본에서 출시된 SG-1000 시리즈...</text>
+            <text lang="pl">Sega Master System to 8-bitowa domowa konsola do gier wideo trzeciej generacji wyprodukowana przez firmę Sega.</text>
+            <text lang="pt,pt-br">O Sega Master System é um console de videogame doméstico de 8 bits de terceira geração fabricado pela Sega.</text>
+            <text lang="ru">Sega Master System - это домашняя 8-битная игровая приставка третьего поколения, выпущенная компанией Sega.</text>
+            <text lang="sv">Sega Master System är en tredje generationens 8-bitars hemkonsol för videospel, tillverkad av Sega.</text>
+            <text lang="zh,zh-cn">世嘉 Master System
+是世嘉公司生产的第三代
+8 位家用视频游戏机。
+它最初是Sega Mark
+III的改装出口版本...</text>
+        </text>
+    </view>
+</theme>

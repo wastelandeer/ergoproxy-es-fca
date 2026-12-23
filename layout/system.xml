@@ -1,0 +1,209 @@
+<theme>
+    <formatVersion>6</formatVersion>
+
+    <view name="system">
+
+        <image name="background" extra="static">
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <path>./../_inc/assets/system_bg.png</path>
+            <zIndex>5</zIndex>
+        </image>
+
+        <!-- <default> is ignored by fcamod when <path> is missing. A path that does not
+             exist is skipped though, so the last existing one wins. -->
+        <image name="fanart-left" extra="true">
+            <pos>0.16 0.441</pos>
+            <origin>0.5 0.5</origin>
+            <minSize>0.326 0.395</minSize>
+            <path>./../_inc/systems/fanart/left/${artFanartLeft}.jpg</path>
+            <path>./../_inc/systems/fanart/left/${system.theme}.jpg</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>10</zIndex>
+        </image>
+
+        <image name="fanart-right" extra="true">
+            <pos>0.838 0.441</pos>
+            <origin>0.5 0.5</origin>
+            <minSize>0.325 0.395</minSize>
+            <path>./../_inc/systems/fanart/right/${artFanartRight}.jpg</path>
+            <path>./../_inc/systems/fanart/right/${system.theme}.jpg</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>10</zIndex>
+        </image>
+
+        <image name="video-background" extra="true">
+            <pos>0.5 0.44</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.6 0.6</maxSize>
+            <path>./../_inc/assets/system_vidbg.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>15</zIndex>
+        </image>
+
+        <!-- Shown until the video starts, or when the system has no videos -->
+        <image name="system-screenshot" extra="true">
+            <pos>0.4985 0.441</pos>
+            <origin>0.5 0.5</origin>
+            <minSize>${systemVideoSize}</minSize>
+            <path>{random:image}</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>16</zIndex>
+        </image>
+
+        <video name="system-video" extra="true">
+            <pos>0.4985 0.441</pos>
+            <origin>0.5 0.5</origin>
+            <size>${systemVideoSize}</size>
+            <path>{random}</path>
+            <delay>1</delay>
+            <zIndex>17</zIndex>
+        </video>
+
+        <image name="video-overlay" extra="true">
+            <pos>0.5 0.44</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.6 0.6</maxSize>
+            <path>./../_inc/assets/system_vidover.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>20</zIndex>
+        </image>
+
+        <image name="top-menu-background" extra="static">
+            <pos>0 0</pos>
+            <size>1 0.15</size>
+            <path>./../_inc/assets/top_menubg.png</path>
+            <zIndex>25</zIndex>
+        </image>
+
+        <image name="top-label" extra="static">
+            <pos>${topLabelPos}</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.25 0.25</maxSize>
+            <path>./../_inc/assets/ergoproxy.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>30</zIndex>
+        </image>
+
+        <image name="logo-background" extra="static">
+            <pos>0 0.815</pos>
+            <origin>0 0.5</origin>
+            <maxSize>0.35 0.35</maxSize>
+            <path>./../_inc/assets/logo_bg.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>35</zIndex>
+        </image>
+
+        <image name="system-logo" extra="true">
+            <pos>0.155 0.803</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.25 0.08</maxSize>
+            <path>./../_inc/systems/logos_white/${artLogo}.png</path>
+            <path>./../_inc/systems/logos_white/${system.theme}.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>40</zIndex>
+        </image>
+
+        <image name="system-description-background" extra="static">
+            <pos>0.66 0.815</pos>
+            <origin>0 0.5</origin>
+            <size>0.34 0.16</size>
+            <path>./../_inc/assets/mark_bg.png</path>
+            <zIndex>45</zIndex>
+        </image>
+
+        <image name="system-description-mark" extra="static">
+            <pos>0.66 0.815</pos>
+            <origin>0 0.5</origin>
+            <size>0.009 0.16</size>
+            <path>./../_inc/assets/mark.png</path>
+            <zIndex>50</zIndex>
+        </image>
+
+        <!-- The text itself comes from _inc/systems/metadata -->
+        <text name="system-description" extra="true">
+            <pos>0.68 0.815</pos>
+            <origin>0 0.5</origin>
+            <size>0.31 0.155</size>
+            <alignment>left</alignment>
+            <verticalAlignment>center</verticalAlignment>
+            <lineSpacing>1.1</lineSpacing>
+            <fontPath>./../_inc/fonts/Trebuchet.ttf</fontPath>
+            <fontSize>${fontDesc}</fontSize>
+            <color>FFFFFF</color>
+            <zIndex>55</zIndex>
+        </text>
+
+        <image name="system-controller" extra="true">
+            <pos>0.5 0.8</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.25 0.15</maxSize>
+            <path>./../_inc/systems/controllers/${artController}.png</path>
+            <path>./../_inc/systems/controllers/${system.theme}.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>60</zIndex>
+        </image>
+
+        <image name="bottom-menu-background" extra="static">
+            <pos>0 1</pos>
+            <origin>0 1</origin>
+            <size>1 0.15</size>
+            <path>./../_inc/assets/bottom_menubg.png</path>
+            <zIndex>65</zIndex>
+        </image>
+
+        <image name="bottom-label" extra="static">
+            <pos>${bottomLabelPos}</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.24 0.2</maxSize>
+            <path>./../_inc/assets/bottom_label.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>70</zIndex>
+        </image>
+
+        <text name="systemInfo">
+            <pos>${countPos}</pos>
+            <origin>0.5 0.5</origin>
+            <size>0.5 0.04</size>
+            <alignment>center</alignment>
+            <fontPath>./../_inc/fonts/GeforceBold.ttf</fontPath>
+            <fontSize>${fontCount}</fontSize>
+            <forceUppercase>true</forceUppercase>
+            <color>FFFFFF</color>
+            <backgroundColor>00000000</backgroundColor>
+            <zIndex>75</zIndex>
+        </text>
+
+        <!-- Only system names, as in the ES-DE version: no "logo" element on purpose -->
+        <carousel name="systemcarousel">
+            <type>horizontal</type>
+            <pos>0.5 0.968</pos>
+            <origin>0.5 0.5</origin>
+            <size>1 0.06</size>
+            <color>00000000</color>
+            <logoSize>0.32 0.06</logoSize>
+            <logoScale>1</logoScale>
+            <maxLogoCount>3</maxLogoCount>
+            <systemInfoDelay>200</systemInfoDelay>
+            <defaultTransition>fade</defaultTransition>
+            <scrollSound>./../_inc/sounds/systembrowse.wav</scrollSound>
+            <zIndex>80</zIndex>
+        </carousel>
+
+        <text name="logoText">
+            <fontPath>./../_inc/fonts/GeforceBold.ttf</fontPath>
+            <fontSize>${fontSystem}</fontSize>
+            <color>FFFFFF</color>
+            <lineSpacing>1</lineSpacing>
+        </text>
+
+        <helpsystem name="help">
+            <pos>0.5 0.03</pos>
+            <origin>0.5 0.5</origin>
+            <textColor>FFFFFF</textColor>
+            <iconColor>FFFFFF</iconColor>
+            <fontPath>./../_inc/fonts/GeforceLight.ttf</fontPath>
+            <fontSize>${fontHelp}</fontSize>
+        </helpsystem>
+    </view>
+</theme>

@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Android is a mobile operating system based on a modified version of the Linux kernel and other open-source software...</text>
+            <text lang="de">Android ist ein mobiles Betriebssystem, das auf einer modifizierten Version des Linux-Kernels und anderer...</text>
+            <text lang="es">Android es un sistema operativo móvil basado en una versión modificada del núcleo de Linux y otro software de código...</text>
+            <text lang="fr">Android est un système d'exploitation mobile basé sur une version modifiée du noyau Linux et d'autres logiciels libres...</text>
+            <text lang="it">Android è un sistema operativo mobile basato su una versione modificata del kernel Linux e su altri software open-source...</text>
+            <text lang="ja">Androidは、Linuxカー
+ネルの改良版とその他の
+オープンソースソフトウ
+ェアをベースにしたモバ
+イルオペレーティン...</text>
+            <text lang="ko">Android는 주로 스마트폰 및 태블릿과 같은 터치스크린 모바일 디바이스용으로 설계된 Linux 커널 및 기타 오픈 소스 소프트웨어의 수...</text>
+            <text lang="pl">Android to mobilny system operacyjny oparty na zmodyfikowanej wersji jądra Linux i innym oprogramowaniu open-source...</text>
+            <text lang="pt,pt-br">O Android é um sistema operacional móvel baseado em uma versão modificada do kernel do Linux e em outros softwares de...</text>
+            <text lang="ru">Android - это мобильная операционная система, основанная на модифицированной версии ядра Linux и другом...</text>
+            <text lang="sv">Visa och spela dina favorit Android-spel</text>
+            <text lang="zh,zh-cn">安卓是一种移动操作系统，
+基于修改版的 Linux 内
+核和其他开源软件，主要
+为触摸屏移动设备而设计。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Sega NAOMI 2 is an arcade board developed by Sega and is a successor to Sega NAOMI hardware.</text>
+            <text lang="de">Das Sega NAOMI 2 ist ein Arcade-Board, das von Sega entwickelt wurde und ein Nachfolger der Sega NAOMI-Hardware ist.</text>
+            <text lang="es">La Sega NAOMI 2 es una placa arcade desarrollada por Sega y sucesora del hardware Sega NAOMI.</text>
+            <text lang="fr">Le Sega NAOMI 2 est une carte d'arcade développée par Sega et qui succède au matériel Sega NAOMI.</text>
+            <text lang="it">Il Sega NAOMI 2 è una scheda arcade sviluppata da Sega ed è il successore dell'hardware Sega NAOMI.</text>
+            <text lang="ja">セガNAOMI2はセガが開
+発したアーケード基板で、
+セガNAOMIハードの後継
+機である。2000年に発
+売された。</text>
+            <text lang="ko">세가 나오미 2는 세가에서 개발한 아케이드 보드이며, 세가 나오미 하드웨어의 후속작입니다. 원래는 2000년에 출시되었습니다.</text>
+            <text lang="pl">Sega NAOMI 2 to płyta arcade opracowana przez firmę Sega i jest następcą sprzętu Sega NAOMI.</text>
+            <text lang="pt,pt-br">A Sega NAOMI 2 é uma placa de fliperama desenvolvida pela Sega e é a sucessora do hardware Sega NAOMI.</text>
+            <text lang="ru">Sega NAOMI 2 - это настольная аркада, разработанная компанией Sega и являющаяся преемником аппаратной части...</text>
+            <text lang="sv">Sega NAOMI 2 är ett arkadkort som utvecklats av Sega och är en efterföljare till Sega NAOMI-hårdvaran.</text>
+            <text lang="zh,zh-cn">世嘉 NAOMI 2 是世嘉
+公司开发的一款街机游戏
+板，是世嘉 NAOMI 硬件
+的后续产品。它最初于
+2000 年发布。</text>
+        </text>
+    </view>
+</theme>

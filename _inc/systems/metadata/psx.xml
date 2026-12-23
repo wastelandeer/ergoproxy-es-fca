@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Sony PlayStation, or PS for short, is a fifth generation home video game console developed and distributed by Sony...</text>
+            <text lang="de">Die Sony PlayStation, kurz PS, ist eine Videospielkonsole der fünften Generation, die von Sony Interactive Entertainment...</text>
+            <text lang="es">La Sony PlayStation, o PS para abreviar, es una videoconsola doméstica de quinta generación desarrollada y distribuida...</text>
+            <text lang="fr">La Sony PlayStation, ou PS en abrégé, est une console de jeux vidéo de salon de cinquième génération développée et...</text>
+            <text lang="it">La Sony PlayStation, o PS in breve, è una console per videogiochi domestica di quinta generazione sviluppata e...</text>
+            <text lang="ja">ソニーのプレイステーシ
+ョン、略してPSは、ソ
+ニー・インタラクティブ
+エンタテインメントが開
+発・販売する第5世...</text>
+            <text lang="ko">소니 플레이스테이션 또는 줄여서 PS는 소니 인터랙티브 엔터테인먼트에서 개발 및 배포한 5세대 가정용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Sony PlayStation, w skrócie PS, to domowa konsola do gier wideo piątej generacji, opracowana i dystrybuowana przez Sony...</text>
+            <text lang="pt,pt-br">O Sony PlayStation, ou PS, é um console de videogame doméstico de quinta geração desenvolvido e distribuído pela Sony...</text>
+            <text lang="ru">Sony PlayStation - домашняя игровая консоль пятого поколения, разработанная и распространяемая компанией Sony...</text>
+            <text lang="sv">Sony PlayStation, eller PS som den förkortas, är en femte generationens hemkonsol för videospel som utvecklats och...</text>
+            <text lang="zh,zh-cn">索尼 PlayStation，简
+称PS，是索尼互动娱乐
+公司开发和发行的第五代
+家用视频游戏机。它于
+1994 年 12月 3...</text>
+        </text>
+    </view>
+</theme>

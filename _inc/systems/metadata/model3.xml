@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Sega Model 3 is an arcade platform produced by Sega in partnership with Lockheed Martin.</text>
+            <text lang="de">Das Sega Model 3 ist eine Arcade-Plattform, die von Sega in Zusammenarbeit mit Lockheed Martin entwickelt wurde.</text>
+            <text lang="es">La Sega Model 3 es una plataforma arcade producida por Sega en colaboración con Lockheed Martin.</text>
+            <text lang="fr">Le Sega Model 3 est une plate-forme d'arcade produite par Sega en partenariat avec Lockheed Martin.</text>
+            <text lang="it">Il Sega Model 3 è una piattaforma arcade prodotta da Sega in collaborazione con Lockheed Martin.</text>
+            <text lang="ja">セガ・モデル3は、セガ
+がロッキード・マーチン
+と提携して製作したアー
+ケード・プラットフォー
+ムである。</text>
+            <text lang="ko">세가 모델 3는 세가가 록히드 마틴과 제휴하여 제작한 아케이드 플랫폼입니다. Sega Model 2 플랫폼의 후속작으로 1996년에 출시되었습...</text>
+            <text lang="pl">Sega Model 3 to platforma zręcznościowa wyprodukowana przez firmę Sega we współpracy z Lockheed Martin.</text>
+            <text lang="pt,pt-br">O Sega Model 3 é uma plataforma de fliperama produzida pela Sega em parceria com a Lockheed Martin.</text>
+            <text lang="ru">Sega Model 3 - это аркадная платформа, выпущенная компанией Sega совместно с Lockheed Martin.</text>
+            <text lang="sv">Sega Model 3 är en arkadplattform som tillverkas av Sega i samarbete med Lockheed Martin.</text>
+            <text lang="zh,zh-cn">世嘉 Model 3 是世嘉
+公司与洛克希德-马丁公
+司合作生产的一款街机平
+台。它是世嘉 Model 2
+平台的后续产品，于...</text>
+        </text>
+    </view>
+</theme>

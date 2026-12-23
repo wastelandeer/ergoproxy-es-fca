@@ -1,0 +1,29 @@
+<theme>
+    <formatVersion>6</formatVersion>
+
+    <view name="grid">
+        <imagegrid name="gamegrid">
+            <autoLayout>5 1</autoLayout>
+            <autoLayoutSelectedZoom>1.5</autoLayoutSelectedZoom>
+            <margin>${carousel2Margin}</margin>
+            <padding>${carousel2Padding}</padding>
+        </imagegrid>
+
+        <image name="box-overlay" extra="true">
+            <pos>${play2Pos}</pos>
+        </image>
+
+        <image name="game-description-mark" extra="true">
+            <pos>0.03 0.74</pos>
+            <origin>0 0.5</origin>
+            <size>0.009 0.18</size>
+            <path>./../_inc/assets/mark.png</path>
+            <zIndex>75</zIndex>
+        </image>
+
+        <text name="md_description">
+            <pos>0.05 0.655</pos>
+            <size>${description2Size}</size>
+        </text>
+    </view>
+</theme>

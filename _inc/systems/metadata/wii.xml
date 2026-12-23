@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Wii is a home video game console released by Nintendo on November 19, 2006.</text>
+            <text lang="de">Die Wii ist eine Videospielkonsole für den Heimgebrauch, die von Nintendo am 19.</text>
+            <text lang="es">La Wii es una videoconsola doméstica lanzada por Nintendo el 19 de noviembre de 2006.</text>
+            <text lang="fr">La Wii est une console de jeux vidéo de salon lancée par Nintendo le 19 novembre 2006.</text>
+            <text lang="it">La Wii è una console per videogiochi domestica rilasciata da Nintendo il 19 novembre 2006.</text>
+            <text lang="ja">Wiiは、2006年11月19
+日に任天堂から発売され
+た家庭用ゲーム機である。
+第7世代ゲーム機として、
+Wiiはマイクロソフ...</text>
+            <text lang="ko">Wii는 2006년 11월 19일에 닌텐도에서 출시한 가정용 비디오 게임 콘솔입니다. 7세대 콘솔인 Wii는 마이크로소프트의 Xbox 360 및 소니...</text>
+            <text lang="pl">Wii to domowa konsola do gier wideo wydana przez Nintendo 19 listopada 2006 roku.</text>
+            <text lang="pt,pt-br">O Wii é um console de videogame doméstico lançado pela Nintendo em 19 de novembro de 2006.</text>
+            <text lang="ru">Wii - домашняя игровая приставка, выпущенная компанией Nintendo 19 ноября 2006 года.</text>
+            <text lang="sv">Wii är en hemkonsol för videospel som släpptes av Nintendo den 19 november 2006.</text>
+            <text lang="zh,zh-cn">Wii是任天堂于 2006
+年11 月 19 日发布的一
+款家用视频游戏机。作为
+第七代游戏机，Wii 的
+竞争对手是微软的...</text>
+        </text>
+    </view>
+</theme>

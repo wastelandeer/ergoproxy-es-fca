@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Adventure Game Studio is an open source development tool primarily used to create graphic adventure games.</text>
+            <text lang="de">Adventure Game Studio ist ein Open-Source-Entwicklungstool, das in erster Linie zur Erstellung von grafischen...</text>
+            <text lang="es">Adventure Game Studio es una herramienta de desarrollo de código abierto utilizada principalmente para crear aventuras...</text>
+            <text lang="fr">Adventure Game Studio est un outil de développement open source principalement utilisé pour créer des jeux d'aventure...</text>
+            <text lang="it">Adventure Game Studio è uno strumento di sviluppo open source utilizzato principalmente per creare giochi di avventura...</text>
+            <text lang="ja">Adventure Game
+Studioは、主にグラフ
+ィックアドベンチャーゲー
+ムの制作に使用されるオー
+プンソースの開発ツ...</text>
+            <text lang="ko">어드벤처 게임 스튜디오는 주로 그래픽 어드벤처 게임을 제작하는 데 사용되는 오픈 소스 개발 도구입니다.</text>
+            <text lang="pl">Adventure Game Studio to narzędzie programistyczne typu open source, wykorzystywane głównie do tworzenia graficznych gier...</text>
+            <text lang="pt,pt-br">O Adventure Game Studio é uma ferramenta de desenvolvimento de código aberto usada principalmente para criar jogos...</text>
+            <text lang="ru">Adventure Game Studio - это инструмент разработки с открытым исходным кодом, используемый в основном для...</text>
+            <text lang="sv">Adventure Game Studio är ett utvecklingsverktyg med öppen källkod som främst används för att skapa grafiska äventyrsspel.</text>
+            <text lang="zh,zh-cn">Adventure Game
+Studio是一款开源开发
+工具，主要用于创建图形
+冒险游戏。它面向中级游
+戏设计师，将集成开...</text>
+        </text>
+    </view>
+</theme>

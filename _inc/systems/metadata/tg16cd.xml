@@ -1,0 +1,34 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>tg-cd</artController>
+        <artFanartLeft>tg-cd</artFanartLeft>
+        <artFanartRight>tg-cd</artFanartRight>
+        <artLogo>tg-cd</artLogo>
+        <artLogoColor>tg-cd</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The CD-ROM² is an add-on attachment for the PC Engine that was released in Japan on December 4, 1988.</text>
+            <text lang="de">Die CD-ROM² ist ein Zusatzgerät für die PC Engine, das am 4. Dezember 1988 in Japan veröffentlicht wurde.</text>
+            <text lang="es">El CD-ROM² es un complemento para la PC Engine que salió a la venta en Japón el 4 de diciembre de 1988.</text>
+            <text lang="fr">Le CD-ROM² est un module d'extension pour le PC Engine qui est sorti au Japon le 4 décembre 1988.</text>
+            <text lang="it">Il CD-ROM² è un componente aggiuntivo per il PC Engine, rilasciato in Giappone il 4 dicembre 1988.</text>
+            <text lang="ja">CD-ROM²は、1988年12
+月4日に日本で発売され
+たPCエンジン用のアド
+オンアタッチメントであ
+る。</text>
+            <text lang="ko">CD-ROM²은 1988년 12월 4일에 일본에서 출시된 PC 엔진용 애드온입니다. 이 애드온을 사용하면 콘솔의 핵심 버전에서 표준 HuCard 외에...</text>
+            <text lang="pl">CD-ROM² to dodatek do konsoli PC Engine, który został wydany w Japonii 4 grudnia 1988 roku.</text>
+            <text lang="pt,pt-br">O CD-ROM² é um acessório complementar para o PC Engine que foi lançado no Japão em 4 de dezembro de 1988.</text>
+            <text lang="ru">CD-ROM² - это дополнение для PC Engine, которое было выпущено в Японии 4 декабря 1988 года.</text>
+            <text lang="sv">CD-ROM² är en tilläggsutrustning för PC Engine som släpptes i Japan den 4 december 1988.</text>
+            <text lang="zh,zh-cn">CD-ROM²是 PC 引擎的
+一个附加附件，于 1988
+年 12月 4 日在日本发
+布。除了标准的 HuCard
+外，该附件还允许控...</text>
+        </text>
+    </view>
+</theme>

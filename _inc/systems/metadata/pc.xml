@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The IBM Personal Computer is the first microcomputer released in the IBM PC model line and the basis for the IBM PC...</text>
+            <text lang="de">Der IBM Personal Computer ist der erste Mikrocomputer der IBM PC-Modellreihe und die Grundlage für den IBM PC-kompatiblen...</text>
+            <text lang="es">El IBM Personal Computer es el primer microordenador lanzado en la línea de modelos IBM PC y la base del estándar de...</text>
+            <text lang="fr">L'ordinateur personnel IBM est le premier micro-ordinateur de la gamme IBM PC et la base du standard de facto de la...</text>
+            <text lang="it">L'IBM Personal Computer è il primo microcomputer della linea IBM PC e la base dello standard IBM PC compatibile.</text>
+            <text lang="ja">IBMパーソナルコンピュー
+タは、IBM PCのモデル
+ラインの中で最初にリリー
+スされたマイクロコンピ
+ュータであり、IBM...</text>
+            <text lang="ko">IBM 개인용 컴퓨터는 IBM PC 모델 라인에서 최초로 출시된 마이크로컴퓨터이자 IBM PC 호환 사실상의 표준의 기초가 된 제품입니다.</text>
+            <text lang="pl">IBM Personal Computer to pierwszy mikrokomputer wydany w linii modeli IBM PC i podstawa faktycznego standardu...</text>
+            <text lang="pt,pt-br">O IBM Personal Computer é o primeiro microcomputador lançado na linha de modelos IBM PC e a base para o padrão de fato...</text>
+            <text lang="ru">IBM Personal Computer - первый микрокомпьютер, выпущенный в модельном ряду IBM PC, и основа для стандарта IBM PC...</text>
+            <text lang="sv">IBM Personal Computer är den första mikrodatorn som släpptes i IBM PC-modellserien och grunden för de facto-standarden...</text>
+            <text lang="zh,zh-cn">IBM 个人电脑是 IBM
+PC型号系列中发布的第
+一款微型计算机，也是
+IBM PC 兼容事实标准的
+基础。</text>
+        </text>
+    </view>
+</theme>

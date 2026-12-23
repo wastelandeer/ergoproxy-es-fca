@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Epoch's original Cassette Vision was introduced in Japan by Epoch in 1981, which had steady sales and took over 70% of...</text>
+            <text lang="de">Die ursprüngliche Cassette Vision von Epoch wurde 1981 in Japan eingeführt.</text>
+            <text lang="es">El Cassette Vision original de Epoch fue introducido en Japón por Epoch en 1981, tuvo unas ventas constantes y se hizo...</text>
+            <text lang="fr">La Cassette Vision originale d'Epoch a été introduite au Japon par Epoch en 1981.</text>
+            <text lang="it">L'originale Cassette Vision è stato introdotto in Giappone da Epoch nel 1981 e ha registrato vendite costanti...</text>
+            <text lang="ja">1981年にエポック社か
+ら発売された初代カセッ
+トビジョンは安定したセー
+ルスを記録し、当時の日
+本の家庭用ゲーム機...</text>
+            <text lang="ko">1981년 에포크가 일본에서 출시한 오리지널 카세트 비전은 약 40만 대가 판매되며 당시 일본 가정용 콘솔 시장의 70% 이상을 차지할 정...</text>
+            <text lang="pl">Oryginalna konsola Cassette Vision została wprowadzona na rynek japoński przez firmę Epoch w 1981 roku, osiągając stałą...</text>
+            <text lang="pt,pt-br">O Cassette Vision original da Epoch foi lançado no Japão pela Epoch em 1981, que teve vendas estáveis e conquistou 70% do...</text>
+            <text lang="ru">Оригинальная консоль Cassette Vision была представлена компанией Epoch в Японии в 1981 году.</text>
+            <text lang="sv">Epochs ursprungliga Cassette Vision introducerades i Japan av Epoch 1981 och hade en stabil försäljning och tog över 70%...</text>
+            <text lang="zh,zh-cn">Epoch 的原版
+CassetteVision 于
+1981 年由Epoch 在日
+本推出，销量稳定，占据
+了当时日本家用游戏...</text>
+        </text>
+    </view>
+</theme>

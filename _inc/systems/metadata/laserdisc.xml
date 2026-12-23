@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>LaserDisc arcade games use pre-recorded video, either in combination with overlaid sprites or simply as sections of video...</text>
+            <text lang="de">Bei LaserDisc-Arcade-Spielen werden voraufgezeichnete Videos verwendet, entweder in Kombination mit eingeblendeten...</text>
+            <text lang="es">Los juegos arcade LaserDisc utilizan vídeo pregrabado, ya sea en combinación con sprites superpuestos o simplemente como...</text>
+            <text lang="fr">Les jeux d'arcade LaserDisc utilisent de la vidéo préenregistrée, soit en combinaison avec des sprites superposés, soit...</text>
+            <text lang="it">I giochi arcade LaserDisc utilizzano video preregistrati, in combinazione con sprite sovrapposti o semplicemente come...</text>
+            <text lang="ja">レーザーディスクのアー
+ケードゲームでは、録画
+済みのビデオが使用され、
+重ね合わせたスプライト
+と組み合わせたり...</text>
+            <text lang="ko">LaserDisc 아케이드 게임은 오버레이된 스프라이트와 함께 또는 플레이어가 제어할 수 있는 비디오 섹션으로 미리 녹화된 비디오를 사용...</text>
+            <text lang="pl">Gry zręcznościowe LaserDisc wykorzystują wcześniej nagrane wideo, albo w połączeniu z nałożonymi sprite'ami, albo po...</text>
+            <text lang="pt,pt-br">Os jogos de arcade LaserDisc usam vídeo pré-gravado, seja em combinação com sprites sobrepostos ou simplesmente como...</text>
+            <text lang="ru">В аркадных играх LaserDisc используется заранее записанное видео, либо в сочетании с наложенными спрайтами...</text>
+            <text lang="sv">LaserDisc-arkadspel använder förinspelad video, antingen i kombination med överlagrade sprites eller helt enkelt som...</text>
+            <text lang="zh,zh-cn">激光视盘街机游戏使用预
+先录制的视频，可以与叠
+加精灵结合使用，也可以
+简单地作为玩家可以控制
+的视频部分。</text>
+        </text>
+    </view>
+</theme>

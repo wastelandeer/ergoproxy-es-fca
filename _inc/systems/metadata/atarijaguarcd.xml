@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Atari Jaguar CD is a fifth generation CD-ROM peripheral for the Atari Jaguar video game console developed and...</text>
+            <text lang="de">Der Atari Jaguar CD ist ein CD-ROM-Peripheriegerät der fünften Generation für die Videospielkonsole Atari Jaguar, das von...</text>
+            <text lang="es">El Atari Jaguar CD es un periférico CD-ROM de quinta generación para la videoconsola Atari Jaguar desarrollado y...</text>
+            <text lang="fr">L'Atari Jaguar CD est un périphérique CD-ROM de cinquième génération pour la console de jeux vidéo Atari Jaguar...</text>
+            <text lang="it">L'Atari Jaguar CD è una periferica CD-ROM di quinta generazione per la console per videogiochi Atari Jaguar, sviluppata e...</text>
+            <text lang="ja">Atari Jaguar CDは、
+Atari Corporationが
+開発・販売する第5世代
+のAtari Jaguarビデオ
+ゲーム機用CD-ROM...</text>
+            <text lang="ko">아타리 재규어 CD는 아타리 코퍼레이션에서 개발 및 배포한 아타리 재규어 비디오 게임 콘솔용 5세대 CD-ROM 주변기기입니다.</text>
+            <text lang="pl">Atari Jaguar CD to urządzenie peryferyjne CD-ROM piątej generacji dla konsoli do gier wideo Atari Jaguar, opracowane i...</text>
+            <text lang="pt,pt-br">O Atari Jaguar CD é um periférico de CD-ROM de quinta geração para o console de videogame Atari Jaguar, desenvolvido e...</text>
+            <text lang="ru">Atari Jaguar CD - периферийное устройство CD-ROM пятого поколения для игровой консоли Atari Jaguar...</text>
+            <text lang="sv">Atari Jaguar CD är en femte generationens CD-ROM-kringutrustning för videospelskonsolen Atari Jaguar, utvecklad och...</text>
+            <text lang="zh,zh-cn">Atari Jaguar CD 是
+Atari Corporation
+为Atari Jaguar 视频
+游戏机开发和销售的第五
+代CD-ROM外围设备。</text>
+        </text>
+    </view>
+</theme>

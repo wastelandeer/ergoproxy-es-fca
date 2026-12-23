@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Nintendo GameCube is a home video game console released by Nintendo in Japan and North America in 2001 and in PAL...</text>
+            <text lang="de">Der Nintendo GameCube ist eine Videospielkonsole für den Heimgebrauch, die von Nintendo 2001 in Japan und Nordamerika und...</text>
+            <text lang="es">La Nintendo GameCube es una videoconsola doméstica lanzada por Nintendo en Japón y Norteamérica en 2001 y en territorios...</text>
+            <text lang="fr">La Nintendo GameCube est une console de jeux vidéo de salon commercialisée par Nintendo au Japon et en Amérique du Nord...</text>
+            <text lang="it">Il Nintendo GameCube è una console per videogiochi domestica pubblicata da Nintendo in Giappone e Nord America nel 2001 e...</text>
+            <text lang="ja">ニンテンドーゲームキュー
+ブは、任天堂が2001年
+に日本と北米で、2002
+年にPAL地域で発売した
+家庭用ゲーム機である。</text>
+            <text lang="ko">닌텐도 게임큐브는 닌텐도가 2001년 일본과 북미에서, 2002년 PAL 지역에서 출시한 가정용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Nintendo GameCube to domowa konsola do gier wideo wydana przez Nintendo w Japonii i Ameryce Północnej w 2001 roku oraz na...</text>
+            <text lang="pt,pt-br">O Nintendo GameCube é um console de videogame doméstico lançado pela Nintendo no Japão e na América do Norte em 2001 e...</text>
+            <text lang="ru">Nintendo GameCube - домашняя игровая приставка, выпущенная компанией Nintendo в Японии и Северной Америке в 2001...</text>
+            <text lang="sv">Nintendo GameCube är en hemkonsol för videospel som släpptes av Nintendo i Japan och Nordamerika 2001 och i PAL-områden...</text>
+            <text lang="zh,zh-cn">任天堂 GameCube 是任
+天堂于 2001 年在日本
+和北美地区推出的家用视
+频游戏机，2002 年在
+PAL 地区推出。</text>
+        </text>
+    </view>
+</theme>

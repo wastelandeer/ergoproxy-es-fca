@@ -1,0 +1,33 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>mame</artController>
+        <artFanartLeft>mame</artFanartLeft>
+        <artFanartRight>mame</artFanartRight>
+        <artLogo>mame</artLogo>
+        <artLogoColor>mame</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>MAME is a free and open-source emulator designed to recreate the hardware of arcade game systems in software on modern...</text>
+            <text lang="de">MAME ist ein freier und quelloffener Emulator, der entwickelt wurde, um die Hardware von Spielhallensystemen in Software...</text>
+            <text lang="es">MAME es un emulador gratuito y de código abierto diseñado para recrear el hardware de los sistemas de juegos arcade en...</text>
+            <text lang="fr">MAME est un émulateur libre et gratuit conçu pour recréer le matériel des systèmes de jeux d'arcade en logiciel sur les...</text>
+            <text lang="it">MAME è un emulatore gratuito e open-source progettato per ricreare l'hardware dei sistemi di gioco arcade nel software...</text>
+            <text lang="ja">MAMEは、アーケードゲー
+ムシステムのハードウェ
+アを、現代のパソコンや
+その他のプラットフォー
+ム上でソフトウェア...</text>
+            <text lang="ko">MAME는 아케이드 게임 시스템의 하드웨어를 최신 개인용 컴퓨터 및 기타 플랫폼에서 소프트웨어로 재현하도록 설계된 무료 오픈 소스 에...</text>
+            <text lang="pl">MAME to darmowy emulator o otwartym kodzie źródłowym, zaprojektowany w celu odtworzenia sprzętu systemów gier...</text>
+            <text lang="pt,pt-br">O MAME é um emulador gratuito e de código aberto projetado para recriar o hardware dos sistemas de jogos de fliperama em...</text>
+            <text lang="ru">MAME - это бесплатный эмулятор с открытым исходным кодом, предназначенный для воссоздания аппаратной части...</text>
+            <text lang="sv">MAME är en emulator med fri och öppen källkod som är utformad för att återskapa hårdvaran i arkadspelssystem i...</text>
+            <text lang="zh,zh-cn">MAME是一款免费开源模
+拟器，旨在通过软件在现
+代个人电脑和其他平台上
+重现街机游戏系统的硬件。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The N-Gage is a smartphone combining features of a mobile phone and a handheld game system developed by Nokia, announced...</text>
+            <text lang="de">Das N-Gage ist ein von Nokia entwickeltes Smartphone, das die Funktionen eines Mobiltelefons und eines...</text>
+            <text lang="es">El N-Gage es un teléfono inteligente que combina características de un teléfono móvil y un sistema de juegos portátil...</text>
+            <text lang="fr">Le N-Gage est un smartphone combinant les caractéristiques d'un téléphone mobile et d'une console de jeu portable...</text>
+            <text lang="it">L'N-Gage è uno smartphone che combina le caratteristiche di un telefono cellulare e di un sistema di gioco portatile...</text>
+            <text lang="ja">N-Gageは、ノキアが開
+発した携帯電話と携帯ゲー
+ム機の機能を併せ持つス
+マートフォンで、2002
+年11月4日に発表さ...</text>
+            <text lang="ko">N-Gage는 노키아에서 개발한 휴대폰과 휴대용 게임기의 기능을 결합한 스마트폰으로, 2002년 11월 4일에 발표되어 2003년 10월 7일에...</text>
+            <text lang="pl">N-Gage to smartfon łączący cechy telefonu komórkowego i przenośnego systemu gier opracowany przez firmę Nokia, ogłoszony...</text>
+            <text lang="pt,pt-br">O N-Gage é um smartphone que combina recursos de um telefone celular e um sistema de jogos portátil desenvolvido pela...</text>
+            <text lang="ru">N-Gage - смартфон, сочетающий в себе функции мобильного телефона и портативной игровой системы, разработанный...</text>
+            <text lang="sv">N-Gage är en smartphone som kombinerar funktioner från en mobiltelefon och ett handhållet spelsystem, utvecklad av Nokia...</text>
+            <text lang="zh,zh-cn">N-Gage 是诺基亚开发的
+一款集手机和掌上游戏系
+统功能于一身的智能手机，
+于2002 年 11 月 4 日
+发布，2003 年 10...</text>
+        </text>
+    </view>
+</theme>

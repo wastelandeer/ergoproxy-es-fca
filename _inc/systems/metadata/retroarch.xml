@@ -1,0 +1,10 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>emulators</artController>
+        <artFanartLeft>emulators</artFanartLeft>
+        <artFanartRight>emulators</artFanartRight>
+        <artLogo>emulators</artLogo>
+        <artLogoColor>emulators</artLogoColor>
+    </variables>
+</theme>

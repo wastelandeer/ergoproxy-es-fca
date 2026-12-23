@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Atari Video Computer System, later named the Atari 2600, is a second generation home video game console developed and...</text>
+            <text lang="de">Das Atari Video Computer System, später Atari 2600 genannt, ist eine Heimvideospielkonsole der zweiten Generation, die...</text>
+            <text lang="es">El Atari Video Computer System, posteriormente denominado Atari 2600, es una videoconsola doméstica de segunda generación...</text>
+            <text lang="fr">L'Atari Video Computer System, plus tard appelé Atari 2600, est une console de jeux vidéo de salon de deuxième génération...</text>
+            <text lang="it">L'Atari Video Computer System, successivamente denominato Atari 2600, è una console per videogiochi domestica di seconda...</text>
+            <text lang="ja">アタリ・ビデオ・コンピ
+ュータ・システムは、後
+にアタリ2600と名付け
+られ、アタリ社が開発・
+販売した第2世代の...</text>
+            <text lang="ko">아타리 비디오 컴퓨터 시스템은 나중에 아타리 2600으로 명명된 2세대 가정용 비디오 게임 콘솔로, 아타리에서 개발 및 배포했습니다.</text>
+            <text lang="pl">Atari Video Computer System, później nazwany Atari 2600, to domowa konsola do gier wideo drugiej generacji opracowana i...</text>
+            <text lang="pt,pt-br">O Atari Video Computer System, mais tarde chamado de Atari 2600, é um console de videogame doméstico de segunda geração...</text>
+            <text lang="ru">Atari Video Computer System, позже названная Atari 2600, - это домашняя игровая консоль второго поколения...</text>
+            <text lang="sv">Atari Video Computer System, senare kallad Atari 2600, är en andra generationens videospelskonsol för hemmabruk som...</text>
+            <text lang="zh,zh-cn">雅达利视频计算机系统，
+后被命名为雅达利 2600，
+是雅达利公司开发和销售
+的第二代家用视频游戏机。</text>
+        </text>
+    </view>
+</theme>

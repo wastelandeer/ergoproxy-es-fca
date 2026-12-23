@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Solarus was specifically designed with cult 2D action-RPG classics in mind, such as The Legend of Zelda: A Link to the...</text>
+            <text lang="de">Solarus wurde speziell mit Blick auf kultige 2D-Action-RPG-Klassiker wie The Legend of Zelda: A Link to the Past und...</text>
+            <text lang="es">Solarus se diseñó específicamente pensando en los clásicos RPG de acción en 2D de culto, como The Legend of Zelda: A Link...</text>
+            <text lang="fr">Solarus a été spécialement conçu en pensant aux classiques de l'action-RPG en 2D, tels que The Legend of Zelda : A Link...</text>
+            <text lang="it">Solarus è stato progettato pensando ai classici action-RPG 2D di culto, come The Legend of Zelda: A Link to the Past e...</text>
+            <text lang="ja">Solarusは、スーパーフ
+ァミコンの『ゼルダの伝
+説過去へのリンク』や『
+シークレット オブ マ
+ナ』、セガ・メガド...</text>
+            <text lang="ko">솔라리스는 슈퍼 닌텐도의 젤다의 전설: 과거로의 연결고리와 마나의 비밀, 세가 메가드라이브/제네시스의 솔레일과 같은 컬트 2D 액션...</text>
+            <text lang="pl">Solarus został zaprojektowany specjalnie z myślą o kultowych klasykach RPG akcji 2D, takich jak The Legend of Zelda: A...</text>
+            <text lang="pt,pt-br">O Solarus foi projetado especificamente tendo em mente os clássicos de RPG de ação em 2D, como The Legend of Zelda: A...</text>
+            <text lang="ru">Solarus была специально разработана с учетом культовых классических 2D action-RPG, таких как The Legend of Zelda...</text>
+            <text lang="sv">Solarus har utformats med tanke på kultförklarade 2D action-RPG-klassiker som The Legend of Zelda: A Link to the Past och...</text>
+            <text lang="zh,zh-cn">Solarus 在设计时特别
+考虑到了经典的 2D 动
+作 RPG游戏，如超级任
+天堂上的《塞尔达传说：
+前世之旅》和《玛娜...</text>
+        </text>
+    </view>
+</theme>

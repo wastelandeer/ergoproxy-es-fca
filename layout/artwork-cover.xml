@@ -1,0 +1,8 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="grid">
+        <imagegrid name="gamegrid">
+            <imageSource>thumbnail</imageSource>
+        </imagegrid>
+    </view>
+</theme>

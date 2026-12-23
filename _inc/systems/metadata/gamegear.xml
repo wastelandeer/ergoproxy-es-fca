@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Game Gear is an 8-bit fourth generation handheld game console released by Sega on October 6, 1990 in Japan, in April...</text>
+            <text lang="de">Der Game Gear ist eine 8-Bit-Handheld-Spielkonsole der vierten Generation, die von Sega am 6. Oktober 1990 in Japan, im...</text>
+            <text lang="es">La Game Gear es una videoconsola portátil de 8 bits de cuarta generación lanzada por Sega el 6 de octubre de 1990 en...</text>
+            <text lang="fr">La Game Gear est une console de jeu portable 8 bits de quatrième génération commercialisée par Sega le 6 octobre 1990 au...</text>
+            <text lang="it">Il Game Gear è una console portatile a 8 bit di quarta generazione, rilasciata da Sega il 6 ottobre 1990 in Giappone...</text>
+            <text lang="ja">ゲームギアは、セガが
+1990年10月6日に日本で、
+1991年4月に北米とヨー
+ロッパで、1992年中に
+オーストラリアで発...</text>
+            <text lang="ko">게임 기어는 1990년 10월 6일 일본, 1991년 4월 북미와 유럽, 1992년 호주에서 세가가 출시한 8비트 4세대 휴대용 게임 콘솔입니다.</text>
+            <text lang="pl">Game Gear to 8-bitowa przenośna konsola do gier czwartej generacji wydana przez firmę Sega 6 października 1990 roku w...</text>
+            <text lang="pt,pt-br">O Game Gear é um console de jogos portátil de 8 bits de quarta geração lançado pela Sega em 6 de outubro de 1990 no...</text>
+            <text lang="ru">Game Gear - 8-битная портативная игровая консоль четвертого поколения, выпущенная компанией Sega 6 октября 1990...</text>
+            <text lang="sv">Game Gear är en 8-bitars handhållen spelkonsol av fjärde generationen som släpptes av Sega den 6 oktober 1990 i Japan, i...</text>
+            <text lang="zh,zh-cn">Game Gear 是世嘉公司
+于1990 年 10 月 6 日
+在日本发布的一款 8 位
+第四代掌上游戏机，
+1991 年 4 月在北...</text>
+        </text>
+    </view>
+</theme>

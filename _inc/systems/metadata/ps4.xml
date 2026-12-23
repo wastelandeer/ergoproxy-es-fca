@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The PlayStation 4 is a home video game console developed by Sony Interactive Entertainment.</text>
+            <text lang="de">Die PlayStation 4 ist eine von Sony Interactive Entertainment entwickelte Videospielkonsole für den Heimgebrauch.</text>
+            <text lang="es">La PlayStation 4 es una videoconsola doméstica desarrollada por Sony Interactive Entertainment.</text>
+            <text lang="fr">La PlayStation 4 est une console de jeux vidéo de salon développée par Sony Interactive Entertainment.</text>
+            <text lang="it">La PlayStation 4 è una console per videogiochi domestica sviluppata da Sony Interactive Entertainment.</text>
+            <text lang="ja">プレイステーション4は、
+ソニー・インタラクティ
+ブエンタテインメントが
+開発した家庭用ゲーム機
+である。</text>
+            <text lang="ko">플레이스테이션 4는 소니 인터랙티브 엔터테인먼트에서 개발한 가정용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">PlayStation 4 to domowa konsola do gier wideo opracowana przez Sony Interactive Entertainment.</text>
+            <text lang="pt,pt-br">O PlayStation 4 é um console de videogame doméstico desenvolvido pela Sony Interactive Entertainment.</text>
+            <text lang="ru">PlayStation 4 - домашняя игровая консоль, разработанная компанией Sony Interactive Entertainment.</text>
+            <text lang="sv">PlayStation 4 är en hemkonsol för videospel som utvecklats av Sony Interactive Entertainment.</text>
+            <text lang="zh,zh-cn">PlayStation 4是索尼
+互动娱乐公司开发的一款
+家用视频游戏机。它于
+2013 年 2月宣布成为
+PlayStation3 的...</text>
+        </text>
+    </view>
+</theme>

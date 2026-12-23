@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>In 1976, computer pioneers Steve Wozniak and Steve Jobs began selling their Apple I computer in kit form to computer...</text>
+            <text lang="de">1976 begannen die Computerpioniere Steve Wozniak und Steve Jobs damit, ihren Apple I Computer als Bausatz in...</text>
+            <text lang="es">En 1976, los pioneros de la informática Steve Wozniak y Steve Jobs empezaron a vender su ordenador Apple I en forma de...</text>
+            <text lang="fr">En 1976, les pionniers de l'informatique Steve Wozniak et Steve Jobs ont commencé à vendre leur ordinateur Apple I en kit...</text>
+            <text lang="it">Nel 1976, i pionieri del computer Steve Wozniak e Steve Jobs iniziarono a vendere il loro computer Apple I in kit nei...</text>
+            <text lang="ja">1976年、コンピューター
+のパイオニアであるステ
+ィーブ・ウォズニアック
+とスティーブ・ジョブズ
+は、アップルIをキ...</text>
+            <text lang="ko">1976년, 컴퓨터의 선구자 스티브 워즈니악과 스티브 잡스는 컴퓨터 매장에 키트 형태로 Apple I 컴퓨터를 판매하기 시작했습니다.</text>
+            <text lang="pl">W 1976 roku pionierzy komputerowi Steve Wozniak i Steve Jobs zaczęli sprzedawać swój komputer Apple I w formie zestawu do...</text>
+            <text lang="pt,pt-br">Em 1976, os pioneiros da computação Steve Wozniak e Steve Jobs começaram a vender seu computador Apple I em forma de kit...</text>
+            <text lang="ru">В 1976 году компьютерные пионеры Стив Возняк и Стив Джобс начали продавать свой компьютер Apple I в виде набора...</text>
+            <text lang="sv">1976 började datorpionjärerna Steve Wozniak och Steve Jobs sälja sin Apple I-dator i byggsatsform till datorbutiker.</text>
+            <text lang="zh,zh-cn">1976 年，电脑先驱史蒂
+夫-沃兹尼亚克和史蒂夫
+-乔布斯开始向电脑商店
+出售他们的套装版
+Apple I 电脑。</text>
+        </text>
+    </view>
+</theme>

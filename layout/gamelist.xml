@@ -1,0 +1,242 @@
+<theme>
+    <formatVersion>6</formatVersion>
+
+    <view name="grid">
+
+        <image name="background">
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <path>./../_inc/assets/game_bg.png</path>
+            <zIndex>0</zIndex>
+        </image>
+
+        <image name="top-menu-background" extra="true">
+            <pos>0 0</pos>
+            <size>1 0.15</size>
+            <path>./../_inc/assets/top_menubg.png</path>
+            <zIndex>10</zIndex>
+        </image>
+
+        <image name="top-label" extra="true">
+            <pos>${topLabelPos}</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.25 0.25</maxSize>
+            <path>./../_inc/assets/top_label.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>15</zIndex>
+        </image>
+
+        <!-- fcamod has no "gamelistinfo" element, so the label shows the system name -->
+        <text name="top-label-text" extra="true">
+            <pos>${headerPos}</pos>
+            <origin>0.5 0.5</origin>
+            <size>0.19 0.04</size>
+            <text>${system.fullName}</text>
+            <alignment>center</alignment>
+            <singleLineScroll>true</singleLineScroll>
+            <fontPath>./../_inc/fonts/GeforceBold.ttf</fontPath>
+            <fontSize>${fontHeader}</fontSize>
+            <color>FFFFFF</color>
+            <zIndex>20</zIndex>
+        </text>
+
+        <image name="game-name-mark" extra="true">
+            <pos>0.03 0.145</pos>
+            <origin>0 0.5</origin>
+            <size>0.009 0.045</size>
+            <path>./../_inc/assets/mark.png</path>
+            <zIndex>25</zIndex>
+        </image>
+
+        <text name="md_name">
+            <pos>0.05 0.145</pos>
+            <origin>0 0.5</origin>
+            <size>0.92 0.06</size>
+            <alignment>left</alignment>
+            <singleLineScroll>true</singleLineScroll>
+            <forceUppercase>true</forceUppercase>
+            <fontPath>./../_inc/fonts/GeforceBold.ttf</fontPath>
+            <fontSize>${fontName}</fontSize>
+            <color>FFFFFF</color>
+            <zIndex>26</zIndex>
+        </text>
+
+        <image name="bottom-gradient" extra="true">
+            <pos>0 1</pos>
+            <origin>0 1</origin>
+            <size>1 0.5</size>
+            <path>./../_inc/assets/bottom_grad.png</path>
+            <zIndex>30</zIndex>
+        </image>
+
+        <!-- One row, the selected game always in the middle column. The carousel-*.xml files
+             move that column with the padding, which may be negative (= off screen). -->
+        <imagegrid name="gamegrid">
+            <pos>0 0.165</pos>
+            <size>1 0.68</size>
+            <scrollDirection>horizontal</scrollDirection>
+            <centerSelection>true</centerSelection>
+            <scrollLoop>true</scrollLoop>
+            <animateSelection>false</animateSelection>
+            <gameImage>./../_inc/assets/default_cover.png</gameImage>
+            <folderImage>./../_inc/assets/default_cover.png</folderImage>
+            <scrollSound>./../_inc/sounds/scroll.wav</scrollSound>
+            <zIndex>35</zIndex>
+        </imagegrid>
+
+        <gridtile name="default">
+            <padding>0 0</padding>
+            <backgroundColor>00000000</backgroundColor>
+        </gridtile>
+
+        <gridtile name="selected">
+            <padding>0 0</padding>
+            <backgroundColor>00000000</backgroundColor>
+        </gridtile>
+
+        <image name="gridtile.image">
+            <pos>0.5 0.5</pos>
+            <origin>0.5 0.5</origin>
+            <color>FFFFFFB0</color>
+            <reflexion>0.25 0</reflexion>
+            <linearSmooth>true</linearSmooth>
+        </image>
+
+        <image name="gridtile.image:selected">
+            <color>FFFFFFFF</color>
+        </image>
+
+        <image name="gridtile.favorite">
+            <pos>0.5 0.04</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.6 0.2</maxSize>
+            <path>./../_inc/assets/fav.png</path>
+            <linearSmooth>true</linearSmooth>
+        </image>
+
+        <image name="box-overlay" extra="true">
+            <origin>0.5 0.5</origin>
+            <maxSize>0.35 0.35</maxSize>
+            <path>./../_inc/assets/box_over.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>40</zIndex>
+        </image>
+
+        <image name="logo">
+            <pos>${barLogoPos}</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>${barLogoSize}</maxSize>
+            <path>./../_inc/systems/logos_color/${artLogoColor}.png</path>
+            <path>./../_inc/systems/logos_color/${system.theme}.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>45</zIndex>
+        </image>
+
+        <image name="game-icons" extra="true">
+            <pos>${barIconsPos}</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>${barIconsSize}</maxSize>
+            <path>./../_inc/assets/game_icons.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>50</zIndex>
+        </image>
+
+        <text name="md_genre">
+            <pos>${genrePos}</pos>
+            <singleLineScroll>true</singleLineScroll>
+        </text>
+
+        <text name="md_players">
+            <pos>${playersPos}</pos>
+        </text>
+
+        <text name="md_genre, md_players">
+            <origin>0.5 0.5</origin>
+            <size>${barTextSize}</size>
+            <alignment>center</alignment>
+            <fontPath>./../_inc/fonts/GeforceBold.ttf</fontPath>
+            <fontSize>${fontBar}</fontSize>
+            <color>FFFFFF</color>
+            <zIndex>55</zIndex>
+        </text>
+
+        <datetime name="md_releasedate">
+            <pos>${datePos}</pos>
+            <origin>0.5 0.5</origin>
+            <size>${barTextSize}</size>
+            <format>%Y</format>
+            <alignment>center</alignment>
+            <fontPath>./../_inc/fonts/GeforceBold.ttf</fontPath>
+            <fontSize>${fontBar}</fontSize>
+            <color>FFFFFF</color>
+            <zIndex>55</zIndex>
+        </datetime>
+
+        <image name="video-background" extra="true">
+            <pos>${gameFramePos}</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.4 0.4</maxSize>
+            <path>./../_inc/assets/game_vidbg.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>60</zIndex>
+        </image>
+
+        <video name="md_video">
+            <pos>${gameVideoPos}</pos>
+            <origin>0.5 0.5</origin>
+            <size>${gameVideoSize}</size>
+            <delay>1</delay>
+            <snapshotSource>image</snapshotSource>
+            <showSnapshotNoVideo>true</showSnapshotNoVideo>
+            <showSnapshotDelay>true</showSnapshotDelay>
+            <zIndex>65</zIndex>
+        </video>
+
+        <image name="video-overlay" extra="true">
+            <pos>${gameFramePos}</pos>
+            <origin>0.5 0.5</origin>
+            <maxSize>0.4 0.4</maxSize>
+            <path>./../_inc/assets/game_vidover.png</path>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>70</zIndex>
+        </image>
+
+        <text name="md_description">
+            <lineSpacing>1.1</lineSpacing>
+            <fontPath>./../_inc/fonts/Trebuchet.ttf</fontPath>
+            <fontSize>${fontDesc}</fontSize>
+            <color>FFFFFF</color>
+            <zIndex>80</zIndex>
+        </text>
+
+        <!-- Metadata the original layout does not show -->
+        <text name="logoText, md_lbl_rating, md_lbl_releasedate, md_lbl_developer, md_lbl_publisher, md_lbl_genre, md_lbl_players, md_lbl_lastplayed, md_lbl_playcount, md_developer, md_publisher, md_playcount">
+            <visible>false</visible>
+        </text>
+        <datetime name="md_lastplayed">
+            <visible>false</visible>
+        </datetime>
+        <rating name="md_rating">
+            <visible>false</visible>
+        </rating>
+
+        <helpsystem name="help">
+            <pos>0.5 0.03</pos>
+            <origin>0.5 0.5</origin>
+            <textColor>FFFFFF</textColor>
+            <iconColor>FFFFFF</iconColor>
+            <fontPath>./../_inc/fonts/GeforceLight.ttf</fontPath>
+            <fontSize>${fontHelp}</fontSize>
+        </helpsystem>
+
+        <sound name="launch">
+            <path>./../_inc/sounds/launch.wav</path>
+        </sound>
+        <sound name="back">
+            <path>./../_inc/sounds/back.wav</path>
+        </sound>
+        <sound name="menuOpen">
+            <path>./../_inc/sounds/select.wav</path>
+        </sound>
+    </view>
+</theme>

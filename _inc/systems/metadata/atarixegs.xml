@@ -1,0 +1,34 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>atarixe</artController>
+        <artFanartLeft>atarixe</artFanartLeft>
+        <artFanartRight>atarixe</artFanartRight>
+        <artLogo>atarixe</artLogo>
+        <artLogoColor>atarixe</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Atari XE Video Game System is an industrial redesign of the Atari 65XE home computer and the final model in the Atari...</text>
+            <text lang="de">Das Atari XE Video Game System ist ein industrielles Redesign des Atari 65XE Heimcomputers und das letzte Modell der...</text>
+            <text lang="es">El Atari XE Video Game System es un rediseño industrial del ordenador doméstico Atari 65XE y el último modelo de la...</text>
+            <text lang="fr">Le système de jeu vidéo Atari XE est une refonte industrielle de l'ordinateur domestique Atari 65XE et le dernier modèle...</text>
+            <text lang="it">L'Atari XE Video Game System è una riprogettazione industriale dell'home computer Atari 65XE e il modello finale della...</text>
+            <text lang="ja">アタリXEビデオゲーム
+システムは、アタリ
+65XEホームコンピュー
+タの工業的再設計であり、
+アタリ8ビットファ...</text>
+            <text lang="ko">아타리 XE 비디오 게임 시스템은 아타리 65XE 가정용 컴퓨터를 산업적으로 재설계한 것으로, 아타리 8비트 제품군의 마지막 모델입니다....</text>
+            <text lang="pl">Atari XE Video Game System to przemysłowe przeprojektowanie komputera domowego Atari 65XE i ostatni model z rodziny Atari...</text>
+            <text lang="pt,pt-br">O Atari XE Video Game System é um redesenho industrial do computador doméstico Atari 65XE e o modelo final da família...</text>
+            <text lang="ru">Atari XE Video Game System - промышленная модификация домашнего компьютера Atari 65XE и последняя модель...</text>
+            <text lang="sv">Atari XE Video Game System är en industriell omdesign av hemdatorn Atari 65XE och den sista modellen i Atari...</text>
+            <text lang="zh,zh-cn">雅达利 XE 视频游戏系
+统是对雅达利 65XE 家
+用电脑的工业重新设计，
+也是雅达利8 位系列的
+最后一个型号。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Game.com is a fifth-generation handheld game console released by Tiger Electronics in August 1997.</text>
+            <text lang="de">Der Game.com ist eine Handheld-Spielkonsole der fünften Generation, die von Tiger Electronics im August 1997 auf den...</text>
+            <text lang="es">La Game.com es una videoconsola portátil de quinta generación lanzada por Tiger Electronics en agosto de 1997.</text>
+            <text lang="fr">Le Game.com est une console de jeu portable de cinquième génération lancée par Tiger Electronics en août 1997.</text>
+            <text lang="it">Game.com è una console portatile di quinta generazione rilasciata da Tiger Electronics nell'agosto 1997.</text>
+            <text lang="ja">ゲームコムは、1997年8
+月にタイガー魔法瓶から
+発売された第5世代の携
+帯ゲーム機。</text>
+            <text lang="ko">Game.com은 1997년 8월에 타이거 일렉트로닉스에서 출시한 5세대 휴대용 게임 콘솔입니다.</text>
+            <text lang="pl">Game.com to przenośna konsola do gier piątej generacji wydana przez Tiger Electronics w sierpniu 1997 roku.</text>
+            <text lang="pt,pt-br">O Game.com é um console de jogos portátil de quinta geração lançado pela Tiger Electronics em agosto de 1997.</text>
+            <text lang="ru">Game.com - это портативная игровая консоль пятого поколения, выпущенная компанией Tiger Electronics в августе...</text>
+            <text lang="sv">Game.com är en femte generationens handhållen spelkonsol som lanserades av Tiger Electronics i augusti 1997.</text>
+            <text lang="zh,zh-cn">Game.com 是虎牌电子
+公司于 1997 年 8 月
+发布的第五代掌上游戏机。
+1999 年年中发布了一个
+较小的版本Game.co...</text>
+        </text>
+    </view>
+</theme>

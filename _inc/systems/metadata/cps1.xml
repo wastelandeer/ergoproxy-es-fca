@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The CP System is an arcade system board developed by Capcom that ran game software stored on removable daughterboards.</text>
+            <text lang="de">Das CP System ist ein von Capcom entwickeltes Arcade-System-Board, auf dem Spielesoftware auf austauschbaren...</text>
+            <text lang="es">El CP System es una placa de sistema arcade desarrollada por Capcom que ejecutaba software de juego almacenado en placas...</text>
+            <text lang="fr">Le CP System est un système d'arcade développé par Capcom qui exécutait des logiciels de jeu stockés sur des cartes...</text>
+            <text lang="it">Il CP System è una scheda di sistema arcade sviluppata da Capcom che eseguiva software di gioco memorizzato su schede...</text>
+            <text lang="ja">CPシステムは、カプコ
+ンが開発した、着脱可能
+なドーターボードに格納
+されたゲームソフトを動
+作させるアーケード...</text>
+            <text lang="ko">CP 시스템은 캡콤에서 개발한 아케이드 시스템 보드로, 이동식 도터보드에 저장된 게임 소프트웨어를 실행하는 아케이드 게임기입니다.</text>
+            <text lang="pl">CP System to system zręcznościowy opracowany przez Capcom, który obsługiwał oprogramowanie do gier przechowywane na...</text>
+            <text lang="pt,pt-br">O CP System é uma placa de sistema de fliperama desenvolvida pela Capcom que executava softwares de jogos armazenados em...</text>
+            <text lang="ru">CP System - аркадная системная плата, разработанная компанией Capcom, которая управляла игровым программным...</text>
+            <text lang="sv">CP System är ett arkadsystemkort utvecklat av Capcom som körde spelprogramvara lagrad på löstagbara dotterkort.</text>
+            <text lang="zh,zh-cn">CP System是卡普空公
+司开发的一种街机系统板
+卡，可运行存储在可移动
+子板上的游戏软件。</text>
+        </text>
+    </view>
+</theme>

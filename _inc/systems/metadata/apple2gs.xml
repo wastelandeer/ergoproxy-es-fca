@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Apple IIGS is a personal computer released by Apple Computer on September 15, 1986 that's compatible with the Apple...</text>
+            <text lang="de">Der Apple IIGS ist ein Personal Computer, der am 15. September 1986 von Apple Computer auf den Markt gebracht wurde.</text>
+            <text lang="es">El Apple IIGS es un ordenador personal lanzado por Apple Computer el 15 de septiembre de 1986, compatible con la serie...</text>
+            <text lang="fr">L'Apple IIGS est un ordinateur personnel commercialisé par Apple Computer le 15 septembre 1986.</text>
+            <text lang="it">L'Apple IIGS è un personal computer rilasciato da Apple Computer il 15 settembre 1986, compatibile con la serie Apple II...</text>
+            <text lang="ja">アップルIIGSは、アッ
+プルコンピュータが
+1986年9月15日に発売し
+たパーソナルコンピュー
+タで、アップルII...</text>
+            <text lang="ko">Apple IIGS는 1986년 9월 15일에 Apple Computer에서 출시한 개인용 컴퓨터로, Apple II 시리즈와 호환되지만 그 외에는 Atari ST...</text>
+            <text lang="pl">Apple IIGS to komputer osobisty wydany przez Apple Computer 15 września 1986 roku, który jest kompatybilny z serią Apple...</text>
+            <text lang="pt,pt-br">O Apple IIGS é um computador pessoal lançado pela Apple Computer em 15 de setembro de 1986, compatível com a série Apple...</text>
+            <text lang="ru">Apple IIGS - персональный компьютер, выпущенный компанией Apple Computer 15 сентября 1986 года, совместимый с...</text>
+            <text lang="sv">Apple IIGS är en persondator som lanserades av Apple Computer den 15 september 1986 och som är kompatibel med Apple...</text>
+            <text lang="zh,zh-cn">苹果 IIGS 是苹果电脑
+公司于 1986 年 9 月
+15 日发布的一款个人电
+脑，它与苹果 II 系列
+兼容，但在其他方面...</text>
+        </text>
+    </view>
+</theme>

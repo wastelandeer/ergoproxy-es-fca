@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Moonlight is an open source implementation of NVIDIA's GameStream protocol.</text>
+            <text lang="de">Moonlight ist eine Open-Source-Implementierung von NVIDIAs GameStream-Protokoll.</text>
+            <text lang="es">Moonlight es una implementación de código abierto del protocolo GameStream de NVIDIA.</text>
+            <text lang="fr">Moonlight est une implémentation open source du protocole GameStream de NVIDIA.</text>
+            <text lang="it">Moonlight è un'implementazione open source del protocollo GameStream di NVIDIA.</text>
+            <text lang="ja">Moonlightは、NVIDIA
+のGameStreamプロトコ
+ルのオープンソース実装
+です。我々は、NVIDIA
+Shieldで使用され...</text>
+            <text lang="ko">문라이트는 NVIDIA의 GameStream 프로토콜을 오픈 소스로 구현한 것입니다. NVIDIA Shield에서 사용하는 프로토콜을 구현하고 타사 클...</text>
+            <text lang="pl">Moonlight to open source'owa implementacja protokołu NVIDIA GameStream. Zaimplementowaliśmy protokół używany przez NVIDIA...</text>
+            <text lang="pt,pt-br">O Moonlight é uma implementação de código aberto do protocolo GameStream da NVIDIA.</text>
+            <text lang="ru">Moonlight - это реализация протокола GameStream от NVIDIA с открытым исходным кодом.</text>
+            <text lang="sv">Moonlight är en implementering med öppen källkod av NVIDIA:s GameStream-protokoll.</text>
+            <text lang="zh,zh-cn">Moonlight是英伟达
+GameStream 协议的开
+源实现。我们实现了英伟
+达Shield 使用的协议，
+并编写了一套第三方...</text>
+        </text>
+    </view>
+</theme>

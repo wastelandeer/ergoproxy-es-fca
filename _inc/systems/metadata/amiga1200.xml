@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Amiga is a family of personal computers marketed by Commodore in the 1980s and 1990s.</text>
+            <text lang="de">Der Amiga ist eine Familie von Personal Computern, die von Commodore in den 1980er und 1990er Jahren vermarktet wurde.</text>
+            <text lang="es">Amiga es una familia de ordenadores personales comercializados por Commodore en las décadas de 1980 y 1990.</text>
+            <text lang="fr">L'Amiga est une famille d'ordinateurs personnels commercialisés par Commodore dans les années 1980 et 1990.</text>
+            <text lang="it">Amiga è una famiglia di personal computer commercializzata da Commodore negli anni '80 e '90.</text>
+            <text lang="ja">アミーガは、1980年代
+から1990年代にかけて
+コモドール社が販売した
+パーソナルコンピュータ
+のファミリーである。</text>
+            <text lang="ko">아미가는 1980년대와 1990년대에 Commodore에서 판매한 개인용 컴퓨터 제품군입니다.</text>
+            <text lang="pl">Amiga to rodzina komputerów osobistych sprzedawanych przez firmę Commodore w latach 80. i 90. ubiegłego wieku.</text>
+            <text lang="pt,pt-br">O Amiga é uma família de computadores pessoais comercializados pela Commodore nas décadas de 1980 e 1990.</text>
+            <text lang="ru">Amiga - семейство персональных компьютеров, выпускавшихся компанией Commodore в 1980-х и 1990-х годах.</text>
+            <text lang="sv">Amiga är en familj av persondatorer som marknadsfördes av Commodore under 1980- och 1990-talen.</text>
+            <text lang="zh,zh-cn">Amiga 是 Commodore
+在20 世纪 80 年代和
+90 年代推出的个人电脑
+系列。第一款机型于
+1985 年推出，是一...</text>
+        </text>
+    </view>
+</theme>

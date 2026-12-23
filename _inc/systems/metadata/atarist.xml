@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Atari ST is a line of home computers from Atari Corporation and the successor to the Atari 8-bit family.</text>
+            <text lang="de">Der Atari ST ist eine Reihe von Heimcomputern der Atari Corporation und der Nachfolger der Atari 8-Bit-Familie.</text>
+            <text lang="es">El Atari ST es una línea de ordenadores domésticos de Atari Corporation y el sucesor de la familia Atari 8-bit.</text>
+            <text lang="fr">L'Atari ST est une gamme d'ordinateurs domestiques d'Atari Corporation et le successeur de la famille Atari 8-bit.</text>
+            <text lang="it">L'Atari ST è una linea di home computer di Atari Corporation e il successore della famiglia Atari 8-bit.</text>
+            <text lang="ja">アタリSTはアタリ社の
+家庭用コンピュータで、
+アタリ8ビットファミリー
+の後継機種である。</text>
+            <text lang="ko">아타리 ST는 아타리 코퍼레이션의 가정용 컴퓨터 라인으로, 아타리 8비트 제품군의 후속 모델입니다.</text>
+            <text lang="pl">Atari ST to linia komputerów domowych firmy Atari Corporation i następca rodziny Atari 8-bit.</text>
+            <text lang="pt,pt-br">O Atari ST é uma linha de computadores domésticos da Atari Corporation e o sucessor da família Atari de 8 bits.</text>
+            <text lang="ru">Atari ST - линейка домашних компьютеров корпорации Atari и преемник семейства Atari 8-bit.</text>
+            <text lang="sv">Atari ST är en serie hemdatorer från Atari Corporation och efterföljaren till Atari 8-bitarsfamiljen.</text>
+            <text lang="zh,zh-cn">雅达利 ST 是雅达利公
+司推出的家用电脑系列，
+也是雅达利 8 位系列的
+后续产品。首款机型
+520ST 于 1985年...</text>
+        </text>
+    </view>
+</theme>

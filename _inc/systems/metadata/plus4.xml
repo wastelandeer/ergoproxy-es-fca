@@ -1,0 +1,25 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Commodore Plus/4 is a home computer released by Commodore International in 1984.</text>
+            <text lang="de">Der Commodore Plus/4 ist ein Heimcomputer, der 1984 von Commodore International auf den Markt gebracht wurde.</text>
+            <text lang="es">El Commodore Plus/4 es un ordenador doméstico lanzado por Commodore International en 1984.</text>
+            <text lang="fr">Le Commodore Plus/4 est un ordinateur domestique commercialisé par Commodore International en 1984.</text>
+            <text lang="it">Il Commodore Plus/4 è un home computer rilasciato da Commodore International nel 1984.</text>
+            <text lang="ja">コモドールプラス/4は、
+コモドールインターナシ
+ョナルが1984年に発売
+した家庭用コンピュータ。</text>
+            <text lang="ko">Commodore Plus/4는 1984년 Commodore International에서 출시한 가정용 컴퓨터입니다.</text>
+            <text lang="pl">Commodore Plus/4 to komputer domowy wydany przez Commodore International w 1984 roku.</text>
+            <text lang="pt,pt-br">O Commodore Plus/4 é um computador doméstico lançado pela Commodore International em 1984.</text>
+            <text lang="ru">Commodore Plus/4 - домашний компьютер, выпущенный компанией Commodore International в 1984 году.</text>
+            <text lang="sv">Commodore Plus/4 är en hemdator som släpptes av Commodore International 1984.</text>
+            <text lang="zh,zh-cn">Commodore Plus/4 是
+CommodoreInternational
+于 1984年发布的一款家
+用电脑。</text>
+        </text>
+    </view>
+</theme>

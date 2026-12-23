@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The PC Engine SuperGrafx, also known as simply the SuperGrafx, is a fourth-generation home video game console...</text>
+            <text lang="de">Der PC Engine SuperGrafx, auch einfach SuperGrafx genannt, ist eine Heimvideospielkonsole der vierten Generation, die von...</text>
+            <text lang="es">La PC Engine SuperGrafx, también conocida simplemente como SuperGrafx, es una videoconsola doméstica de cuarta generación...</text>
+            <text lang="fr">La PC Engine SuperGrafx, également connue sous le nom de SuperGrafx, est une console de jeux vidéo de salon de quatrième...</text>
+            <text lang="it">Il PC Engine SuperGrafx, noto anche come semplicemente SuperGrafx, è una console per videogiochi domestici di quarta...</text>
+            <text lang="ja">PCエンジンスーパーグ
+ラフィックスは、NECホー
+ムエレクトロニクス製の
+第4世代家庭用ゲーム機
+で、1989年に日本...</text>
+            <text lang="ko">간단히 슈퍼그래픽스라고도 알려진 PC 엔진 슈퍼그래픽스는 1989년 일본과 프랑스에서 출시된 NEC 홈 일렉트로닉스에서 제조한 4세대 가...</text>
+            <text lang="pl">PC Engine SuperGrafx, znany również jako po prostu SuperGrafx, to domowa konsola do gier wideo czwartej generacji...</text>
+            <text lang="pt,pt-br">O PC Engine SuperGrafx, também conhecido simplesmente como SuperGrafx, é um console de videogame doméstico de quarta...</text>
+            <text lang="ru">PC Engine SuperGrafx, также известная как просто SuperGrafx, - домашняя игровая приставка четвертого поколения...</text>
+            <text lang="sv">PC Engine SuperGrafx, även känd som SuperGrafx, är en fjärde generationens hemkonsol för videospel som tillverkas av NEC...</text>
+            <text lang="zh,zh-cn">PC Engine
+SuperGrafx，又称
+SuperGrafx，是 NEC家
+庭电子公司制造的第四代
+家用视频游戏机，1...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The TurboGrafx-16, known as the PC Engine in Japan and France, is a 16-bit fourth-generation home video game console...</text>
+            <text lang="de">Der TurboGrafx-16, in Japan und Frankreich als PC Engine bekannt, ist eine 16-Bit-Heimvideospielkonsole der vierten...</text>
+            <text lang="es">La TurboGrafx-16, conocida como PC Engine en Japón y Francia, es una videoconsola doméstica de 16 bits de cuarta...</text>
+            <text lang="fr">La TurboGrafx-16, connue sous le nom de PC Engine au Japon et en France, est une console de jeux vidéo 16 bits de...</text>
+            <text lang="it">Il TurboGrafx-16, noto come PC Engine in Giappone e Francia, è una console per videogiochi domestici di quarta...</text>
+            <text lang="ja">ターボグラフィックス
+16は、日本とフランス
+ではPCエンジンと呼ば
+れ、ハドソンソフトが設
+計し、NECホームエ...</text>
+            <text lang="ko">일본과 프랑스에서 PC 엔진으로 알려진 TurboGrafx-16은 허드슨 소프트가 설계하고 NEC 홈 일렉트로닉스가 판매한 16비트 4세대 가정용...</text>
+            <text lang="pl">TurboGrafx-16, znany jako PC Engine w Japonii i Francji, to 16-bitowa domowa konsola do gier wideo czwartej generacji...</text>
+            <text lang="pt,pt-br">O TurboGrafx-16, conhecido como PC Engine no Japão e na França, é um console de videogame doméstico de quarta geração de...</text>
+            <text lang="ru">TurboGrafx-16, известная в Японии и Франции как PC Engine, - 16-битная домашняя игровая приставка четвертого...</text>
+            <text lang="sv">TurboGrafx-16, känd som PC Engine i Japan och Frankrike, är en 16-bitars fjärde generationens hemkonsol för videospel...</text>
+            <text lang="zh,zh-cn">TurboGrafx-16 在日本
+和法国被称为 PC
+Engine，是由 Hudson
+Soft 设计、NEC Home
+Electronics销售...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The PlayStation 3 is a home video game console developed by Sony Computer Entertainment.</text>
+            <text lang="de">Die PlayStation 3 ist eine von Sony Computer Entertainment entwickelte Videospielkonsole für den Heimgebrauch.</text>
+            <text lang="es">La PlayStation 3 es una videoconsola doméstica desarrollada por Sony Computer Entertainment.</text>
+            <text lang="fr">La PlayStation 3 est une console de jeux vidéo de salon développée par Sony Computer Entertainment.</text>
+            <text lang="it">La PlayStation 3 è una console per videogiochi domestica sviluppata da Sony Computer Entertainment.</text>
+            <text lang="ja">プレイステーション3は、
+ソニー・コンピュータエ
+ンタテインメントが開発
+した家庭用ゲーム機。</text>
+            <text lang="ko">플레이스테이션 3는 소니 컴퓨터 엔터테인먼트에서 개발한 가정용 비디오 게임 콘솔입니다. PlayStation 2의 후속작이며 PlayStation...</text>
+            <text lang="pl">PlayStation 3 to domowa konsola do gier wideo opracowana przez Sony Computer Entertainment.</text>
+            <text lang="pt,pt-br">O PlayStation 3 é um console de videogame doméstico desenvolvido pela Sony Computer Entertainment.</text>
+            <text lang="ru">PlayStation 3 - домашняя игровая консоль, разработанная компанией Sony Computer Entertainment.</text>
+            <text lang="sv">PlayStation 3 är en hemkonsol för videospel som utvecklats av Sony Computer Entertainment.</text>
+            <text lang="zh,zh-cn">PlayStation 3是索尼
+电脑娱乐公司开发的一款
+家用视频游戏机。它是
+PlayStation 2 的后继
+机，是 PlayStati...</text>
+        </text>
+    </view>
+</theme>

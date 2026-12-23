@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Xbox 360 is a home video game console developed by Microsoft. As the successor to the original Xbox, it is the second...</text>
+            <text lang="de">Die Xbox 360 ist eine von Microsoft entwickelte Videospielkonsole für den Heimgebrauch.</text>
+            <text lang="es">La Xbox 360 es una videoconsola doméstica desarrollada por Microsoft. Como sucesora de la Xbox original, es la segunda...</text>
+            <text lang="fr">La Xbox 360 est une console de jeux vidéo de salon développée par Microsoft.</text>
+            <text lang="it">La Xbox 360 è una console per videogiochi domestica sviluppata da Microsoft.</text>
+            <text lang="ja">Xbox 360は、マイクロ
+ソフトが開発した家庭用
+ゲーム機。初代Xboxの
+後継機として、Xboxシ
+リーズの2番目のゲ...</text>
+            <text lang="ko">Xbox 360은 Microsoft에서 개발한 가정용 비디오 게임 콘솔입니다. 오리지널 Xbox의 후속작으로 Xbox 시리즈의 두 번째 콘솔입니다.</text>
+            <text lang="pl">Xbox 360 to domowa konsola do gier wideo opracowana przez firmę Microsoft.</text>
+            <text lang="pt,pt-br">O Xbox 360 é um console de videogame doméstico desenvolvido pela Microsoft.</text>
+            <text lang="ru">Xbox 360 - это домашняя игровая консоль, разработанная компанией Microsoft.</text>
+            <text lang="sv">Xbox 360 är en hemkonsol för videospel som utvecklats av Microsoft. Som efterföljare till den ursprungliga Xbox är det...</text>
+            <text lang="zh,zh-cn">Xbox 360 是微软公司
+开发的家用视频游戏机。
+作为原Xbox 的后继机，
+它是Xbox 系列的第二款
+游戏机。</text>
+        </text>
+    </view>
+</theme>

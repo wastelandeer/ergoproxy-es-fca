@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Game Boy Color, is a handheld game console manufactured by Nintendo, which was released on October 21, 1998 in Japan...</text>
+            <text lang="de">Der Game Boy Color ist eine von Nintendo hergestellte Handheld-Spielkonsole, die am 21.</text>
+            <text lang="es">La Game Boy Color, es una videoconsola portátil fabricada por Nintendo, que salió a la venta el 21 de octubre de 1998 en...</text>
+            <text lang="fr">Le Game Boy Color est une console de jeu portable fabriquée par Nintendo, sortie le 21 octobre 1998 au Japon et en...</text>
+            <text lang="it">Il Game Boy Color è una console portatile prodotta da Nintendo, uscita il 21 ottobre 1998 in Giappone e nel novembre...</text>
+            <text lang="ja">ゲームボーイカラーは、
+任天堂製の携帯型ゲーム
+機で、日本では1998年
+10月21日に発売され、
+海外では同年11月...</text>
+            <text lang="ko">게임보이 컬러는 닌텐도에서 제조한 휴대용 게임 콘솔로, 1998년 10월 21일 일본에서 출시되어 같은 해 11월에 해외 시장에 출시되었습...</text>
+            <text lang="pl">Game Boy Color to przenośna konsola do gier wyprodukowana przez Nintendo, która została wydana 21 października 1998 roku...</text>
+            <text lang="pt,pt-br">O Game Boy Color, é um console de jogos portátil fabricado pela Nintendo, lançado em 21 de outubro de 1998 no Japão e em...</text>
+            <text lang="ru">Game Boy Color - портативная игровая приставка производства компании Nintendo, которая была выпущена 21 октября...</text>
+            <text lang="sv">Game Boy Color, är en handhållen spelkonsol tillverkad av Nintendo, som släpptes den 21 oktober 1998 i Japan och släpptes...</text>
+            <text lang="zh,zh-cn">Game Boy Color是任天
+堂公司生产的一款掌上游
+戏机，1998 年 10 月
+21 日在日本发布，同年
+11 月在国际市场发布。</text>
+        </text>
+    </view>
+</theme>

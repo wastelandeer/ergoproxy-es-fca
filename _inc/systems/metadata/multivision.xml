@@ -1,0 +1,25 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Othello Multivision is a licensed SG-1000 clone manufactured by Tsukuda Original.</text>
+            <text lang="de">Der Othello Multivision ist ein lizenzierter SG-1000-Klon, der von Tsukuda Original hergestellt wird.</text>
+            <text lang="es">El Othello Multivision es un clon licenciado del SG-1000 fabricado por Tsukuda Original.</text>
+            <text lang="fr">L'Othello Multivision est un clone sous licence du SG-1000 fabriqué par Tsukuda Original.</text>
+            <text lang="it">L'Othello Multivision è un clone dell'SG-1000 prodotto su licenza da Tsukuda Original.</text>
+            <text lang="ja">オセロマルチビジョンは、
+ツクダオリジナルが製造
+したSG-1000クローンの
+ライセンス製品である。</text>
+            <text lang="ko">오셀로 멀티비전은 츠쿠다 오리지널에서 제조한 라이선스 SG-1000 복제품입니다. SC-3000 컴퓨터에 대한 세가의 원래 의도는 다른 제조...</text>
+            <text lang="pl">Othello Multivision to licencjonowany klon SG-1000 wyprodukowany przez Tsukuda Original.</text>
+            <text lang="pt,pt-br">O Othello Multivision é um clone licenciado do SG-1000 fabricado pela Tsukuda Original.</text>
+            <text lang="ru">Othello Multivision - лицензионный клон SG-1000, произведенный компанией Tsukuda Original.</text>
+            <text lang="sv">Othello Multivision är en licensierad SG-1000-klon som tillverkas av Tsukuda Original.</text>
+            <text lang="zh,zh-cn">Othello Multivision
+是由 Tsukuda
+Original 生产的
+SG-1000 授权克隆机。</text>
+        </text>
+    </view>
+</theme>

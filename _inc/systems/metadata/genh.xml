@@ -1,0 +1,31 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artLogo>genesis</artLogo>
+        <artLogoColor>genesis</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Sega Genesis, known as the Mega Drive in most regions outside North America, is a 16-bit home video game console...</text>
+            <text lang="de">Der Sega Genesis, in den meisten Regionen außerhalb Nordamerikas als Mega Drive bekannt, ist eine...</text>
+            <text lang="es">La Sega Genesis, conocida como Mega Drive en la mayoría de las regiones fuera de Norteamérica, es una videoconsola...</text>
+            <text lang="fr">La Sega Genesis, connue sous le nom de Mega Drive dans la plupart des régions en dehors de l'Amérique du Nord, est une...</text>
+            <text lang="it">Il Sega Genesis, noto come Mega Drive nella maggior parte delle regioni al di fuori del Nord America, è una console per...</text>
+            <text lang="ja">セガ・ジェネシスは、セ
+ガ・エンタープライゼス
+社が開発・販売した16
+ビットの家庭用ゲーム機
+である。</text>
+            <text lang="ko">북미 외 대부분의 지역에서 메가 드라이브라고 알려진 세가 제네시스는 세가 엔터프라이즈에서 개발 및 판매한 16비트 가정용 비디오 게...</text>
+            <text lang="pl">Sega Genesis, znana jako Mega Drive w większości regionów poza Ameryką Północną, to 16-bitowa domowa konsola do gier...</text>
+            <text lang="pt,pt-br">O Sega Genesis, conhecido como Mega Drive na maioria das regiões fora da América do Norte, é um console de videogame...</text>
+            <text lang="ru">Sega Genesis, известная как Mega Drive в большинстве регионов за пределами Северной Америки, - это 16-битная...</text>
+            <text lang="sv">Sega Genesis, känd som Mega Drive i de flesta regioner utanför Nordamerika, är en 16-bitars hemkonsol för videospel som...</text>
+            <text lang="zh,zh-cn">世嘉 Genesis是世嘉企
+业有限公司开发和销售的
+一款16 位家用视频游戏
+机。Genesis 是世嘉的
+第三款游戏机，也是...</text>
+        </text>
+    </view>
+</theme>

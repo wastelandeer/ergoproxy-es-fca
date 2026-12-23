@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The PlayStation Portable is a handheld game console developed and marketed by Sony Computer Entertainment.</text>
+            <text lang="de">Die PlayStation Portable ist eine Handheld-Spielkonsole, die von Sony Computer Entertainment entwickelt und vermarktet...</text>
+            <text lang="es">La PlayStation Portable es una consola portátil desarrollada y comercializada por Sony Computer Entertainment.</text>
+            <text lang="fr">La PlayStation Portable est une console de jeu portable développée et commercialisée par Sony Computer Entertainment.</text>
+            <text lang="it">La PlayStation Portable è una console portatile sviluppata e commercializzata da Sony Computer Entertainment.</text>
+            <text lang="ja">プレイステーション・ポー
+タブルは、ソニー・コン
+ピュータエンタテインメ
+ントが開発・販売する携
+帯型ゲーム機である。</text>
+            <text lang="ko">플레이스테이션 포터블은 소니 컴퓨터 엔터테인먼트에서 개발 및 판매한 휴대용 게임 콘솔입니다.</text>
+            <text lang="pl">PlayStation Portable to przenośna konsola do gier opracowana i sprzedawana przez Sony Computer Entertainment.</text>
+            <text lang="pt,pt-br">O PlayStation Portable é um console de jogos portátil desenvolvido e comercializado pela Sony Computer Entertainment.</text>
+            <text lang="ru">PlayStation Portable - это портативная игровая консоль, разработанная и продаваемая компанией Sony Computer...</text>
+            <text lang="sv">PlayStation Portable är en handhållen spelkonsol som utvecklats och marknadsförs av Sony Computer Entertainment.</text>
+            <text lang="zh,zh-cn">PlayStation
+Portable是索尼电脑娱
+乐公司开发和销售的掌上
+游戏机。它于2004 年
+12 月 12 日首次在...</text>
+        </text>
+    </view>
+</theme>

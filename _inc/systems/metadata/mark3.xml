@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Sega Mark III is a third-generation 8-bit home video game console manufactured by Sega, as the third iteration of the...</text>
+            <text lang="de">Der Sega Mark III ist eine 8-Bit-Heimvideospielkonsole der dritten Generation, die von Sega als dritte Generation der...</text>
+            <text lang="es">La Sega Mark III es una videoconsola doméstica de 8 bits de tercera generación fabricada por Sega, como tercera iteración...</text>
+            <text lang="fr">La Sega Mark III est une console de jeu vidéo de salon 8 bits de troisième génération fabriquée par Sega, troisième...</text>
+            <text lang="it">Il Sega Mark III è una console per videogiochi domestici a 8 bit di terza generazione prodotta da Sega, come terza...</text>
+            <text lang="ja">セガ・マークIIIは、
+SG-1000シリーズの第3
+弾としてセガが製造した、
+第3世代の8ビット家庭
+用ゲーム機である。</text>
+            <text lang="ko">세가 마크 III는 세가에서 제조한 3세대 8비트 가정용 비디오 게임 콘솔로, SG-1000 시리즈 콘솔의 세 번째 버전입니다.</text>
+            <text lang="pl">Sega Mark III to 8-bitowa domowa konsola do gier wideo trzeciej generacji wyprodukowana przez firmę Sega, jako trzecia...</text>
+            <text lang="pt,pt-br">O Sega Mark III é um console de videogame doméstico de 8 bits de terceira geração fabricado pela Sega, como a terceira...</text>
+            <text lang="ru">Sega Mark III - это 8-битная домашняя игровая приставка третьего поколения, выпущенная компанией Sega и ставшая...</text>
+            <text lang="sv">Sega Mark III är en tredje generationens 8-bitars hemkonsol för videospel som tillverkades av Sega, som den tredje...</text>
+            <text lang="zh,zh-cn">世嘉 Mark III 是世嘉
+公司生产的第三代 8 位
+家用视频游戏机，是
+SG-1000系列游戏机的第
+三代产品。</text>
+        </text>
+    </view>
+</theme>

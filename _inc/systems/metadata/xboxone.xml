@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Xbox One is an eighth-generation home video game console developed by Microsoft.</text>
+            <text lang="de">Die Xbox One ist eine von Microsoft entwickelte Heimvideospielkonsole der achten Generation.</text>
+            <text lang="es">La Xbox One es una videoconsola doméstica de octava generación desarrollada por Microsoft.</text>
+            <text lang="fr">La Xbox One est une console de jeux vidéo de salon de huitième génération développée par Microsoft.</text>
+            <text lang="it">La Xbox One è una console per videogiochi di ottava generazione sviluppata da Microsoft.</text>
+            <text lang="ja">Xbox Oneは、マイクロ
+ソフトが開発した第8世
+代の家庭用ゲーム機であ
+る。Xbox360の後継機と
+して2013年に発売...</text>
+            <text lang="ko">Xbox One은 Microsoft에서 개발한 8세대 가정용 비디오 게임 콘솔입니다. Xbox 360의 후속 제품으로 2013년에 출시되었으며, 초기 마...</text>
+            <text lang="pl">Xbox One to domowa konsola do gier wideo ósmej generacji opracowana przez firmę Microsoft.</text>
+            <text lang="pt,pt-br">O Xbox One é um console de videogame doméstico de oitava geração desenvolvido pela Microsoft.</text>
+            <text lang="ru">Xbox One - домашняя игровая консоль восьмого поколения, разработанная компанией Microsoft.</text>
+            <text lang="sv">Xbox One är en åttonde generationens hemkonsol för videospel som utvecklats av Microsoft.</text>
+            <text lang="zh,zh-cn">Xbox One 是微软公司
+开发的第八代家用视频游
+戏机。它作为 Xbox
+360 的后继机于 2013
+年发布，虽然最初的...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,36 @@
+<theme>
+    <formatVersion>6</formatVersion>
+
+    <view name="menu">
+        <menuBackground name="menubg">
+            <color>141414F5</color>
+        </menuBackground>
+        <menuText name="menutitle">
+            <fontPath>./../_inc/fonts/GeforceBold.ttf</fontPath>
+            <color>76B900</color>
+        </menuText>
+        <menuText name="menutext">
+            <fontPath>./../_inc/fonts/GeforceLight.ttf</fontPath>
+            <color>DDDDDD</color>
+            <selectedColor>FFFFFF</selectedColor>
+            <selectorColor>5A8D00</selectorColor>
+            <separatorColor>333333</separatorColor>
+        </menuText>
+        <menuTextSmall name="menutextsmall">
+            <fontPath>./../_inc/fonts/GeforceLight.ttf</fontPath>
+            <color>AAAAAA</color>
+        </menuTextSmall>
+        <menuText name="menufooter">
+            <fontPath>./../_inc/fonts/GeforceLight.ttf</fontPath>
+            <color>888888</color>
+        </menuText>
+        <helpsystem name="help">
+            <pos>0.5 0.03</pos>
+            <origin>0.5 0.5</origin>
+            <textColor>FFFFFF</textColor>
+            <iconColor>FFFFFF</iconColor>
+            <fontPath>./../_inc/fonts/GeforceLight.ttf</fontPath>
+            <fontSize>${fontHelp}</fontSize>
+        </helpsystem>
+    </view>
+</theme>

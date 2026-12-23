@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Script Creation Utility for Maniac Mansion Virtual Machine is a set of game engine recreations.</text>
+            <text lang="de">Script Creation Utility for Maniac Mansion Virtual Machine ist ein Satz von Spiel-Engine-Nachbildungen.</text>
+            <text lang="es">Script Creation Utility for Maniac Mansion Virtual Machine es un conjunto de recreaciones de motores de juego.</text>
+            <text lang="fr">Script Creation Utility for Maniac Mansion Virtual Machine est un ensemble de recréations de moteurs de jeux.</text>
+            <text lang="it">Script Creation Utility for Maniac Mansion Virtual Machine è un insieme di ricreazioni di motori di gioco.</text>
+            <text lang="ja">Script
+CreationUtility for
+ManiacMansion
+VirtualMachine は、
+ゲームエンジンの再...</text>
+            <text lang="ko">매니악 맨션 가상 머신용 스크립트 생성 유틸리티는 게임 엔진 레크리에이션 세트입니다.</text>
+            <text lang="pl">Script Creation Utility for Maniac Mansion Virtual Machine to zestaw programów do odtwarzania silnika gry.</text>
+            <text lang="pt,pt-br">O Script Creation Utility for Maniac Mansion Virtual Machine é um conjunto de recriações de mecanismos de jogos.</text>
+            <text lang="ru">Script Creation Utility for Maniac Mansion Virtual Machine - это набор воссозданий игровых движков.</text>
+            <text lang="sv">Script Creation Utility for Maniac Mansion Virtual Machine är en uppsättning spelmotoråterskapningar.</text>
+            <text lang="zh,zh-cn">狂人虚拟机脚本创建实用
+程序是一套游戏引擎重现
+程序。它最初设计用于播
+放使用SCUMM 系统的
+LucasArts冒险游...</text>
+        </text>
+    </view>
+</theme>

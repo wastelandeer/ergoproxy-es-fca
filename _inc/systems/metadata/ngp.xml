@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Neo Geo Pocket is a monochrome handheld game console released by SNK. It was the company's first handheld system and...</text>
+            <text lang="de">Das Neo Geo Pocket ist eine monochrome Handheld-Spielkonsole, die von SNK herausgegeben wurde.</text>
+            <text lang="es">La Neo Geo Pocket es una consola portátil monocroma lanzada por SNK. Fue el primer sistema portátil de la compañía y...</text>
+            <text lang="fr">La Neo Geo Pocket est une console de jeu portable monochrome éditée par SNK.</text>
+            <text lang="it">Il Neo Geo Pocket è una console di gioco portatile monocromatica pubblicata da SNK.</text>
+            <text lang="ja">ネオジオポケットはSNK
+から発売されたモノクロ
+の携帯ゲーム機である。
+同社初の携帯ゲーム機で、
+ネオジオファミリー...</text>
+            <text lang="ko">네오 지오 포켓은 SNK에서 출시한 흑백 핸드헬드 게임 콘솔입니다. 네오 지오 포켓은 네오 지오의 첫 번째 핸드헬드 시스템으로 네오 지...</text>
+            <text lang="pl">Neo Geo Pocket to monochromatyczna przenośna konsola do gier wydana przez SNK.</text>
+            <text lang="pt,pt-br">O Neo Geo Pocket é um console de jogos portátil monocromático lançado pela SNK.</text>
+            <text lang="ru">Neo Geo Pocket - монохромная портативная игровая консоль, выпущенная компанией SNK.</text>
+            <text lang="sv">Neo Geo Pocket är en monokrom handhållen spelkonsol utgiven av SNK. Det var företagets första handhållna system och är en...</text>
+            <text lang="zh,zh-cn">Neo Geo Pocket 是
+SNK推出的一款单色掌上
+游戏机。它是该公司的第
+一款掌上系统，属于
+Neo Geo 系列。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,20 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Keep track of the games you've finished.</text>
+            <text lang="de">Behalten Sie den Überblick über die Spiele, die Sie beendet haben.</text>
+            <text lang="es">Lleva la cuenta de los juegos que has terminado.</text>
+            <text lang="fr">Gardez une trace des jeux que vous avez terminés.</text>
+            <text lang="it">Tenere traccia dei giochi completati.</text>
+            <text lang="ja">終了したゲームを記録す
+る。</text>
+            <text lang="ko">완료한 게임을 추적하세요.</text>
+            <text lang="pl">Śledź ukończone gry.</text>
+            <text lang="pt,pt-br">Mantenha o controle dos jogos que você terminou.</text>
+            <text lang="ru">Следите за играми, которые вы закончили.</text>
+            <text lang="sv">Håll reda på vilka spel du har spelat klart.</text>
+            <text lang="zh,zh-cn">记录您已完成的游戏。</text>
+        </text>
+    </view>
+</theme>

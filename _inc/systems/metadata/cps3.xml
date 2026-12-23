@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The CP System III or CPS-3 is an arcade system board that was first used by Capcom in 1996 with the arcade game Red...</text>
+            <text lang="de">Das CP System III oder CPS-3 ist ein Arcade-System-Board, das erstmals 1996 von Capcom mit dem Arcade-Spiel Red Earth...</text>
+            <text lang="es">El CP System III o CPS-3 es una placa de sistema arcade que fue utilizada por primera vez por Capcom en 1996 con el juego...</text>
+            <text lang="fr">Le CP System III ou CPS-3 est une carte de système d'arcade qui a été utilisée pour la première fois par Capcom en 1996...</text>
+            <text lang="it">Il CP System III o CPS-3 è una scheda di sistema arcade utilizzata per la prima volta da Capcom nel 1996 con il gioco...</text>
+            <text lang="ja">CPシステムIIIまたは
+CPS-3は、1996年にカ
+プコンがアーケードゲー
+ム『レッドアース』で初
+めて採用したアーケ...</text>
+            <text lang="ko">CP 시스템 III 또는 CPS-3는 1996년 캡콤에서 아케이드 게임 Red Earth에 처음 사용한 아케이드 시스템 보드입니다.</text>
+            <text lang="pl">CP System III lub CPS-3 to zręcznościowa płyta systemowa, która została po raz pierwszy użyta przez Capcom w 1996 roku w...</text>
+            <text lang="pt,pt-br">O CP System III ou CPS-3 é uma placa de sistema de arcade que foi usada pela primeira vez pela Capcom em 1996 com o jogo...</text>
+            <text lang="ru">CP System III или CPS-3 - это плата для аркадной системы, которая впервые была использована компанией Capcom в...</text>
+            <text lang="sv">CP System III eller CPS-3 är ett arkadsystemkort som först användes av Capcom 1996 med arkadspelet Red Earth.</text>
+            <text lang="zh,zh-cn">CP System III或
+CPS-3是一种街机系统板
+卡，卡普空公司于 1996
+年首次将其用于街机游戏
+《红土地》。</text>
+        </text>
+    </view>
+</theme>

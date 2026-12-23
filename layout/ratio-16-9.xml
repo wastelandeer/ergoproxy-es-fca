@@ -1,0 +1,40 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <systemVideoSize>0.3325 0.457</systemVideoSize>
+        <gameFramePos>0.86 0.8</gameFramePos>
+        <gameVideoPos>0.8665 0.814</gameVideoPos>
+        <gameVideoSize>0.221 0.303</gameVideoSize>
+        <barLogoPos>0.15 0.9</barLogoPos>
+        <barLogoSize>0.175 0.09</barLogoSize>
+        <barIconsPos>0.5 0.9</barIconsPos>
+        <barIconsSize>0.5 0.47</barIconsSize>
+        <genrePos>0.354 0.895</genrePos>
+        <playersPos>0.5128 0.895</playersPos>
+        <datePos>0.674 0.895</datePos>
+        <topLabelPos>0.5 0.1273</topLabelPos>
+        <headerPos>0.5 0.0765</headerPos>
+        <bottomLabelPos>0.5 0.8861</bottomLabelPos>
+        <countPos>0.5 0.9313</countPos>
+        <barTextSize>0.1117 0.0448</barTextSize>
+        <fontDesc>0.029</fontDesc>
+        <fontName>0.04</fontName>
+        <fontBar>0.032</fontBar>
+        <fontHelp>0.03</fontHelp>
+        <fontSystem>0.038</fontSystem>
+        <fontCount>0.027</fontCount>
+        <fontHeader>0.032</fontHeader>
+        <carousel1Padding>-0.367 0.091 0.332 0.237</carousel1Padding>
+        <carousel1Margin>0.022 0</carousel1Margin>
+        <carousel2Padding>0.1335 0.091 0.1335 0.237</carousel2Padding>
+        <carousel2Margin>0.022 0</carousel2Margin>
+        <carousel3Padding>0.218 0.1262 0.218 0.2722</carousel3Padding>
+        <carousel3Margin>0.012 0</carousel3Margin>
+        <description1Pos>0.2722 0.655</description1Pos>
+        <description1Size>0.4676 0.165</description1Size>
+        <play1Pos>0.1505 0.703</play1Pos>
+        <play2Pos>0.5 0.703</play2Pos>
+        <play3Pos>0.5 0.6995</play3Pos>
+        <description2Size>0.3 0.17</description2Size>
+    </variables>
+</theme>

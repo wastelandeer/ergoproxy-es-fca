@@ -1,0 +1,20 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Play and complete the games on your backlog.</text>
+            <text lang="de">Spiele und schließe die Spiele in deiner Warteschlange ab.</text>
+            <text lang="es">Juega y completa los juegos pendientes.</text>
+            <text lang="fr">Jouez et terminez les jeux de votre carnet de commandes.</text>
+            <text lang="it">Giocate e completate i giochi in arretrato.</text>
+            <text lang="ja">バックログにあるゲーム
+をプレイしてクリアする。</text>
+            <text lang="ko">백로그에 있는 게임을 플레이하고 완료하세요.</text>
+            <text lang="pl">Graj i ukończ gry z listy zaległości.</text>
+            <text lang="pt,pt-br">Jogue e conclua os jogos em sua lista de pendências.</text>
+            <text lang="ru">Играйте и завершайте игры, находящиеся в вашем запасе.</text>
+            <text lang="sv">Spela och slutför spelen i din backlog.</text>
+            <text lang="zh,zh-cn">玩并完成积压的游戏。</text>
+        </text>
+    </view>
+</theme>

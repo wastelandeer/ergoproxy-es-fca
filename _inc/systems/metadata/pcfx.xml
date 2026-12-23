@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The PC-FX is a 32-bit home video game console developed by both NEC and Hudson Soft and released in Japan in 1994.</text>
+            <text lang="de">Der PC-FX ist eine 32-Bit-Videospielkonsole für den Heimgebrauch, die sowohl von NEC als auch von Hudson Soft entwickelt...</text>
+            <text lang="es">La PC-FX es una videoconsola doméstica de 32 bits desarrollada por NEC y Hudson Soft y lanzada en Japón en 1994.</text>
+            <text lang="fr">Le PC-FX est une console de jeu vidéo domestique 32 bits développée par NEC et Hudson Soft et commercialisée au Japon en...</text>
+            <text lang="it">Il PC-FX è una console per videogiochi domestici a 32 bit sviluppata da NEC e Hudson Soft e rilasciata in Giappone nel...</text>
+            <text lang="ja">PC-FXは、NECとハドソ
+ンソフトの両社によって
+開発され、1994年に日
+本で発売された32ビッ
+トの家庭用ゲーム機...</text>
+            <text lang="ko">PC-FX는 NEC와 허드슨 소프트가 개발한 32비트 가정용 비디오 게임 콘솔로, 1994년 일본에서 출시되었습니다.</text>
+            <text lang="pl">PC-FX to 32-bitowa domowa konsola do gier wideo opracowana przez firmy NEC i Hudson Soft i wydana w Japonii w 1994 roku.</text>
+            <text lang="pt,pt-br">O PC-FX é um console de videogame doméstico de 32 bits desenvolvido pela NEC e pela Hudson Soft e lançado no Japão em...</text>
+            <text lang="ru">PC-FX - это 32-битная домашняя игровая консоль, разработанная компаниями NEC и Hudson Soft и выпущенная в Японии...</text>
+            <text lang="sv">PC-FX är en 32-bitars hemkonsol för videospel som utvecklades av både NEC och Hudson Soft och släpptes i Japan 1994.</text>
+            <text lang="zh,zh-cn">PC-FX 是由 NEC 和
+Hudson Soft 共同开发
+的32 位家用视频游戏机，
+于1994 年在日本发布。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>MSX is a standardized home computer architecture, announced by Microsoft and ASCII Corporation on June 16, 1983.</text>
+            <text lang="de">MSX ist eine standardisierte Heimcomputerarchitektur, die von Microsoft und der ASCII Corporation am 16.</text>
+            <text lang="es">MSX es una arquitectura estandarizada de ordenadores domésticos, anunciada por Microsoft y ASCII Corporation el 16 de...</text>
+            <text lang="fr">Le MSX est une architecture d'ordinateur domestique standardisée, annoncée par Microsoft et ASCII Corporation le 16 juin...</text>
+            <text lang="it">MSX è un'architettura standardizzata per home computer, annunciata da Microsoft e ASCII Corporation il 16 giugno 1983.</text>
+            <text lang="ja">MSXは、1983年6月16日
+にマイクロソフトと株式
+会社アスキーによって発
+表された、標準化された
+家庭用コンピュータ...</text>
+            <text lang="ko">MSX는 1983년 6월 16일 Microsoft와 ASCII Corporation이 발표한 표준화된 가정용 컴퓨터 아키텍처입니다.</text>
+            <text lang="pl">MSX to ustandaryzowana architektura komputera domowego, ogłoszona przez Microsoft i ASCII Corporation 16 czerwca 1983...</text>
+            <text lang="pt,pt-br">O MSX é uma arquitetura padronizada de computador doméstico, anunciada pela Microsoft e pela ASCII Corporation em 16 de...</text>
+            <text lang="ru">MSX - это стандартизированная архитектура домашнего компьютера, анонсированная Microsoft и ASCII Corporation 16...</text>
+            <text lang="sv">MSX är en standardiserad arkitektur för hemdatorer som presenterades av Microsoft och ASCII Corporation den 16 juni 1983.</text>
+            <text lang="zh,zh-cn">MSX 是微软和 ASCII
+公司于 1983 年 6 月
+16 日发布的一种标准化
+家用电脑架构。</text>
+        </text>
+    </view>
+</theme>

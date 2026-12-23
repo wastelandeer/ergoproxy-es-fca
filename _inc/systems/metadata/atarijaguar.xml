@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Atari Jaguar is a fifth generation video game console developed and distributed by Atari Corporation.</text>
+            <text lang="de">Der Atari Jaguar ist eine Videospielkonsole der fünften Generation, die von der Atari Corporation entwickelt und...</text>
+            <text lang="es">La Atari Jaguar es una videoconsola de quinta generación desarrollada y distribuida por Atari Corporation.</text>
+            <text lang="fr">L'Atari Jaguar est une console de jeux vidéo de cinquième génération développée et distribuée par Atari Corporation.</text>
+            <text lang="it">L'Atari Jaguar è una console per videogiochi di quinta generazione sviluppata e distribuita da Atari Corporation.</text>
+            <text lang="ja">アタリ・ジャガーは、ア
+タリ社が開発・販売した
+第5世代のビデオゲーム
+機。1993年11月に北米
+で発売され、小売価...</text>
+            <text lang="ko">아타리 재규어는 아타리 코퍼레이션에서 개발 및 유통한 5세대 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Atari Jaguar to konsola do gier wideo piątej generacji opracowana i dystrybuowana przez Atari Corporation.</text>
+            <text lang="pt,pt-br">O Atari Jaguar é um console de videogame de quinta geração desenvolvido e distribuído pela Atari Corporation.</text>
+            <text lang="ru">Atari Jaguar - игровая консоль пятого поколения, разработанная и распространяемая корпорацией Atari.</text>
+            <text lang="sv">Atari Jaguar är en femte generationens videospelskonsol som utvecklades och distribuerades av Atari Corporation.</text>
+            <text lang="zh,zh-cn">雅达利美洲虎是由雅达利
+公司开发和销售的第五代
+视频游戏机。它于 1993
+年 11月在北美发布，零
+售价为249.99 美元。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Future Pinball is a freeware 3D pinball editing and gaming application for Microsoft Windows.</text>
+            <text lang="de">Future Pinball ist eine Freeware-Anwendung zur Bearbeitung und zum Spielen von 3D-Flippern für Microsoft Windows.</text>
+            <text lang="es">Future Pinball es una aplicación gratuita de edición y juego de pinball en 3D para Microsoft Windows.</text>
+            <text lang="fr">Future Pinball est une application gratuite d'édition et de jeu de flipper en 3D pour Microsoft Windows.</text>
+            <text lang="it">Future Pinball è un'applicazione freeware di editing e gioco di flipper 3D per Microsoft Windows.</text>
+            <text lang="ja">Future Pinball は、
+Microsoft Windows用
+のフリーウェアの3Dピ
+ンボール編集・ゲームア
+プリケーションです。</text>
+            <text lang="ko">Future Pinball은 Microsoft Windows용 프리웨어 3D 핀볼 편집 및 게임 애플리케이션입니다.</text>
+            <text lang="pl">Future Pinball to darmowa aplikacja do edycji i gry w pinball 3D dla systemu Microsoft Windows.</text>
+            <text lang="pt,pt-br">O Future Pinball é um aplicativo freeware de edição e jogo de pinball 3D para o Microsoft Windows.</text>
+            <text lang="ru">Future Pinball - это бесплатное приложение для редактирования и игры в 3D пинбол для Microsoft Windows.</text>
+            <text lang="sv">Future Pinball är en freeware-applikation för redigering och spelande av 3D-flipperspel för Microsoft Windows.</text>
+            <text lang="zh,zh-cn">Future Pinball是一款
+适用于 Microsoft
+Windows的免费 3D 弹
+球编辑和游戏应用程序。</text>
+        </text>
+    </view>
+</theme>

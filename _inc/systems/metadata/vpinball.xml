@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Visual Pinball is a freeware and source available video game engine for pinball tables and similar games such as pachinko...</text>
+            <text lang="de">Visual Pinball ist eine Freeware und quelloffene Videospiel-Engine für Flippertische und ähnliche Spiele wie...</text>
+            <text lang="es">Visual Pinball es un motor de videojuegos gratuito y de código fuente disponible para mesas de pinball y juegos...</text>
+            <text lang="fr">Visual Pinball est un moteur de jeu vidéo gratuit et disponible à l'origine pour les tables de flipper et les jeux...</text>
+            <text lang="it">Visual Pinball è un motore di videogiochi freeware e disponibile alla fonte per tavoli da flipper e giochi simili, come...</text>
+            <text lang="ja">Visual Pinballは、ピ
+ンボール台やパチンコ台
+のような類似ゲーム用の、
+フリーウェアでソースが
+利用可能なビデオゲ...</text>
+            <text lang="ko">비주얼 핀볼은 핀볼 테이블 및 파친코 머신과 같은 유사 게임용 프리웨어 및 소스로 제공되는 비디오 게임 엔진입니다.</text>
+            <text lang="pl">Visual Pinball to darmowy i dostępny na licencji source silnik gier wideo dla stołów do pinballa i podobnych gier, takich...</text>
+            <text lang="pt,pt-br">O Visual Pinball é um mecanismo de videogame gratuito e de código-fonte disponível para mesas de pinball e jogos...</text>
+            <text lang="ru">Visual Pinball - это свободно распространяемый видеоигровой движок для пинбольных столов и подобных игр, таких...</text>
+            <text lang="sv">Visual Pinball är en freeware och källkodstillgänglig videospelmotor för flipperspel och liknande spel som t.ex.</text>
+            <text lang="zh,zh-cn">Visual Pinball 是一
+款免费软件，可用于弹球
+台和弹珠机等类似游戏的
+视频游戏引擎。它包括桌
+面编辑器和模拟器本...</text>
+        </text>
+    </view>
+</theme>

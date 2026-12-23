@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Commodore VIC-20 is an 8-bit home computer that was sold by Commodore Business Machines.</text>
+            <text lang="de">Der Commodore VIC-20 ist ein 8-Bit-Heimcomputer, der von Commodore Business Machines verkauft wurde.</text>
+            <text lang="es">El Commodore VIC-20 es un ordenador doméstico de 8 bits comercializado por Commodore Business Machines.</text>
+            <text lang="fr">Le Commodore VIC-20 est un ordinateur domestique 8 bits vendu par Commodore Business Machines.</text>
+            <text lang="it">Il Commodore VIC-20 è un home computer a 8 bit venduto da Commodore Business Machines.</text>
+            <text lang="ja">コモドールVIC-20は、
+コモドール・ビジネス・
+マシーンズが販売してい
+た8ビットの家庭用コン
+ピュータである。</text>
+            <text lang="ko">Commodore VIC-20은 Commodore Business Machines에서 판매한 8비트 가정용 컴퓨터입니다.</text>
+            <text lang="pl">Commodore VIC-20 to 8-bitowy komputer domowy sprzedawany przez Commodore Business Machines.</text>
+            <text lang="pt,pt-br">O Commodore VIC-20 é um computador doméstico de 8 bits vendido pela Commodore Business Machines.</text>
+            <text lang="ru">Commodore VIC-20 - это 8-битный домашний компьютер, который продавался компанией Commodore Business Machines.</text>
+            <text lang="sv">Commodore VIC-20 är en 8-bitars hemdator som såldes av Commodore Business Machines.</text>
+            <text lang="zh,zh-cn">Commodore VIC-20是
+Commodore
+BusinessMachines 销
+售的一款 8位家用电脑。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Acorn Electron was a lower-cost alternative to the BBC Micro educational/home computer, also developed by Acorn...</text>
+            <text lang="de">Der Acorn Electron war eine preisgünstige Alternative zum BBC Micro, der ebenfalls von Acorn Computers Ltd. entwickelt...</text>
+            <text lang="es">El Acorn Electron era una alternativa de menor coste al ordenador educativo/doméstico BBC Micro, también desarrollado por...</text>
+            <text lang="fr">L'Acorn Electron était une alternative moins coûteuse à l'ordinateur éducatif/domestique BBC Micro, également développé...</text>
+            <text lang="it">L'Acorn Electron era un'alternativa a basso costo al computer educativo/casa BBC Micro, anch'esso sviluppato da Acorn...</text>
+            <text lang="ja">エイコーン・エレクトロ
+ンは、同じくエイコーン・
+コンピュータ社によって
+開発された教育用/家庭
+用コンピュータBBC...</text>
+            <text lang="ko">도토리 일렉트론은 BBC 마이크로 교육용/가정용 컴퓨터의 저가형 대안으로, Acorn Computers Ltd에서 개발하여 더 비싼 컴퓨터의 많은...</text>
+            <text lang="pl">Acorn Electron był tańszą alternatywą dla edukacyjnego/domowego komputera BBC Micro, również opracowanego przez Acorn...</text>
+            <text lang="pt,pt-br">O Acorn Electron foi uma alternativa de baixo custo ao computador educacional/doméstico BBC Micro, também desenvolvido...</text>
+            <text lang="ru">Acorn Electron был недорогой альтернативой учебному/домашнему компьютеру BBC Micro, также разработанному Acorn...</text>
+            <text lang="sv">Acorn Electron var ett billigare alternativ till BBC Micro, även den utvecklad av Acorn Computers Ltd, för att erbjuda...</text>
+            <text lang="zh,zh-cn">Acorn Electron是
+BBCMicro 教育/家用电
+脑的低成本替代产品，也
+是由Acorn 计算机有限
+公司开发的，它提供...</text>
+        </text>
+    </view>
+</theme>

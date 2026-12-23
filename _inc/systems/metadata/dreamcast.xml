@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Dreamcast is a home video game console released by Sega on November 27, 1998 in Japan, September 9, 1999 in North...</text>
+            <text lang="de">Die Dreamcast ist eine Videospielkonsole, die von Sega am 27. November 1998 in Japan, am 9. September 1999 in Nordamerika...</text>
+            <text lang="es">La Dreamcast es una videoconsola doméstica lanzada por Sega el 27 de noviembre de 1998 en Japón, el 9 de septiembre de...</text>
+            <text lang="fr">La Dreamcast est une console de jeux vidéo de salon commercialisée par Sega le 27 novembre 1998 au Japon, le 9 septembre...</text>
+            <text lang="it">Il Dreamcast è una console per videogiochi domestica rilasciata da Sega il 27 novembre 1998 in Giappone, il 9 settembre...</text>
+            <text lang="ja">ドリームキャストは、日
+本では1998年11月27日、
+北米では1999年9月9日、
+ヨーロッパでは1999年
+10月14日にセガか...</text>
+            <text lang="ko">드림캐스트는 세가에서 1998년 11월 27일 일본, 1999년 9월 9일 북미, 1999년 10월 14일 유럽에 출시한 가정용 비디오 게임 콘솔입니다...</text>
+            <text lang="pl">Dreamcast to domowa konsola do gier wideo wydana przez firmę Sega 27 listopada 1998 roku w Japonii, 9 września 1999 roku...</text>
+            <text lang="pt,pt-br">O Dreamcast é um console de videogame doméstico lançado pela Sega em 27 de novembro de 1998 no Japão, em 9 de setembro de...</text>
+            <text lang="ru">Dreamcast - домашняя игровая приставка, выпущенная компанией Sega 27 ноября 1998 года в Японии, 9 сентября 1999...</text>
+            <text lang="sv">Dreamcast är en hemkonsol för videospel som släpptes av Sega den 27 november 1998 i Japan, den 9 september 1999 i...</text>
+            <text lang="zh,zh-cn">Dreamcast 是世嘉公司
+于1998 年 11 月 27
+日在日本、1999 年 9
+月 9 日在北美、1999
+年 10 月 14日在欧...</text>
+        </text>
+    </view>
+</theme>

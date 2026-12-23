@@ -1,0 +1,25 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Atomiswave is a custom arcade system board and cabinet from Sammy Corporation.</text>
+            <text lang="de">Das Atomiswave ist ein maßgeschneidertes Arcade-System-Board und -Gehäuse der Sammy Corporation.</text>
+            <text lang="es">El Atomiswave es un sistema arcade personalizado de Sammy Corporation. Se basa en la placa del sistema NAOMI de Sega.</text>
+            <text lang="fr">L'Atomiswave est un système d'arcade personnalisé de Sammy Corporation. Il est basé sur la carte système NAOMI de Sega.</text>
+            <text lang="it">Atomiswave è una scheda e un cabinet per sistemi arcade personalizzati di Sammy Corporation.</text>
+            <text lang="ja">アトミスウェーブは、サ
+ミー株式会社のカスタム
+アーケードシステムボー
+ドとキャビネットである。</text>
+            <text lang="ko">아토미스웨이브는 Sammy Corporation의 맞춤형 아케이드 시스템 보드 및 캐비닛입니다.</text>
+            <text lang="pl">Atomiswave to niestandardowa płyta i obudowa systemu arcade od Sammy Corporation.</text>
+            <text lang="pt,pt-br">O Atomiswave é uma placa e um gabinete de sistema de arcade personalizados da Sammy Corporation.</text>
+            <text lang="ru">Atomiswave - это пользовательская плата и корпус для аркадной системы от Sammy Corporation.</text>
+            <text lang="sv">Atomiswave är ett specialtillverkat arkadsystemkort och skåp från Sammy Corporation.</text>
+            <text lang="zh,zh-cn">Atomiswave 是 Sammy
+公司定制的街机系统板和
+机箱。它以世嘉的
+NAOMI 系统板为基础。</text>
+        </text>
+    </view>
+</theme>

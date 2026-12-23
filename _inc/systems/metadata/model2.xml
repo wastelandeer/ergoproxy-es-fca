@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Sega Model 2 is an arcade system board originally debuted by Sega in 1993 as a successor to the Sega Model 1 board.</text>
+            <text lang="de">Das Sega Model 2 ist eine Spielhallen-Systemplatine, die 1993 von Sega als Nachfolger des Sega Model 1 vorgestellt wurde.</text>
+            <text lang="es">La Sega Model 2 es una placa de sistema arcade originalmente debutada por Sega en 1993 como sucesora de la Sega Model 1....</text>
+            <text lang="fr">Le Sega Model 2 est une carte de système d'arcade lancée par Sega en 1993 pour succéder à la carte Sega Model 1. Il...</text>
+            <text lang="it">Il Sega Model 2 è una scheda di sistema arcade originariamente presentata da Sega nel 1993 come successore della scheda...</text>
+            <text lang="ja">セガ・モデル2は、セガ・
+モデル1の後継機として
+1993年にセガからデビ
+ューしたアーケードシス
+テム基板である。</text>
+            <text lang="ko">세가 모델 2는 1993년 세가에서 세가 모델 1 보드의 후속작으로 처음 선보인 아케이드 시스템 보드입니다.</text>
+            <text lang="pl">Sega Model 2 to zręcznościowa konsola systemowa zadebiutowana przez firmę Sega w 1993 roku jako następca konsoli Sega...</text>
+            <text lang="pt,pt-br">O Sega Model 2 é uma placa de sistema de arcade originalmente lançada pela Sega em 1993 como sucessora da placa Sega...</text>
+            <text lang="ru">Sega Model 2 - это системная плата для аркадных игр, дебютировавшая в 1993 году в качестве преемника платы Sega...</text>
+            <text lang="sv">Sega Model 2 är ett arkadsystemkort som ursprungligen lanserades av Sega 1993 som en efterföljare till Sega Model...</text>
+            <text lang="zh,zh-cn">世嘉 Model 2 是世嘉
+公司于 1993 年首次推
+出的一款街机系统板卡，
+是世嘉Model 1 板卡的
+后续产品。</text>
+        </text>
+    </view>
+</theme>

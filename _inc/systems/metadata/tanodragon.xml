@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Dragon 32 and Dragon 64 are home computers that were built in the 1980s.</text>
+            <text lang="de">Der Dragon 32 und der Dragon 64 sind Heimcomputer, die in den 1980er Jahren gebaut wurden.</text>
+            <text lang="es">Los Dragon 32 y Dragon 64 son ordenadores domésticos fabricados en la década de 1980.</text>
+            <text lang="fr">Le Dragon 32 et le Dragon 64 sont des ordinateurs domestiques construits dans les années 1980.</text>
+            <text lang="it">Il Dragon 32 e il Dragon 64 sono home computer costruiti negli anni '80. I Dragon sono molto simili al TRS-80 Color...</text>
+            <text lang="ja">ドラゴン32とドラゴン
+64は1980年代に作られ
+た家庭用コンピュータで
+ある。ドラゴンは
+TRS-80カラーコン...</text>
+            <text lang="ko">드래곤 32와 드래곤 64는 1980년대에 제작된 가정용 컴퓨터입니다. 드래곤은 TRS-80 컬러 컴퓨터와 매우 유사하며, 처음에는 웨일즈 스...</text>
+            <text lang="pl">Dragon 32 i Dragon 64 to komputery domowe, które powstały w latach 80-tych.</text>
+            <text lang="pt,pt-br">O Dragon 32 e o Dragon 64 são computadores domésticos criados na década de 1980.</text>
+            <text lang="ru">Dragon 32 и Dragon 64 - это домашние компьютеры, созданные в 1980-х годах.</text>
+            <text lang="sv">Dragon 32 och Dragon 64 är hemdatorer som byggdes på 1980-talet. De är mycket lika TRS-80 Color Computer och tillverkades...</text>
+            <text lang="zh,zh-cn">Dragon 32 和 Dragon
+64是 20 世纪 80 年代
+制造的家用电脑。
+Dragon 32 和Dragon
+64 与 TRS-80 彩...</text>
+        </text>
+    </view>
+</theme>

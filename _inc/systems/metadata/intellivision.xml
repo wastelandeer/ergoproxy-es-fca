@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Mattel Intellivision is a second generation home video game console developed and distributed by Mattel Electronics.</text>
+            <text lang="de">Das Mattel Intellivision ist eine Heimvideospielkonsole der zweiten Generation, die von Mattel Electronics entwickelt und...</text>
+            <text lang="es">La Mattel Intellivision es una videoconsola doméstica de segunda generación desarrollada y distribuida por Mattel...</text>
+            <text lang="fr">La Mattel Intellivision est une console de jeux vidéo de salon de deuxième génération développée et distribuée par Mattel...</text>
+            <text lang="it">Il Mattel Intellivision è una console per videogiochi domestici di seconda generazione sviluppata e distribuita da Mattel...</text>
+            <text lang="ja">マテル・インテリビジョ
+ンは、マテル・エレクト
+ロニクスが開発・販売し
+た第2世代の家庭用ビデ
+オゲーム機である。</text>
+            <text lang="ko">마텔 인텔리비전은 마텔 일렉트로닉스에서 개발 및 유통한 2세대 가정용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Mattel Intellivision to domowa konsola do gier wideo drugiej generacji opracowana i dystrybuowana przez Mattel...</text>
+            <text lang="pt,pt-br">O Mattel Intellivision é um console de videogame doméstico de segunda geração desenvolvido e distribuído pela Mattel...</text>
+            <text lang="ru">Mattel Intellivision - это домашняя игровая приставка второго поколения, разработанная и распространяемая...</text>
+            <text lang="sv">Mattel Intellivision är en andra generationens videospelskonsol för hemmabruk som utvecklades och distribuerades av...</text>
+            <text lang="zh,zh-cn">美泰 Intellivision
+是美泰电子公司开发和销
+售的第二代家用视频游戏
+机。它于1979 年夏季在
+北美发布，零售价为...</text>
+        </text>
+    </view>
+</theme>

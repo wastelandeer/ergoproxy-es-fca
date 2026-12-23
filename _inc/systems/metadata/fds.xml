@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Family Computer Disk System, sometimes shortened as the Famicom Disk System or simply the Disk System, and...</text>
+            <text lang="de">Das Family Computer Disk System, manchmal auch als Famicom Disk System oder einfach als Disk System abgekürzt und mit FDS...</text>
+            <text lang="es">El Family Computer Disk System, a veces abreviado como Famicom Disk System o simplemente Disk System, y abreviado como...</text>
+            <text lang="fr">Le Family Computer Disk System, parfois abrégé en Famicom Disk System ou simplement Disk System, et abrégé en FDS ou FCD...</text>
+            <text lang="it">Il Family Computer Disk System, talvolta abbreviato in Famicom Disk System o semplicemente Disk System e abbreviato in...</text>
+            <text lang="ja">ファミリーコンピュータ
+ディスクシステムは、
+1986年2月21日に日本で
+発売された任天堂の家庭
+用ゲーム機「ファミ...</text>
+            <text lang="ko">패미컴 디스크 시스템 또는 간단히 디스크 시스템으로 줄여서 FDS 또는 FCD로 약칭하기도 하는 패밀리 컴퓨터 디스크 시스템은 1986년...</text>
+            <text lang="pl">Family Computer Disk System, czasami skracany jako Famicom Disk System lub po prostu Disk System, a w skrócie FDS lub...</text>
+            <text lang="pt,pt-br">O Family Computer Disk System, às vezes abreviado como Famicom Disk System ou simplesmente Disk System, e abreviado como...</text>
+            <text lang="ru">Family Computer Disk System, иногда сокращенно называемая Famicom Disk System или просто Disk System, а также...</text>
+            <text lang="sv">Family Computer Disk System, ibland förkortat Famicom Disk System eller bara Disk System, och förkortat FDS eller FCD, är...</text>
+            <text lang="zh,zh-cn">家庭电脑磁盘系统，有时
+简称为 "Famicom
+DiskSystem "或 "
+DiskSystem"，缩写为
+"FDS "或 "FCD"...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The X1, sometimes called the Sharp X1, is a series of home computers released by Sharp Corporation from 1982 to 1988.</text>
+            <text lang="de">Der X1, manchmal auch Sharp X1 genannt, ist eine Serie von Heimcomputern, die von 1982 bis 1988 von der Sharp Corporation...</text>
+            <text lang="es">El X1, a veces llamado Sharp X1, es una serie de ordenadores domésticos lanzados por Sharp Corporation entre 1982 y 1988.</text>
+            <text lang="fr">Le X1, parfois appelé Sharp X1, est une série d'ordinateurs domestiques commercialisés par Sharp Corporation de 1982 à...</text>
+            <text lang="it">L'X1, talvolta chiamato Sharp X1, è una serie di home computer rilasciati da Sharp Corporation dal 1982 al 1988.</text>
+            <text lang="ja">X1は、シャープX1と呼
+ばれることもある、シャー
+プ株式会社が1982年か
+ら1988年にかけて発売
+した家庭用コンピュ...</text>
+            <text lang="ko">샤프 X1은 1982년부터 1988년까지 샤프에서 출시한 가정용 컴퓨터 시리즈로, 샤프 X1이라고도 불립니다.</text>
+            <text lang="pl">X1, czasami nazywany Sharp X1, to seria komputerów domowych wydanych przez Sharp Corporation w latach 1982-1988.</text>
+            <text lang="pt,pt-br">O X1, às vezes chamado de Sharp X1, é uma série de computadores domésticos lançados pela Sharp Corporation de 1982 a...</text>
+            <text lang="ru">X1, иногда называемый Sharp X1, - серия домашних компьютеров, выпущенных корпорацией Sharp с 1982 по 1988 год.</text>
+            <text lang="sv">X1, ibland kallad Sharp X1, är en serie hemdatorer som släpptes av Sharp Corporation mellan 1982 och 1988.</text>
+            <text lang="zh,zh-cn">X1，有时也称为夏普 X1，
+是夏普公司于 1982 年
+至1988 年间推出的一系
+列家用电脑。它基于
+Z80 CPU。</text>
+        </text>
+    </view>
+</theme>

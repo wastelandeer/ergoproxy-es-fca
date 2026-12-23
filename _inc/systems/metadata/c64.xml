@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Commodore 64 is an 8-bit home computer introduced in January 1982 by Commodore International.</text>
+            <text lang="de">Der Commodore 64 ist ein 8-Bit-Heimcomputer, der im Januar 1982 von Commodore International eingeführt wurde.</text>
+            <text lang="es">El Commodore 64 es un ordenador doméstico de 8 bits presentado en enero de 1982 por Commodore International.</text>
+            <text lang="fr">Le Commodore 64 est un ordinateur domestique 8 bits lancé en janvier 1982 par Commodore International.</text>
+            <text lang="it">Il Commodore 64 è un home computer a 8 bit introdotto nel gennaio 1982 da Commodore International.</text>
+            <text lang="ja">コモドール64は、コモ
+ドールインターナショナ
+ルが1982年1月に発売し
+た8ビットの家庭用コン
+ピューターである。</text>
+            <text lang="ko">코머도어 64는 1982년 1월 코머도어 인터내셔널에서 출시한 8비트 가정용 컴퓨터입니다.</text>
+            <text lang="pl">Commodore 64 to 8-bitowy komputer domowy wprowadzony na rynek w styczniu 1982 roku przez firmę Commodore International.</text>
+            <text lang="pt,pt-br">O Commodore 64 é um computador doméstico de 8 bits lançado em janeiro de 1982 pela Commodore International.</text>
+            <text lang="ru">Commodore 64 - 8-битный домашний компьютер, представленный в январе 1982 года компанией Commodore International.</text>
+            <text lang="sv">Commodore 64 är en 8-bitars hemdator som introducerades i januari 1982 av Commodore International.</text>
+            <text lang="zh,zh-cn">准将 64 是准将国际公
+司于1982 年 1 月推出
+的一款8 位家用电脑。
+它被列入吉尼斯世界纪录，
+是有史以来销量最高...</text>
+        </text>
+    </view>
+</theme>

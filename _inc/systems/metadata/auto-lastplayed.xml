@@ -1,0 +1,21 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>View your recently played games across the entire library.</text>
+            <text lang="de">Zeigen Sie Ihre zuletzt gespielten Spiele in der gesamten Bibliothek an.</text>
+            <text lang="es">Consulta los juegos que has jugado recientemente en toda la biblioteca.</text>
+            <text lang="fr">Affichez vos jeux récents dans l'ensemble de la bibliothèque.</text>
+            <text lang="it">Visualizzare i giochi giocati di recente nell'intera libreria.</text>
+            <text lang="ja">最近プレイしたゲームを
+ライブラリ全体で表示。</text>
+            <text lang="ko">전체 라이브러리에서 최근에 플레이한 게임을 확인합니다.</text>
+            <text lang="pl">Wyświetlanie ostatnio granych gier w całej bibliotece.</text>
+            <text lang="pt,pt-br">Veja seus jogos jogados recentemente em toda a biblioteca.</text>
+            <text lang="ru">Просматривайте недавно сыгранные игры во всей библиотеке.</text>
+            <text lang="sv">Visa dina senast spelade spel i hela biblioteket.</text>
+            <text lang="zh,zh-cn">在整个游戏库中查看最近
+玩过的游戏。</text>
+        </text>
+    </view>
+</theme>

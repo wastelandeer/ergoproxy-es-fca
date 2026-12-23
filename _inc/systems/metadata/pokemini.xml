@@ -1,0 +1,25 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Pokémon Mini is a handheld game console that was designed and manufactured by Nintendo and themed around the Pokémon...</text>
+            <text lang="de">Pokémon Mini ist eine tragbare Spielkonsole, die von Nintendo entwickelt und hergestellt wurde und sich an der...</text>
+            <text lang="es">La Pokémon Mini es una videoconsola portátil diseñada y fabricada por Nintendo en torno a la franquicia Pokémon.</text>
+            <text lang="fr">La Pokémon Mini est une console de jeu portable conçue et fabriquée par Nintendo sur le thème de la franchise médiatique...</text>
+            <text lang="it">Pokémon Mini è una console portatile progettata e prodotta da Nintendo e incentrata sul franchise mediatico dei Pokémon.</text>
+            <text lang="ja">ポケモンミニは、任天堂
+が企画・製造した、ポケ
+モンをテーマにした携帯
+ゲーム機である。</text>
+            <text lang="ko">포켓몬 미니는 닌텐도에서 설계 및 제조한 포켓몬스터 미디어 프랜차이즈를 테마로 한 휴대용 게임 콘솔입니다.</text>
+            <text lang="pl">Pokémon Mini to przenośna konsola do gier, która została zaprojektowana i wyprodukowana przez Nintendo i jest związana z...</text>
+            <text lang="pt,pt-br">O Pokémon Mini é um console de jogos portátil projetado e fabricado pela Nintendo e tem como tema a franquia de mídia...</text>
+            <text lang="ru">Pokémon Mini - портативная игровая приставка, разработанная и выпущенная компанией Nintendo по мотивам...</text>
+            <text lang="sv">Pokémon Mini är en handhållen spelkonsol som designades och tillverkades av Nintendo och vars tema är...</text>
+            <text lang="zh,zh-cn">Pokémon Mini 是任天
+堂设计和制造的一款掌上
+游戏机，以 Pokémon
+媒体特许经营为主题。</text>
+        </text>
+    </view>
+</theme>

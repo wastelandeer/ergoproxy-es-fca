@@ -1,0 +1,33 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <variables>
+        <artController>fbneo</artController>
+        <artFanartLeft>fbneo</artFanartLeft>
+        <artFanartRight>fbneo</artFanartRight>
+        <artLogo>fbneo</artLogo>
+        <artLogoColor>fbneo</artLogoColor>
+    </variables>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>FinalBurn Neo is a Multiple Arcade Emulator most popular for emulating Neo-Geo, Capcom, Konami, and Cave games.</text>
+            <text lang="de">FinalBurn Neo ist ein Multiple-Arcade-Emulator, der sich vor allem für die Emulation von Neo-Geo, Capcom, Konami und...</text>
+            <text lang="es">FinalBurn Neo es un Emulador Arcade Múltiple más popular para emular juegos de Neo-Geo, Capcom, Konami y Cave.</text>
+            <text lang="fr">FinalBurn Neo est un émulateur d'arcade multiple très populaire pour émuler les jeux Neo-Geo, Capcom, Konami et Cave.</text>
+            <text lang="it">FinalBurn Neo è un emulatore arcade multiplo molto popolare per l'emulazione di giochi Neo-Geo, Capcom, Konami e Cave.</text>
+            <text lang="ja">FinalBurn Neoは、ネ
+オジオ、カプコン、コナ
+ミ、ケイブのゲームをエ
+ミュレートするために最
+も人気のあるマルチ...</text>
+            <text lang="ko">파이널번 네오는 네오지오, 캡콤, 코나미, 케이브 게임을 에뮬레이션하는 데 가장 많이 사용되는 멀티 아케이드 에뮬레이터입니다.</text>
+            <text lang="pl">FinalBurn Neo to emulator wielu gier zręcznościowych, najbardziej popularny do emulacji gier Neo-Geo, Capcom, Konami i...</text>
+            <text lang="pt,pt-br">O FinalBurn Neo é um emulador de arcade múltiplo mais popular para emular jogos Neo-Geo, Capcom, Konami e Cave.</text>
+            <text lang="ru">FinalBurn Neo - множественный эмулятор аркад, наиболее популярный для эмуляции игр Neo-Geo, Capcom, Konami и...</text>
+            <text lang="sv">FinalBurn Neo är en Multiple Arcade Emulator som är mest populär för emulering av Neo-Geo-, Capcom-, Konami- och...</text>
+            <text lang="zh,zh-cn">FinalBurn Neo 是一款
+多街机模拟器，最常用于
+模拟Neo-Geo、Capcom、
+Konami 和 Cave 游戏。</text>
+        </text>
+    </view>
+</theme>

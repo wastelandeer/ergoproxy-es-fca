@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Game &amp; Watch brand is a series of handheld electronic games developed, manufactured, released and marketed by...</text>
+            <text lang="de">Die Marke Game &amp; Watch ist eine Reihe von elektronischen Handheld-Spielen, die von 1980 bis 1991 von Nintendo entwickelt...</text>
+            <text lang="es">La marca Game &amp; Watch es una serie de juegos electrónicos portátiles desarrollados, fabricados, lanzados y...</text>
+            <text lang="fr">La marque Game &amp; Watch est une série de jeux électroniques portables développés, fabriqués, commercialisés et mis en...</text>
+            <text lang="it">Il marchio Game &amp; Watch è una serie di giochi elettronici portatili sviluppati, prodotti, distribuiti e commercializzati...</text>
+            <text lang="ja">ゲーム＆ウォッチブラン
+ドは、1980年から1991
+年まで任天堂が開発、製
+造、発売、販売した携帯
+型電子ゲームのシリ...</text>
+            <text lang="ko">게임 &amp; 워치 브랜드는 1980년부터 1991년까지 닌텐도에서 개발, 제조, 출시 및 판매한 휴대용 전자 게임기 시리즈입니다.</text>
+            <text lang="pl">Marka Game &amp; Watch to seria przenośnych gier elektronicznych opracowanych, wyprodukowanych, wydanych i sprzedawanych...</text>
+            <text lang="pt,pt-br">A marca Game &amp; Watch é uma série de jogos eletrônicos portáteis desenvolvidos, fabricados, lançados e comercializados...</text>
+            <text lang="ru">Game &amp; Watch - серия портативных электронных игр, разработанных, произведенных, выпущенных и проданных...</text>
+            <text lang="sv">Varumärket Game &amp; Watch är en serie handhållna elektroniska spel som utvecklades, tillverkades, släpptes och...</text>
+            <text lang="zh,zh-cn">Game &amp; Watch 品牌是
+任天堂于 1980 年至
+1991 年间开发、制造、
+发行和销售的一系列掌上
+电子游戏。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Gamate, known as 超級小子 in Taiwan and 超级神童 in China, is a handheld game console manufactured by Bit Corporation...</text>
+            <text lang="de">Der Gamate, bekannt als 超級小子 in Taiwan und 超级神童 in China, ist eine Handheld-Spielkonsole, die in den frühen...</text>
+            <text lang="es">La Gamate, conocida como 超級小子 en Taiwán y 超级神童 en China, es una videoconsola portátil fabricada por Bit...</text>
+            <text lang="fr">Le Gamate, connu sous le nom de 超級小子 à Taïwan et 超级神童 en Chine, est une console de jeu portable fabriquée par Bit...</text>
+            <text lang="it">Il Gamate, noto come 超級小子 a Taiwan e 超级神童 in Cina, è una console portatile per videogiochi prodotta da Bit...</text>
+            <text lang="ja">Gamateは、台湾では超
+級小子、中国では超级神
+童として知られている：
+台湾では「超級小児」、
+中国では「超神童」...</text>
+            <text lang="ko">대만에서는 超級小子, 중국에서는 超级神童는 1990년대 초 비트 코퍼레이션에서 제조한 휴대용 게임 콘솔로 호주, 유럽 일부 지역, 아시...</text>
+            <text lang="pl">Gamate, znana jako 超級小子 na Tajwanie i 超级神童 w Chinach, to przenośna konsola do gier wyprodukowana przez Bit...</text>
+            <text lang="pt,pt-br">O Gamate, conhecido como 超級小子 em Taiwan e 超级神童 na China, é um console de jogos portátil fabricado pela Bit...</text>
+            <text lang="ru">Gamate, известная как 超級小子 на Тайване и 超级神童 в Китае - портативная игровая консоль, произведенная...</text>
+            <text lang="sv">Gamate, känd som 超級小子 i Taiwan och 超级神童 i Kina, är en handhållen spelkonsol som tillverkades av Bit Corporation i...</text>
+            <text lang="zh,zh-cn">Gamate 在台湾被称为
+"超級小子"，在中国被
+称为 "超级神童"：超级
+神童是Bit
+Corporation 在 2...</text>
+        </text>
+    </view>
+</theme>

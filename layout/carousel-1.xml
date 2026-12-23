@@ -1,0 +1,21 @@
+<theme>
+    <formatVersion>6</formatVersion>
+
+    <view name="grid">
+        <imagegrid name="gamegrid">
+            <autoLayout>7 1</autoLayout>
+            <autoLayoutSelectedZoom>1.5</autoLayoutSelectedZoom>
+            <margin>${carousel1Margin}</margin>
+            <padding>${carousel1Padding}</padding>
+        </imagegrid>
+
+        <image name="box-overlay" extra="true">
+            <pos>${play1Pos}</pos>
+        </image>
+
+        <text name="md_description">
+            <pos>${description1Pos}</pos>
+            <size>${description1Size}</size>
+        </text>
+    </view>
+</theme>

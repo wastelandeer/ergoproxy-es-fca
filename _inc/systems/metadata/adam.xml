@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Coleco Adam is a home computer and expansion device for the ColecoVision by American toy and video game manufacturer...</text>
+            <text lang="de">Der Coleco Adam ist ein Heimcomputer und Erweiterungsgerät für das ColecoVision des amerikanischen Spielzeug- und...</text>
+            <text lang="es">El Coleco Adam es un ordenador doméstico y un dispositivo de expansión para la ColecoVision del fabricante estadounidense...</text>
+            <text lang="fr">Le Coleco Adam est un ordinateur domestique et un dispositif d'extension pour la ColecoVision du fabricant américain de...</text>
+            <text lang="it">Il Coleco Adam è un home computer e un dispositivo di espansione per il ColecoVision del produttore americano di...</text>
+            <text lang="ja">Coleco Adamは、アメ
+リカの玩具・ビデオゲー
+ムメーカーColecoによ
+るColecoVision用の家
+庭用コンピュータお...</text>
+            <text lang="ko">콜코 아담은 미국 장난감 및 비디오 게임 제조업체인 콜코의 콜코비전용 가정용 컴퓨터이자 확장 장치입니다.</text>
+            <text lang="pl">Coleco Adam to komputer domowy i urządzenie rozszerzające dla ColecoVision amerykańskiego producenta zabawek i gier wideo...</text>
+            <text lang="pt,pt-br">O Coleco Adam é um computador doméstico e dispositivo de expansão para o ColecoVision do fabricante americano de...</text>
+            <text lang="ru">Coleco Adam - это домашний компьютер и устройство расширения для консоли ColecoVision от американского...</text>
+            <text lang="sv">Coleco Adam är en hemdator och expansionsenhet för ColecoVision från den amerikanska leksaks- och videospeltillverkaren...</text>
+            <text lang="zh,zh-cn">Coleco Adam 是美国玩
+具和视频游戏制造商
+Coleco推出的一款家用
+电脑和ColecoVision
+的扩展设备。</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Atari 7800 Pro System, commonly known as the Atari 7800, is a third generation video game console developed and...</text>
+            <text lang="de">Das Atari 7800 Pro System, allgemein bekannt als Atari 7800, ist eine Videospielkonsole der dritten Generation, die von...</text>
+            <text lang="es">La Atari 7800 Pro System, comúnmente conocida como Atari 7800, es una videoconsola de tercera generación desarrollada y...</text>
+            <text lang="fr">L'Atari 7800 Pro System, communément appelé Atari 7800, est une console de jeux vidéo de troisième génération développée...</text>
+            <text lang="it">L'Atari 7800 Pro System, comunemente noto come Atari 7800, è una console per videogiochi di terza generazione sviluppata...</text>
+            <text lang="ja">アタリ7800プロシステ
+ム、通称アタリ7800は、
+アタリ社が開発・販売し
+た第3世代のビデオゲー
+ム機です。</text>
+            <text lang="ko">아타리 7800 프로 시스템은 일반적으로 아타리 7800으로 알려진 3세대 비디오 게임 콘솔로, 아타리 코퍼레이션에서 개발 및 배포한 제...</text>
+            <text lang="pl">Atari 7800 Pro System, powszechnie znany jako Atari 7800, to konsola do gier wideo trzeciej generacji opracowana i...</text>
+            <text lang="pt,pt-br">O Atari 7800 Pro System, comumente conhecido como Atari 7800, é um console de videogame de terceira geração desenvolvido...</text>
+            <text lang="ru">Atari 7800 Pro System, широко известная как Atari 7800, - игровая консоль третьего поколения, разработанная и...</text>
+            <text lang="sv">Atari 7800 Pro System, allmänt känt som Atari 7800, är en tredje generationens videospelskonsol som utvecklades och...</text>
+            <text lang="zh,zh-cn">雅达利 7800 Pro 系统，
+俗称雅达利 7800，是雅
+达利公司开发和销售的第
+三代视频游戏机。</text>
+        </text>
+    </view>
+</theme>

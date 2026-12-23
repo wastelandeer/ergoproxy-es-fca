@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>While arcade boards have traditionally been custom designs, there have been a number of systems that were instead based...</text>
+            <text lang="de">Während Arcade-Boards traditionell individuell gestaltet wurden, gab es eine Reihe von Systemen, die stattdessen auf...</text>
+            <text lang="es">Aunque los tableros arcade han sido tradicionalmente diseños personalizados, ha habido una serie de sistemas basados en...</text>
+            <text lang="fr">Alors que les bornes d'arcade sont traditionnellement conçues sur mesure, un certain nombre de systèmes ont été basés sur...</text>
+            <text lang="it">Sebbene i tabelloni arcade siano stati tradizionalmente progettati su misura, sono stati realizzati diversi sistemi...</text>
+            <text lang="ja">アーケードボードは伝統
+的にカスタムデザインで
+あったが、代わりに家庭
+用ゲーム機のプラットフ
+ォームをベースにし...</text>
+            <text lang="ko">아케이드 보드는 전통적으로 맞춤형 디자인이었지만, 가정용 콘솔 플랫폼을 기반으로 한 시스템도 다수 존재했습니다.</text>
+            <text lang="pl">Podczas gdy deski arcade tradycyjnie były niestandardowymi projektami, istniało wiele systemów, które zamiast tego były...</text>
+            <text lang="pt,pt-br">Embora as placas de fliperama tenham sido tradicionalmente projetadas de forma personalizada, houve uma série de sistemas...</text>
+            <text lang="ru">Хотя аркадные платы традиционно создавались по индивидуальному заказу, было создано несколько систем...</text>
+            <text lang="sv">Även om arkadbrädor traditionellt har varit specialdesignade har det funnits ett antal system som istället baserats på...</text>
+            <text lang="zh,zh-cn">虽然街机板传统上都是定
+制设计，但也有一些系统
+是基于家用游戏机平台的。
+第一款此类游戏机是任天
+堂 VS.系统，基于...</text>
+        </text>
+    </view>
+</theme>

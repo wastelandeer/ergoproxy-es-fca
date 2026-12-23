@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Fairchild Channel F is a home video game console released by Fairchild Semiconductor in November 1976.</text>
+            <text lang="de">Die Fairchild Channel F ist eine Videospielkonsole für den Heimgebrauch, die von Fairchild Semiconductor im November 1976...</text>
+            <text lang="es">La Fairchild Channel F es una videoconsola doméstica lanzada por Fairchild Semiconductor en noviembre de 1976.</text>
+            <text lang="fr">La Fairchild Channel F est une console de jeu vidéo domestique commercialisée par Fairchild Semiconductor en novembre 1976.</text>
+            <text lang="it">Il Fairchild Channel F è una console per videogiochi domestica rilasciata da Fairchild Semiconductor nel novembre 1976.</text>
+            <text lang="ja">フェアチャイルド・チャ
+ンネルFは、フェアチャ
+イルド・セミコンダクター
+が1976年11月に発売し
+た家庭用ビデオゲーム機。</text>
+            <text lang="ko">페어차일드 채널 F는 1976년 11월 페어차일드 반도체에서 출시한 가정용 비디오 게임 콘솔입니다.</text>
+            <text lang="pl">Fairchild Channel F to domowa konsola do gier wideo wydana przez Fairchild Semiconductor w listopadzie 1976 roku.</text>
+            <text lang="pt,pt-br">O Fairchild Channel F é um console de videogame doméstico lançado pela Fairchild Semiconductor em novembro de 1976.</text>
+            <text lang="ru">Fairchild Channel F - это домашняя игровая консоль, выпущенная компанией Fairchild Semiconductor в ноябре 1976 года.</text>
+            <text lang="sv">Fairchild Channel F är en hemkonsol för videospel som släpptes av Fairchild Semiconductor i november 1976.</text>
+            <text lang="zh,zh-cn">Fairchild Channel F
+是
+FairchildSemiconductor
+于 1976年 11 月发布
+的一款家用视频游戏机。</text>
+        </text>
+    </view>
+</theme>

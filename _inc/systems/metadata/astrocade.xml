@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Bally Astrocade is a second-generation home video game console and simple computer system designed by a team at...</text>
+            <text lang="de">Der Bally Astrocade ist eine Videospielkonsole der zweiten Generation für den Heimgebrauch und ein einfaches...</text>
+            <text lang="es">La Bally Astrocade es una videoconsola doméstica de segunda generación y un sencillo sistema informático diseñado por un...</text>
+            <text lang="fr">L'Astrocade de Bally est une console de jeux vidéo domestique de deuxième génération et un système informatique simple...</text>
+            <text lang="it">Il Bally Astrocade è una console per videogiochi domestici di seconda generazione e un semplice sistema informatico...</text>
+            <text lang="ja">Bally Astrocadeは、
+当時Ballyのビデオゲー
+ム部門であったMidway
+のチームによって設計さ
+れた第2世代の家庭...</text>
+            <text lang="ko">Bally 아스트로케이드는 2세대 가정용 비디오 게임 콘솔이자 간단한 컴퓨터 시스템으로, 당시 Bally의 비디오 게임 사업부였던 Midway...</text>
+            <text lang="pl">Bally Astrocade to domowa konsola do gier wideo drugiej generacji i prosty system komputerowy zaprojektowany przez zespół...</text>
+            <text lang="pt,pt-br">O Bally Astrocade é um console de videogame doméstico de segunda geração e um sistema de computador simples projetado por...</text>
+            <text lang="ru">Bally Astrocade - это домашняя игровая консоль второго поколения и простая компьютерная система, разработанная...</text>
+            <text lang="sv">Bally Astrocade är en andra generationens hemkonsol för videospel och ett enkelt datorsystem som designades av ett team...</text>
+            <text lang="zh,zh-cn">Bally Astrocade是第
+二代家用视频游戏机和简
+单的计算机系统，由
+Midway的一个团队设计。</text>
+        </text>
+    </view>
+</theme>

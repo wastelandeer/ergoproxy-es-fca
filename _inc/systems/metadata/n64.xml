@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>Named for its 64-bit central processing unit, it was released in June 1996 in Japan, September 1996 in North America...</text>
+            <text lang="de">Benannt nach seiner 64-Bit-Zentraleinheit, wurde es im Juni 1996 in Japan, im September 1996 in Nordamerika, im März 1997...</text>
+            <text lang="es">Llamada así por su unidad central de procesamiento de 64 bits, salió a la venta en junio de 1996 en Japón, septiembre de...</text>
+            <text lang="fr">Nommé d'après son unité centrale de 64 bits, il est sorti en juin 1996 au Japon, en septembre 1996 en Amérique du Nord...</text>
+            <text lang="it">Chiamato così per la sua unità di elaborazione centrale a 64 bit, è stato rilasciato nel giugno 1996 in Giappone, nel...</text>
+            <text lang="ja">64ビットの中央演算処
+理装置を搭載しているこ
+とから名づけられ、日本
+では1996年6月、北米で
+は1996年9月、ヨー...</text>
+            <text lang="ko">64비트 중앙처리장치의 이름을 딴 이 제품은 1996년 6월 일본, 1996년 9월 북미, 1997년 3월 유럽과 호주, 1997년 9월 프랑스, 1997년...</text>
+            <text lang="pl">Nazwany ze względu na 64-bitowy procesor centralny, został wydany w czerwcu 1996 roku w Japonii, we wrześniu 1996 roku w...</text>
+            <text lang="pt,pt-br">Batizado com o nome de sua unidade central de processamento de 64 bits, foi lançado em junho de 1996 no Japão, setembro...</text>
+            <text lang="ru">Названная так за свой 64-битный центральный процессор, она была выпущена в июне 1996 года в Японии, в сентябре...</text>
+            <text lang="sv">Den har fått sitt namn efter sin 64-bitars centralprocessor och släpptes i juni 1996 i Japan, september 1996 i...</text>
+            <text lang="zh,zh-cn">N64 因其 64 位中央处
+理器而得名，于 1996
+年 6 月在日本发布，
+1996 年 9 月在北美发
+布，1997 年 3 月...</text>
+        </text>
+    </view>
+</theme>

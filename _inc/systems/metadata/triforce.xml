@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Triforce is an arcade board developed in a joint venture between Sega, Nintendo, and Namco.</text>
+            <text lang="de">Das Triforce ist ein Arcade-Board, das in einem Joint Venture zwischen Sega, Nintendo und Namco entwickelt wurde.</text>
+            <text lang="es">La Triforce es una placa arcade desarrollada en una empresa conjunta entre Sega, Nintendo y Namco.</text>
+            <text lang="fr">La Triforce est une console d'arcade développée dans le cadre d'une coentreprise entre Sega, Nintendo et Namco.</text>
+            <text lang="it">The Triforce è una scheda arcade sviluppata in una joint venture tra Sega, Nintendo e Namco.</text>
+            <text lang="ja">トライフォースは、セガ、
+任天堂、ナムコの共同事
+業で開発されたアーケー
+ド基板。開発費を抑える
+ためにニンテンドー...</text>
+            <text lang="ko">트라이포스는 세가, 닌텐도, 남코의 합작 투자로 개발된 아케이드 보드입니다. 개발 비용을 줄이기 위해 닌텐도 게임큐브 비디오 게임...</text>
+            <text lang="pl">Triforce to zręcznościówka opracowana w ramach wspólnego przedsięwzięcia firm Sega, Nintendo i Namco.</text>
+            <text lang="pt,pt-br">A Triforce é uma placa de fliperama desenvolvida em uma joint venture entre a Sega, a Nintendo e a Namco.</text>
+            <text lang="ru">The Triforce - аркадная настольная игра, разработанная совместным предприятием Sega, Nintendo и Namco.</text>
+            <text lang="sv">The Triforce är ett arkadkort som utvecklats i ett joint venture mellan Sega, Nintendo och Namco.</text>
+            <text lang="zh,zh-cn">Triforce是世嘉、任天
+堂和南梦宫合资开发的一
+款街机游戏机。它以任天
+堂GameCube 视频游戏
+机为基础，以降低开...</text>
+        </text>
+    </view>
+</theme>

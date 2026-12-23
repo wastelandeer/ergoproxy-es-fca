@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The CP System II or CPS-2 is an arcade system board that Capcom first used in 1993 for Super Street Fighter II.</text>
+            <text lang="de">Das CP System II oder CPS-2 ist ein Arcade-System-Board, das Capcom erstmals 1993 für Super Street Fighter II verwendete.</text>
+            <text lang="es">El CP System II o CPS-2 es una placa de sistema arcade que Capcom utilizó por primera vez en 1993 para Super Street...</text>
+            <text lang="fr">Le CP System II ou CPS-2 est un système d'arcade que Capcom a utilisé pour la première fois en 1993 pour Super Street...</text>
+            <text lang="it">Il CP System II o CPS-2 è una scheda di sistema arcade che Capcom utilizzò per la prima volta nel 1993 per Super Street...</text>
+            <text lang="ja">CPシステムIIまたは
+CPS-2は、カプコンが
+1993年に『スーパース
+トリートファイターII』
+で初めて採用したア...</text>
+            <text lang="ko">CP 시스템 II 또는 CPS-2는 1993년 캡콤이 슈퍼 스트리트 파이터 II에 처음 사용한 아케이드 시스템 보드입니다.</text>
+            <text lang="pl">CP System II lub CPS-2 to zręcznościowa płyta systemowa, której Capcom po raz pierwszy użył w 1993 roku w Super Street...</text>
+            <text lang="pt,pt-br">O CP System II ou CPS-2 é uma placa de sistema de arcade que a Capcom usou pela primeira vez em 1993 para o Super Street...</text>
+            <text lang="ru">CP System II или CPS-2 - это системная плата для аркадных игр, которую компания Capcom впервые использовала в...</text>
+            <text lang="sv">CP System II eller CPS-2 är ett arkadsystemkort som Capcom först använde 1993 för Super Street Fighter II.</text>
+            <text lang="zh,zh-cn">CP System II或
+CPS-2是卡普空于 1993
+年首次用于《超级街头霸
+王 II》的街机系统板。
+它是之前 CPSyste...</text>
+        </text>
+    </view>
+</theme>

@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Watara Supervision, also known as the QuickShot Supervision in the UK, is a monochrome handheld game console...</text>
+            <text lang="de">Der Watara Supervision, im Vereinigten Königreich auch als QuickShot Supervision bekannt, ist eine aus Asien stammende...</text>
+            <text lang="es">La Watara Supervision, también conocida como QuickShot Supervision en el Reino Unido, es una videoconsola portátil...</text>
+            <text lang="fr">La Watara Supervision, également connue sous le nom de QuickShot Supervision au Royaume-Uni, est une console de jeu...</text>
+            <text lang="it">Il Watara Supervision, noto anche come QuickShot Supervision nel Regno Unito, è una console portatile monocromatica di...</text>
+            <text lang="ja">ワタラ・スーパービジョ
+ンは、イギリスではクイ
+ックショット・スーパー
+ビジョンとも呼ばれる、
+アジア発祥のモノク...</text>
+            <text lang="ko">영국에서는 퀵샷 슈퍼비전이라고도 알려진 와타라 슈퍼비전은 아시아에서 시작된 흑백 휴대용 게임 콘솔로, 1992년 닌텐도 게임 보이의...</text>
+            <text lang="pl">Watara Supervision, znana również jako QuickShot Supervision w Wielkiej Brytanii, to monochromatyczna przenośna konsola...</text>
+            <text lang="pt,pt-br">O Watara Supervision, também conhecido como QuickShot Supervision no Reino Unido, é um console de jogos portátil...</text>
+            <text lang="ru">Watara Supervision, также известная как QuickShot Supervision в Великобритании, - монохромная портативная игровая...</text>
+            <text lang="sv">Watara Supervision, även känd som QuickShot Supervision i Storbritannien, är en monokrom handhållen spelkonsol med...</text>
+            <text lang="zh,zh-cn">Watara Supervision，
+在英国又称
+QuickShotSupervision
+，是一种单色掌上游戏机，
+源自亚洲，于1992...</text>
+        </text>
+    </view>
+</theme>

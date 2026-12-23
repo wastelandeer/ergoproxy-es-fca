@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The RadioShack TRS-80 Color Computer, later marketed as the Tandy Color Computer and sometimes nicknamed the CoCo, is a...</text>
+            <text lang="de">Der RadioShack TRS-80 Color Computer, später als Tandy Color Computer vermarktet und manchmal auch als CoCo bezeichnet...</text>
+            <text lang="es">El RadioShack TRS-80 Color Computer, posteriormente comercializado como Tandy Color Computer y a veces apodado CoCo, es...</text>
+            <text lang="fr">Le RadioShack TRS-80 Color Computer, commercialisé plus tard sous le nom de Tandy Color Computer et parfois surnommé...</text>
+            <text lang="it">Il RadioShack TRS-80 Color Computer, successivamente commercializzato come Tandy Color Computer e talvolta soprannominato...</text>
+            <text lang="ja">ラジオシャックTRS-80
+カラーコンピュータは、
+タンディ社が開発・販売
+した家庭用コンピュータ
+のラインである。</text>
+            <text lang="ko">나중에 탠디 컬러 컴퓨터로 판매되고 CoCo라는 별명으로도 불리는 라디오쉑 TRS-80 컬러 컴퓨터는 탠디 코퍼레이션에서 개발 및 판매한...</text>
+            <text lang="pl">RadioShack TRS-80 Color Computer, później sprzedawany jako Tandy Color Computer i czasami nazywany CoCo, to linia...</text>
+            <text lang="pt,pt-br">O RadioShack TRS-80 Color Computer, posteriormente comercializado como Tandy Color Computer e às vezes apelidado de CoCo...</text>
+            <text lang="ru">RadioShack TRS-80 Color Computer, позже продававшийся как Tandy Color Computer и иногда прозванный CoCo, - это...</text>
+            <text lang="sv">RadioShack TRS-80 Color Computer, senare marknadsförd som Tandy Color Computer och ibland med smeknamnet CoCo, är en...</text>
+            <text lang="zh,zh-cn">RadioShack TRS-80
+彩色电脑，后来被称为
+Tandy彩色电脑，有时也
+被昵称为CoCo，是
+Tandy 公司开发和...</text>
+        </text>
+    </view>
+</theme>

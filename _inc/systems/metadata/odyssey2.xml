@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Magnavox Odyssey 2 is a second generation home video game console developed and distributed by Magnavox.</text>
+            <text lang="de">Die Magnavox Odyssey 2 ist eine Videospielkonsole der zweiten Generation, die von Magnavox entwickelt und vertrieben...</text>
+            <text lang="es">La Magnavox Odyssey 2 es una videoconsola doméstica de segunda generación desarrollada y distribuida por Magnavox.</text>
+            <text lang="fr">La Magnavox Odyssey 2 est une console de jeux vidéo de salon de deuxième génération développée et distribuée par...</text>
+            <text lang="it">Il Magnavox Odyssey 2 è una console per videogiochi domestici di seconda generazione sviluppata e distribuita da...</text>
+            <text lang="ja">マグナボックス・オデッ
+セイ2は、マグナボック
+スが開発・販売した第2
+世代の家庭用ゲーム機で
+ある。</text>
+            <text lang="ko">마그네박스 오디세이 2는 마그네박스에서 개발 및 유통한 2세대 가정용 비디오 게임기입니다.</text>
+            <text lang="pl">Magnavox Odyssey 2 to domowa konsola do gier wideo drugiej generacji opracowana i dystrybuowana przez firmę Magnavox.</text>
+            <text lang="pt,pt-br">O Magnavox Odyssey 2 é um console de videogame doméstico de segunda geração desenvolvido e distribuído pela Magnavox.</text>
+            <text lang="ru">Magnavox Odyssey 2 - домашняя игровая консоль второго поколения, разработанная и распространяемая компанией...</text>
+            <text lang="sv">Magnavox Odyssey 2 är en andra generationens videospelskonsol för hemmabruk som utvecklades och distribuerades av...</text>
+            <text lang="zh,zh-cn">Magnavox Odyssey 2
+是由 Magnavox 开发和
+销售的第二代家用视频游
+戏机。它于 1979 年 2
+月在北美发布，零售...</text>
+        </text>
+    </view>
+</theme>

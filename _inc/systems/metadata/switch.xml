@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Nintendo Switch is an eighth generation home video game console developed and distributed by Nintendo.</text>
+            <text lang="de">Die Nintendo Switch ist eine Videospielkonsole der achten Generation, die von Nintendo entwickelt und vertrieben wird.</text>
+            <text lang="es">La Nintendo Switch es una videoconsola doméstica de octava generación desarrollada y distribuida por Nintendo.</text>
+            <text lang="fr">La Nintendo Switch est une console de jeux vidéo de salon de huitième génération développée et distribuée par Nintendo.</text>
+            <text lang="it">Il Nintendo Switch è una console per videogiochi domestici di ottava generazione sviluppata e distribuita da Nintendo.</text>
+            <text lang="ja">Nintendo Switchは、
+任天堂が開発・販売する
+第8世代の家庭用ゲーム
+機。北米では2017年3月
+3日に小売価格299...</text>
+            <text lang="ko">닌텐도 스위치는 닌텐도에서 개발 및 유통하는 8세대 가정용 비디오 게임 콘솔입니다. 2017년 3월 3일 북미에서 299.99달러의 소매가로...</text>
+            <text lang="pl">Nintendo Switch to domowa konsola do gier wideo ósmej generacji opracowana i dystrybuowana przez Nintendo.</text>
+            <text lang="pt,pt-br">O Nintendo Switch é um console de videogame doméstico de oitava geração desenvolvido e distribuído pela Nintendo.</text>
+            <text lang="ru">Nintendo Switch - домашняя игровая консоль восьмого поколения, разработанная и распространяемая компанией...</text>
+            <text lang="sv">Nintendo Switch är en åttonde generationens hemkonsol för videospel som utvecklas och distribueras av Nintendo.</text>
+            <text lang="zh,zh-cn">任天堂 Switch 是任天
+堂开发和发行的第八代家
+用视频游戏机。它于
+2017 年 3月 3 日在北
+美发布，零售价为...</text>
+        </text>
+    </view>
+</theme>

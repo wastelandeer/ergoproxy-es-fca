@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Arcadia 2001 is a second-generation 8-bit home video game console released by Emerson Radio in May 1982 for a price...</text>
+            <text lang="de">Das Arcadia 2001 ist eine 8-Bit-Videospielkonsole der zweiten Generation, die von Emerson Radio im Mai 1982 zum Preis von...</text>
+            <text lang="es">La Arcadia 2001 es una videoconsola doméstica de 8 bits de segunda generación lanzada por Emerson Radio en mayo de 1982...</text>
+            <text lang="fr">L'Arcadia 2001 est une console de jeux vidéo domestique 8 bits de deuxième génération commercialisée par Emerson Radio en...</text>
+            <text lang="it">L'Arcadia 2001 è una console per videogiochi domestici a 8 bit di seconda generazione, rilasciata da Emerson Radio nel...</text>
+            <text lang="ja">Arcadia 2001は、
+Emerson Radio社から
+1982年5月に発売された
+第2世代の8ビット家庭
+用ゲーム機で...</text>
+            <text lang="ko">아카디아 2001은 콜코비전이 출시되기 몇 달 전인 1982년 5월 에머슨 라디오에서 99달러에 출시한 2세대 8비트 가정용 비디오 게임 콘...</text>
+            <text lang="pl">Arcadia 2001 to 8-bitowa domowa konsola do gier wideo drugiej generacji wydana przez Emerson Radio w maju 1982 roku w...</text>
+            <text lang="pt,pt-br">O Arcadia 2001 é um console de videogame doméstico de 8 bits de segunda geração lançado pela Emerson Radio em maio de...</text>
+            <text lang="ru">Arcadia 2001 - это 8-битная домашняя игровая консоль второго поколения, выпущенная компанией Emerson Radio в мае...</text>
+            <text lang="sv">Arcadia 2001 är en andra generationens 8-bitars hemkonsol för videospel som släpptes av Emerson Radio i maj 1982 till ett...</text>
+            <text lang="zh,zh-cn">Arcadia 2001 是
+Emerson Radio 于
+1982年 5 月发布的第二
+代 8 位家用视频游戏机，
+售价 99美元，比...</text>
+        </text>
+    </view>
+</theme>

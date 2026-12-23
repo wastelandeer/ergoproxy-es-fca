@@ -1,0 +1,26 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The FM Towns is a Japanese personal computer built by Fujitsu from February 1989 to the summer of 1997.</text>
+            <text lang="de">Der FM Towns ist ein japanischer Personal Computer, der von Fujitsu von Februar 1989 bis Sommer 1997 gebaut wurde.</text>
+            <text lang="es">El FM Towns es un ordenador personal japonés fabricado por Fujitsu desde febrero de 1989 hasta el verano de 1997.</text>
+            <text lang="fr">Le FM Towns est un ordinateur personnel japonais construit par Fujitsu de février 1989 à l'été 1997.</text>
+            <text lang="it">L'FM Towns è un personal computer giapponese costruito da Fujitsu dal febbraio 1989 all'estate 1997.</text>
+            <text lang="ja">FMタウンズは、1989年2
+月から1997年夏にかけ
+て富士通が製造した日本
+のパーソナルコンピュー
+ターである。</text>
+            <text lang="ko">FM 타운즈는 1989년 2월부터 1997년 여름까지 후지쯔에서 제작한 일본 개인용 컴퓨터입니다.</text>
+            <text lang="pl">FM Towns to japoński komputer osobisty zbudowany przez Fujitsu od lutego 1989 roku do lata 1997 roku.</text>
+            <text lang="pt,pt-br">O FM Towns é um computador pessoal japonês desenvolvido pela Fujitsu de fevereiro de 1989 até o verão de 1997.</text>
+            <text lang="ru">FM Towns - японский персональный компьютер, созданный компанией Fujitsu с февраля 1989 по лето 1997 года.</text>
+            <text lang="sv">FM Towns är en japansk persondator som byggdes av Fujitsu från februari 1989 till sommaren 1997.</text>
+            <text lang="zh,zh-cn">FM Towns是富士通公司
+在1989 年 2 月至
+1997 年夏季期间制造的
+一款日本个人电脑。</text>
+        </text>
+    </view>
+</theme>

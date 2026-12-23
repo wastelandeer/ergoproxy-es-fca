@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Acorn Archimedes is a family of personal computers designed by Acorn Computers of Cambridge, England.</text>
+            <text lang="de">Der Acorn Archimedes ist eine Familie von Personal Computern, die von Acorn Computers in Cambridge, England, entwickelt...</text>
+            <text lang="es">El Acorn Archimedes es una familia de ordenadores personales diseñados por Acorn Computers de Cambridge, Inglaterra.</text>
+            <text lang="fr">L'Acorn Archimedes est une famille d'ordinateurs personnels conçus par Acorn Computers de Cambridge, en Angleterre.</text>
+            <text lang="it">Acorn Archimedes è una famiglia di personal computer progettati da Acorn Computers di Cambridge, Inghilterra.</text>
+            <text lang="ja">Acorn Archimedesは、
+イギリスのケンブリッジ
+にあるAcorn
+Computersが設計した
+パーソナルコンピュ...</text>
+            <text lang="ko">Acorn Archimedes는 영국 케임브리지에 있는 Acorn Computers에서 설계한 개인용 컴퓨터 제품군입니다.</text>
+            <text lang="pl">Acorn Archimedes to rodzina komputerów osobistych zaprojektowanych przez firmę Acorn Computers z Cambridge w Anglii.</text>
+            <text lang="pt,pt-br">O Acorn Archimedes é uma família de computadores pessoais projetados pela Acorn Computers de Cambridge, Inglaterra.</text>
+            <text lang="ru">Acorn Archimedes - семейство персональных компьютеров, разработанных компанией Acorn Computers из Кембриджа...</text>
+            <text lang="sv">Acorn Archimedes är en familj av persondatorer som designats av Acorn Computers i Cambridge, England.</text>
+            <text lang="zh,zh-cn">Acorn Archimedes 是
+英国剑桥 Acorn
+Computers公司设计的
+个人电脑系列。该系统基
+于 Acorn 自己的A...</text>
+        </text>
+    </view>
+</theme>

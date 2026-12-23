@@ -1,0 +1,27 @@
+<theme>
+    <formatVersion>6</formatVersion>
+    <view name="system">
+        <text name="system-description" extra="true">
+            <text>The Super Game Boy is a peripheral that allows Game Boy cartridges to be played on a Super Nintendo Entertainment System...</text>
+            <text lang="de">Der Super Game Boy ist ein Peripheriegerät, das es ermöglicht, Game Boy-Kassetten auf einer Super Nintendo Entertainment...</text>
+            <text lang="es">La Super Game Boy es un periférico que permite jugar con cartuchos de Game Boy en una consola Super Nintendo...</text>
+            <text lang="fr">Le Super Game Boy est un périphérique qui permet de lire les cartouches Game Boy sur une console Super Nintendo...</text>
+            <text lang="it">Il Super Game Boy è una periferica che consente di giocare con le cartucce Game Boy su una console Super Nintendo...</text>
+            <text lang="ja">スーパーゲームボーイは、
+ゲームボーイカートリッ
+ジをスーパーファミコン
+で遊べるようにする周辺
+機器で、初代ゲーム...</text>
+            <text lang="ko">슈퍼 게임보이는 슈퍼 닌텐도 엔터테인먼트 시스템 본체에서 게임보이 카트리지를 플레이할 수 있는 주변기기로, 오리지널 게임보이 카...</text>
+            <text lang="pl">Super Game Boy to urządzenie peryferyjne, które umożliwia odtwarzanie kartridży Game Boy na konsoli Super Nintendo...</text>
+            <text lang="pt,pt-br">O Super Game Boy é um periférico que permite que os cartuchos de Game Boy sejam reproduzidos em um console Super Nintendo...</text>
+            <text lang="ru">Super Game Boy - периферийное устройство, позволяющее воспроизводить картриджи Game Boy на консоли Super Nintendo...</text>
+            <text lang="sv">Super Game Boy är en kringutrustning som gör det möjligt att spela Game Boy-kassetter på en Super Nintendo Entertainment...</text>
+            <text lang="zh,zh-cn">超级游戏男孩是一种外设，
+允许在超级任天堂娱乐系
+统游戏机上播放游戏男孩
+卡带，兼容与原始游戏男
+孩相同的卡带：原始...</text>
+        </text>
+    </view>
+</theme>
