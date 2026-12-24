@@ -1,5 +1,6 @@
 <theme>
     <formatVersion>6</formatVersion>
+    <include>./fit-contain-${carouselNumber}.xml</include>
     <view name="grid">
         <image name="gridtile.image">
             <maxSize>1 1</maxSize>

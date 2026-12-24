@@ -27,6 +27,8 @@ Options are in `Main menu > UI settings > Theme configuration`. All except the a
 
 fcamod cannot detect the aspect ratio, so set it by hand on 16:9, 1:1 and larger 3:2 screens.
 
+With `Keep aspect ratio` the selected game gets a wider area. Use it for cartridges, discs and other artwork that is not box-shaped.
+
 The artwork comes from the `thumbnail`, `image` and `marquee` tags of `gamelist.xml`. What they contain depends on your scraper settings.
 
 ## Differences from the ES-DE version

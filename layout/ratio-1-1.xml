@@ -30,6 +30,18 @@
         <carousel2Margin>0.022 0</carousel2Margin>
         <carousel3Padding>0.096 0.1518 0.096 0.2978</carousel3Padding>
         <carousel3Margin>0.012 0</carousel3Margin>
+        <contain1Padding>-0.6038 0.123 0.0562 0.269</contain1Padding>
+        <contain1Margin>0.0363 0</contain1Margin>
+        <contain1ImageSize>1 0.9773</contain1ImageSize>
+        <contain1ImagePos>0.5 0.4659</contain1ImagePos>
+        <contain2Padding>-0.0724 0.123 -0.0724 0.269</contain2Padding>
+        <contain2Margin>0.0487 0</contain2Margin>
+        <contain2ImageSize>1 0.86</contain2ImageSize>
+        <contain2ImagePos>0.5 0.47</contain2ImagePos>
+        <contain3Padding>0.0257 0.1518 0.0257 0.2978</contain3Padding>
+        <contain3Margin>0.0471 0</contain3Margin>
+        <contain3ImageSize>1 0.86</contain3ImageSize>
+        <contain3ImagePos>0.5 0.47</contain3ImagePos>
         <description1Pos>0.3375 0.655</description1Pos>
         <description1Size>0.2901 0.165</description1Size>
         <play1Pos>0.17 0.6519</play1Pos>

@@ -1,5 +1,8 @@
 <theme>
     <formatVersion>6</formatVersion>
+    <variables>
+        <carouselNumber>2</carouselNumber>
+    </variables>
 
     <view name="grid">
         <imagegrid name="gamegrid">
