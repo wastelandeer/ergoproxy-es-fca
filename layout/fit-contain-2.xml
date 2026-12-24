@@ -1,0 +1,18 @@
+<theme>
+    <formatVersion>6</formatVersion>
+
+    <!-- The selected tile is wider than in carousel-2.xml, so that cartridges and square
+         boxes get bigger. ImageSize keeps tall boxes from growing over the title. -->
+    <view name="grid">
+        <imagegrid name="gamegrid">
+            <autoLayoutSelectedZoom>1.875</autoLayoutSelectedZoom>
+            <margin>${contain2Margin}</margin>
+            <padding>${contain2Padding}</padding>
+        </imagegrid>
+
+        <image name="gridtile.image:selected">
+            <pos>${contain2ImagePos}</pos>
+            <maxSize>${contain2ImageSize}</maxSize>
+        </image>
+    </view>
+</theme>
