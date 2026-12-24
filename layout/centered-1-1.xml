@@ -1,0 +1,48 @@
+<theme>
+    <formatVersion>6</formatVersion>
+
+    <!-- Carousel 2 and 3 on 1:1 screens: the buttons are at the bottom and the labels are
+         hidden, so the title moves up and the selected game gets more height. The sizes of
+         the carousel and the description are in ratio-1-1.xml. -->
+    <view name="grid">
+        <helpsystem name="help">
+            <!-- Not 0.5: fcamod adds a gap after the last button -->
+            <pos>0.511 0.966</pos>
+            <fontSize>0.024</fontSize>
+        </helpsystem>
+
+        <image name="top-label" extra="true">
+            <visible>false</visible>
+        </image>
+        <text name="top-label-text" extra="true">
+            <visible>false</visible>
+        </text>
+        <image name="box-overlay" extra="true">
+            <visible>false</visible>
+        </image>
+
+        <image name="game-name-mark" extra="true">
+            <pos>0.03 0.075</pos>
+        </image>
+        <text name="md_name">
+            <pos>0.05 0.075</pos>
+        </text>
+
+        <imagegrid name="gamegrid">
+            <pos>0 0.1</pos>
+            <size>1 0.745</size>
+        </imagegrid>
+
+        <!-- The description is right below the selected game, where its reflection would be -->
+        <image name="gridtile.image:selected">
+            <reflexion>0 0</reflexion>
+        </image>
+
+        <image name="game-description-mark" extra="true">
+            <pos>0.03 0.75</pos>
+        </image>
+        <text name="md_description">
+            <pos>0.05 0.665</pos>
+        </text>
+    </view>
+</theme>

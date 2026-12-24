@@ -29,6 +29,8 @@ fcamod cannot detect the aspect ratio, so set it by hand on 16:9, 1:1 and larger
 
 With `Keep aspect ratio` the selected game gets a wider area. Use it for cartridges, discs and other artwork that is not box-shaped.
 
+On 1:1 screens, carousels 2 and 3 have their own game list layout: buttons at the bottom, a wider description, a bigger selected game, and no system name or `Play game` label.
+
 The artwork comes from the `thumbnail`, `image` and `marquee` tags of `gamelist.xml`. What they contain depends on your scraper settings.
 
 ## Differences from the ES-DE version
